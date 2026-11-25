@@ -10,9 +10,9 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using UtilsXXXX = LeetCode.QuestionBank.Question0390.Utils0390;
-using TestXXXX = LeetCode.QuestionBank.Question0152.Test0152;
+// using TestXXXX = LeetCode.QuestionBank.Question0978.Test0978;
 // using TestXXXX = LeetCode.LCP.LCP0052.Test0052;
-// using TestXXXX = LeetCode.LCR.LCR0070.Test0070;
+using TestXXXX = LeetCode.LCR.LCR0121.Test0121;
 // using TestXXXX = LeetCode.Interview.Interview1003.Test1003;
 
 namespace LeetCode
