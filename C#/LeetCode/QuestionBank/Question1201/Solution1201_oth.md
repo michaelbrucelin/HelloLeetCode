@@ -40,7 +40,7 @@ $$\vert A\cup B\cup C\vert =\vert A\vert +\vert B\vert +\vert C\vert -\vert A\ca
 
 所以 $\le x$ 的丑数的个数为
 
-\Big\lfloor $ax\Big\rfloor +\Big\lfloor\dfrac{x}{b}\Big\rfloor +\Big\lfloor\dfrac{x}{c}\Big\rfloor -\Big\lfloor\dfrac{x}{lcm(a,b)}\Big\rfloor -\Big\lfloor\dfrac{x}{lcm(a,c)}\Big\rfloor -\Big\lfloor\dfrac{x}{lcm(b,c)}\Big\rfloor +\Big\lfloor\dfrac{x}{lcm(a,b,c)}\Big\rfloor$
+$\Big\lfloor\dfrac{x}{a}\Big\rfloor +\Big\lfloor\dfrac{x}{b}\Big\rfloor +\Big\lfloor\dfrac{x}{c}\Big\rfloor -\Big\lfloor\dfrac{x}{lcm(a,b)}\Big\rfloor -\Big\lfloor\dfrac{x}{lcm(a,c)}\Big\rfloor -\Big\lfloor\dfrac{x}{lcm(b,c)}\Big\rfloor +\Big\lfloor\dfrac{x}{lcm(a,b,c)}\Big\rfloor$
 
 #### 细节
 
