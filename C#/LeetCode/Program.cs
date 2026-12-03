@@ -10,8 +10,8 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using UtilsXXXX = LeetCode.QuestionBank.Question0390.Utils0390;
-// using TestXXXX = LeetCode.QuestionBank.Question3946.Test3946;
-using TestXXXX = LeetCode.LCP.LCP0029.Test0029;
+using TestXXXX = LeetCode.QuestionBank.Question0773.Test0773;
+// using TestXXXX = LeetCode.LCP.LCP0029.Test0029;
 // using TestXXXX = LeetCode.LCR.LCR0121.Test0121;
 // using TestXXXX = LeetCode.Interview.Interview1003.Test1003;
 
