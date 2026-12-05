@@ -38,6 +38,23 @@ namespace LeetCode.Utilses
 
         public enum TestCaseType { array_2d };
 
+        public enum SortLevel { d1, d2, d1d2 };
+
+        public static void SortArray2d<T>(IList<IList<T>> list, SortLevel sortLevel) where T : IComparable
+        {
+
+        }
+
+        private static void SortArray2d_d1<T>(IList<IList<T>> list) where T : IComparable
+        {
+            
+        }
+
+        private static void SortArray2d_d2<T>(IList<IList<T>> list) where T : IComparable
+        {
+            foreach (List<T> _list in list) _list.Sort();
+        }
+
         public static string TestCase2CSharpDeclare(string raw, TestCaseType type)
         {
             string declare = string.Empty;
