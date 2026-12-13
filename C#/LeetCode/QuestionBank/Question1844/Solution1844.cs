@@ -8,6 +8,11 @@ namespace LeetCode.QuestionBank.Question1844
 {
     public class Solution1844 : Interface1844
     {
+        /// <summary>
+        /// 模拟
+        /// </summary>
+        /// <param name="s"></param>
+        /// <returns></returns>
         public string ReplaceDigits(string s)
         {
             char[] chars = s.ToCharArray();
