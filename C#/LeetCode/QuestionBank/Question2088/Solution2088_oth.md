@@ -1,0 +1,456 @@
+### [图解（Python/Java/C++/Go）](https://leetcode.cn/problems/count-fertile-pyramids-in-a-land/solutions/1125747/dong-tai-gui-hua-by-endlesscheng-depp/)
+
+如果能把一个大金字塔转化成几个小金字塔的并，我们就能缩小问题的规模，从而使用动态规划解决。
+
+![](./assets/img/Solution2088_oth_01.webp)
+![](./assets/img/Solution2088_oth_02.webp)
+![](./assets/img/Solution2088_oth_03.webp)
+![](./assets/img/Solution2088_oth_04.webp)
+![](./assets/img/Solution2088_oth_05.webp)
+
+于是，定义 $dfs(i,j)$ 表示顶端在 $(i,j)$ 的正金字塔的最大高度，那么当 $grid[i][j]=0$ 时 $dfs(i,j)=0$，否则 $dfs(i,j)$ 是 $dfs(i+1,j-1),dfs(i+1,j),dfs(i+1,j+1)$ 这三个正金字塔中的最小高度加一，即
+
+$$dfs(i,j)=min(dfs(i+1,j-1),dfs(i+1,j),dfs(i+1,j+1))+1$$
+
+递归边界：$dfs(m,j)=dfs(i,-1)=dfs(i,n)=0$。题目规定出界的格子等同于值为 $0$ 的格子。
+
+高为 $h$ 的金字塔包含高为 $h-1,h-2,\dots ,2$ 的金字塔，所以高为 $h$ 的金字塔对答案的贡献是 $h-1$。
+
+把 $grid$ 上下翻转，再跑一遍上述流程，即可算出到倒金字塔的个数。
+
+> **注**：也可以分成格子 $(r,c)$、格子 $(r+1,c)$、顶端在 $(r+1,c-1)$ 的金字塔和顶端在 $(r+1,c+1)$ 的金字塔。见 $Python$ 写法二。
+
+#### 记忆化搜索
+
+```Python
+class Solution:
+    def solve(self, grid: list[list[int]]) -> int:
+        m, n = len(grid), len(grid[0])
+
+        @cache  # 缓存装饰器，避免重复计算 dfs（一行代码实现记忆化）
+        def dfs(i: int, j: int) -> int:
+            if i == m or j < 0 or j == n or grid[i][j] == 0:
+                return 0
+            return min(dfs(i + 1, j - 1), dfs(i + 1, j), dfs(i + 1, j + 1)) + 1
+
+        return sum(max(dfs(i, j) - 1, 0) for i in range(m) for j in range(n))
+
+    def countPyramids(self, grid: list[list[int]]) -> int:
+        return self.solve(grid) + self.solve(grid[::-1])
+```
+
+```Python
+# 写法二
+class Solution:
+    def solve(self, grid: list[list[int]]) -> int:
+        m, n = len(grid), len(grid[0])
+
+        @cache  # 缓存装饰器，避免重复计算 dfs（一行代码实现记忆化）
+        def dfs(i: int, j: int) -> int:
+            if j < 0 or j == n or grid[i][j] == 0:
+                return 0
+            if i == m - 1 or grid[i + 1][j] == 0:
+                return 1
+            return min(dfs(i + 1, j - 1), dfs(i + 1, j + 1)) + 1
+
+        return sum(max(dfs(i, j) - 1, 0) for i in range(m) for j in range(n))
+
+    def countPyramids(self, grid: list[list[int]]) -> int:
+        return self.solve(grid) + self.solve(grid[::-1])
+```
+
+```Java
+class Solution {
+    public int countPyramids(int[][] grid) {
+        int ans = solve(grid); // 正金字塔的个数
+        reverse(grid);
+        ans += solve(grid); // 倒金字塔的个数
+        return ans;
+    }
+
+    private int solve(int[][] grid) {
+        int m = grid.length;
+        int n = grid[0].length;
+        int[][] memo = new int[m][n];
+        int ans = 0;
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                ans += Math.max(dfs(i, j, grid, memo) - 1, 0);
+            }
+        }
+        return ans;
+    }
+
+    private int dfs(int i, int j, int[][] grid, int[][] memo) {
+        if (i == grid.length || j < 0 || j == grid[i].length || grid[i][j] == 0) {
+            return 0;
+        }
+        if (memo[i][j] > 0) { // 之前计算过
+            return memo[i][j];
+        }
+        int res1 = dfs(i + 1, j - 1, grid, memo);
+        int res2 = dfs(i + 1, j, grid, memo);
+        int res3 = dfs(i + 1, j + 1, grid, memo);
+        return memo[i][j] = Math.min(Math.min(res1, res2), res3) + 1;
+    }
+
+    private void reverse(int[][] a) {
+        for (int i = 0, j = a.length - 1; i < j; i++, j--) {
+            int[] tmp = a[i];
+            a[i] = a[j];
+            a[j] = tmp;
+        }
+    }
+}
+```
+
+```C++
+class Solution {
+    int solve(vector<vector<int>>& grid) {
+        int m = grid.size(), n = grid[0].size();
+        vector memo(m, vector<int>(n));
+
+        auto dfs = [&](this auto&& dfs, int i, int j) -> int {
+            if (i == m || j < 0 || j == n || grid[i][j] == 0) {
+                return 0;
+            }
+            int& res = memo[i][j]; // 注意这里是引用
+            if (res == 0) { // 之前没有计算过
+                res = min({dfs(i + 1, j - 1), dfs(i + 1, j), dfs(i + 1, j + 1)}) + 1;
+            }
+            return res;
+        };
+
+        int ans = 0;
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                ans += max(dfs(i, j) - 1, 0);
+            }
+        }
+        return ans;
+    }
+
+public:
+    int countPyramids(vector<vector<int>>& grid) {
+        int ans = solve(grid); // 正金字塔的个数
+        ranges::reverse(grid);
+        ans += solve(grid); // 倒金字塔的个数
+        return ans;
+    }
+};
+```
+
+```Go
+func solve(grid [][]int) (ans int) {
+    m, n := len(grid), len(grid[0])
+    memo := make([][]int, m)
+    for i := range memo {
+        memo[i] = make([]int, n)
+    }
+
+    var dfs func(int, int) int
+    dfs = func(i, j int) int {
+        if i == m || j < 0 || j == n || grid[i][j] == 0 {
+            return 0
+        }
+        p := &memo[i][j]
+        if *p == 0 { // 之前没有计算过
+            *p = min(dfs(i+1, j-1), dfs(i+1, j), dfs(i+1, j+1)) + 1
+        }
+        return *p
+    }
+
+    for i := range m {
+        for j := range n {
+            ans += max(dfs(i, j)-1, 0)
+        }
+    }
+    return
+}
+
+func countPyramids(grid [][]int) int {
+    ans := solve(grid) // 正金字塔的个数
+    slices.Reverse(grid)
+    ans += solve(grid) // 倒金字塔的个数
+    return ans
+}
+```
+
+#### 1:1 翻译成递推
+
+当 $j=0$ 时 $f[i][0]$ 会从 $f[i+1][-1]$ 转移过来，下标越界。为避免下标越界，定义 $f[i][j+1]$ 表示顶端在 $(i,j)$ 的正金字塔的最大高度。
+
+当 $grid[i][j]>0$ 时有
+
+$$f[i][j+1]=min(f[i+1][j],f[i+1][j+1],f[i+1][j+2])+1$$
+
+初始值均为 $0$。
+
+```Python
+class Solution:
+    def solve(self, grid: list[list[int]]) -> int:
+        m, n = len(grid), len(grid[0])
+        f = [[0] * (n + 2) for _ in range(m + 1)]
+        ans = 0
+        for i in range(m - 1, -1, -1):
+            for j, x in enumerate(grid[i]):
+                if x:
+                    f[i][j + 1] = min(f[i + 1][j], f[i + 1][j + 1], f[i + 1][j + 2]) + 1
+                    ans += f[i][j + 1] - 1
+        return ans
+
+    def countPyramids(self, grid: list[list[int]]) -> int:
+        return self.solve(grid) + self.solve(grid[::-1])
+```
+
+```Java
+class Solution {
+    public int countPyramids(int[][] grid) {
+        int ans = solve(grid); // 正金字塔的个数
+        reverse(grid);
+        ans += solve(grid); // 倒金字塔的个数
+        return ans;
+    }
+
+    private int solve(int[][] grid) {
+        int m = grid.length;
+        int n = grid[0].length;
+        int[][] f = new int[m + 1][n + 2];
+        int ans = 0;
+        for (int i = m - 1; i >= 0; i--) {
+            for (int j = 0; j < n; j++) {
+                if (grid[i][j] > 0) {
+                    f[i][j + 1] = Math.min(Math.min(f[i + 1][j], f[i + 1][j + 1]), f[i + 1][j + 2]) + 1;
+                    ans += f[i][j + 1] - 1;
+                }
+            }
+        }
+        return ans;
+    }
+
+    private void reverse(int[][] a) {
+        for (int i = 0, j = a.length - 1; i < j; i++, j--) {
+            int[] tmp = a[i];
+            a[i] = a[j];
+            a[j] = tmp;
+        }
+    }
+}
+```
+
+```C++
+class Solution {
+    int solve(vector<vector<int>>& grid) {
+        int m = grid.size(), n = grid[0].size();
+        vector f(m + 1, vector<int>(n + 2));
+        int ans = 0;
+        for (int i = m - 1; i >= 0; i--) {
+            for (int j = 0; j < n; j++) {
+                if (grid[i][j]) {
+                    f[i][j + 1] = min({f[i + 1][j], f[i + 1][j + 1], f[i + 1][j + 2]}) + 1;
+                    ans += f[i][j + 1] - 1;
+                }
+            }
+        }
+        return ans;
+    }
+
+public:
+    int countPyramids(vector<vector<int>>& grid) {
+        int ans = solve(grid); // 正金字塔的个数
+        ranges::reverse(grid);
+        ans += solve(grid); // 倒金字塔的个数
+        return ans;
+    }
+};
+```
+
+```Go
+func solve(grid [][]int) (ans int) {
+    m, n := len(grid), len(grid[0])
+    f := make([][]int, m+1)
+    for i := range f {
+        f[i] = make([]int, n+2)
+    }
+    for i := m - 1; i >= 0; i-- {
+        for j, x := range grid[i] {
+            if x > 0 {
+                f[i][j+1] = min(f[i+1][j], f[i+1][j+1], f[i+1][j+2]) + 1
+                ans += f[i][j+1] - 1
+            }
+        }
+    }
+    return
+}
+
+func countPyramids(grid [][]int) int {
+    ans := solve(grid) // 正金字塔的个数
+    slices.Reverse(grid)
+    ans += solve(grid) // 倒金字塔的个数
+    return ans
+}
+```
+
+#### 复杂度分析
+
+- 时间复杂度：$O(mn)$，其中 $m$ 和 $n$ 分别是 $grid$ 的行数和列数。
+- 空间复杂度：$O(mn)$。
+
+#### 空间优化
+
+去掉 $f$ 的第一个维度。
+
+也可以先计算倒金字塔的个数。
+
+```Python
+class Solution:
+    def solve(self, grid: list[list[int]]) -> int:
+        f = [0] * (len(grid[0]) + 2)
+        ans = 0
+        for row in grid:
+            pre = 0  # 上一排的 f[j]
+            for j, x in enumerate(row):
+                if x:
+                    tmp = f[j + 1]
+                    f[j + 1] = min(pre, f[j + 1], f[j + 2]) + 1
+                    ans += f[j + 1] - 1
+                    pre = tmp
+                else:
+                    pre = f[j + 1]
+                    f[j + 1] = 0
+        return ans
+
+    def countPyramids(self, grid: list[list[int]]) -> int:
+        return self.solve(grid) + self.solve(grid[::-1])
+```
+
+```Java
+class Solution {
+    public int countPyramids(int[][] grid) {
+        int ans = solve(grid); // 倒金字塔的个数
+        reverse(grid);
+        ans += solve(grid); // 正金字塔的个数
+        return ans;
+    }
+
+    private int solve(int[][] grid) {
+        int n = grid[0].length;
+        int[] f = new int[n + 2];
+        int ans = 0;
+        for (int[] row : grid) {
+            int pre = 0; // 上一排的 f[j]
+            for (int j = 0; j < n; j++) {
+                if (row[j] > 0) {
+                    int tmp = f[j + 1];
+                    f[j + 1] = Math.min(Math.min(pre, f[j + 1]), f[j + 2]) + 1;
+                    ans += f[j + 1] - 1;
+                    pre = tmp;
+                } else {
+                    pre = f[j + 1];
+                    f[j + 1] = 0;
+                }
+            }
+        }
+        return ans;
+    }
+
+    private void reverse(int[][] a) {
+        for (int i = 0, j = a.length - 1; i < j; i++, j--) {
+            int[] tmp = a[i];
+            a[i] = a[j];
+            a[j] = tmp;
+        }
+    }
+}
+```
+
+```C++
+class Solution {
+    int solve(vector<vector<int>>& grid) {
+        int n = grid[0].size();
+        vector<int> f(n + 2);
+        int ans = 0;
+        for (auto& row : grid) {
+            int pre = 0; // 上一排的 f[j]
+            for (int j = 0; j < n; j++) {
+                if (row[j]) {
+                    int tmp = f[j + 1];
+                    f[j + 1] = min(min(pre, f[j + 1]), f[j + 2]) + 1; // 这样写比 min({...}) 快
+                    ans += f[j + 1] - 1;
+                    pre = tmp;
+                } else {
+                    pre = f[j + 1];
+                    f[j + 1] = 0;
+                }
+            }
+        }
+        return ans;
+    }
+
+public:
+    int countPyramids(vector<vector<int>>& grid) {
+        int ans = solve(grid); // 倒金字塔的个数
+        ranges::reverse(grid);
+        ans += solve(grid); // 正金字塔的个数
+        return ans;
+    }
+};
+```
+
+```Go
+func solve(grid [][]int) (ans int) {
+    f := make([]int, len(grid[0])+2)
+    for _, row := range grid {
+        pre := 0 // 上一排的 f[j]
+        for j, x := range row {
+            if x > 0 {
+                tmp := f[j+1]
+                f[j+1] = min(pre, f[j+1], f[j+2]) + 1
+                ans += f[j+1] - 1
+                pre = tmp
+            } else {
+                pre = f[j+1]
+                f[j+1] = 0
+            }
+        }
+    }
+    return
+}
+
+func countPyramids(grid [][]int) int {
+    ans := solve(grid) // 倒金字塔的个数
+    slices.Reverse(grid)
+    ans += solve(grid) // 正金字塔的个数
+    return ans
+}
+```
+
+#### 复杂度分析
+
+- 时间复杂度：$O(mn)$，其中 $m$ 和 $n$ 分别是 $grid$ 的行数和列数。
+- 空间复杂度：$O(n)$。注：$Python$ 可以原地反转，避免切片开销。
+
+#### 相似题目
+
+[CF1393D. Rarity and New Dress](https://leetcode.cn/link/?target=https%3A%2F%2Fcodeforces.com%2Fproblemset%2Fproblem%2F1393%2FD)
+
+#### 专题训练
+
+见下面动态规划题单的「**§7.5 子矩形 DP**」。
+
+#### 分类题单
+
+[如何科学刷题？](https://leetcode.cn/discuss/post/3141566/ru-he-ke-xue-shua-ti-by-endlesscheng-q3yd/)
+
+1. [滑动窗口与双指针（定长/不定长/单序列/双序列/三指针/分组循环）](https://leetcode.cn/discuss/post/3578981/ti-dan-hua-dong-chuang-kou-ding-chang-bu-rzz7/)
+2. [二分算法（二分答案/最小化最大值/最大化最小值/第K小）](https://leetcode.cn/discuss/post/3579164/ti-dan-er-fen-suan-fa-er-fen-da-an-zui-x-3rqn/)
+3. [单调栈（基础/矩形面积/贡献法/最小字典序）](https://leetcode.cn/discuss/post/3579480/ti-dan-dan-diao-zhan-ju-xing-xi-lie-zi-d-u4hk/)
+4. [网格图（DFS/BFS/综合应用）](https://leetcode.cn/discuss/post/3580195/fen-xiang-gun-ti-dan-wang-ge-tu-dfsbfszo-l3pa/)
+5. [位运算（基础/性质/拆位/试填/恒等式/思维）](https://leetcode.cn/discuss/post/3580371/fen-xiang-gun-ti-dan-wei-yun-suan-ji-chu-nth4/)
+6. [图论算法（DFS/BFS/拓扑排序/基环树/最短路/最小生成树/网络流）](https://leetcode.cn/discuss/post/3581143/fen-xiang-gun-ti-dan-tu-lun-suan-fa-dfsb-qyux/)
+7. [动态规划（入门/背包/划分/状态机/区间/状压/数位/数据结构优化/树形/博弈/概率期望）](https://leetcode.cn/discuss/post/3581838/fen-xiang-gun-ti-dan-dong-tai-gui-hua-ru-007o/)
+8. [常用数据结构（前缀和/差分/栈/队列/堆/字典树/并查集/树状数组/线段树）](https://leetcode.cn/discuss/post/3583665/fen-xiang-gun-ti-dan-chang-yong-shu-ju-j-bvmv/)
+9. [数学算法（数论/组合/概率期望/博弈/计算几何/随机算法）](https://leetcode.cn/discuss/post/3584388/fen-xiang-gun-ti-dan-shu-xue-suan-fa-shu-gcai/)
+10. [贪心与思维（基本贪心策略/反悔/区间/字典序/数学/思维/脑筋急转弯/构造）](https://leetcode.cn/discuss/post/3091107/fen-xiang-gun-ti-dan-tan-xin-ji-ben-tan-k58yb/)
+11. [链表、树与回溯（前后指针/快慢指针/DFS/BFS/直径/LCA）](https://leetcode.cn/discuss/post/3142882/fen-xiang-gun-ti-dan-lian-biao-er-cha-sh-6srp/)
+12. [字符串（KMP/Z函数/Manacher/字符串哈希/AC自动机/后缀数组/子序列自动机）](https://leetcode.cn/discuss/post/3144832/fen-xiang-gun-ti-dan-zi-fu-chuan-kmpzhan-ugt4/)
