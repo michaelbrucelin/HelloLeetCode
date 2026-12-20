@@ -26,7 +26,7 @@ func subArrayRanges(nums []int) (ans int64) {
 - 时间复杂度：$O(n^2)$，其中 $n$ 是数组 $nums$ 的长度。
 - 空间复杂度：$O(1)$，我们只需要常数的空间保存若干变量。
 
-#### 方法二：单调栈 $+$ 计算每个元素对答案的贡献
+#### 方法二：单调栈 + 计算每个元素对答案的贡献
 
 不了解单调栈的同学请看 [单调栈【基础算法精讲 26】](https://leetcode.cn/link/?target=https%3A%2F%2Fwww.bilibili.com%2Fvideo%2FBV1VN411J7S7%2F)。
 
