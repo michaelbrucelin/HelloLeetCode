@@ -1,0 +1,275 @@
+### [暴力 DFS（Python/Java/C++/Go）](https://leetcode.cn/problems/check-if-an-original-string-exists-given-two-encoded-strings/solutions/1075925/ji-yi-hua-sou-suo-by-endlesscheng-ll3r/)
+
+例如 $s_1=a2b1, s_2=3ba$。把数字 $x$ 展开成 $x$ 个 $?$ 号（一个 $?$ 号可以匹配一个任意字母），那么有
+
+$$s_1=a??b? \\ s_2=???ba$$
+
+这样就能看出 $s_1$ 和 $s_2$ 是匹配的。
+
+但对于长度 $\ge 2$ 的连续数字，展开方式不止一种。例如 $12$ 既可以是 $1+2=3$ 个 $?$ 号，也可以是 $12$ 个 $?$ 号。
+
+怎么办？暴力 $DFS$ 搜索所有展开方式。
+
+例如 $s_1=a2b1, s_2=3ba$。把 $s_2$ 的 $3$ 展开成 $???$ 后，为了判断后面的 $b$ 对应 $s_1$ 中的数字还是字母，我们必须转去处理 $s_1$ 中的字符。
+
+为了判断现在要处理哪个字符串中的字符，我们可以在 $DFS$ 过程中记录 $s_1$ 当前展开的长度，以及 $s_2$ 当前展开的长度，谁更短就处理谁。但这样做状态数太多了，改成记录 $s_1$ 当前展开的长度与 $s_2$ 当前展开的长度之差更好。
+
+具体地，定义 $dfs(i,j,d)$ 表示已经展开 $s_1[0,i-1]$ 和 $s_2[0,j-1]$，且 $s_1[0,i-1]$ 的展开长度减去 $s_2$ 的展开长度为 $d$。
+
+- 如果 $s_1[i]$ 是数字，那就展开 $s_1[i]$ 以及后面连续的数字。具体地，设连续数字的下标范围为 $[i,r]$，那么枚举 $k=i,i+1,\dots ,r$，把子串 $s_1[i,k]$ 转为整数 $x$，即 $x$ 个 $?$ 号，递归到 $dfs(k+1,j,d+x)$。注意当 $k<r$ 时 $s_1[k+1]$ 仍然是数字，我们会在下一层递归中继续处理后续数字如何展开。
+- 如果 $s_2[j]$ 是数字，那就展开 $s_2[j]$ 以及后面连续的数字，方法同上。
+- 否则，$s_1[i]$ 和 $s_2[j]$ 都是字母（或者下标出界）。
+    - 如果 $d<0$，用 $s_2$ 的一个 $?$ 匹配 $s_1[i]$，递归到 $dfs(i+1,j,d+1)$。
+    - 如果 $d>0$，用 $s_1$ 的一个 $?$ 匹配 $s_2[j]$，递归到 $dfs(i,j+1,d-1)$。
+    - 如果 $d=0$，判断 $s_1[i]$ 和 $s_2[j]$ 是否相等。如果不相等（或者一个是字母另一个下标出界），说明这个搜索分支展开错误，返回 $false$，让上层搜索其他展开方式。如果相等，递归到 $dfs(i+1,j+1,0)$。
+
+递归边界：当 $i=\vert s_1\vert $ 且 $j=\vert s_2\vert $ 时，如果 $d=0$ 匹配成功，返回 $true$；如果 $d\ne 0$，说明两个字符串的展开长度不相等，无法匹配，返回 $false$。
+
+在上述过程中，$s_1$ 展开连续的数字，直到下一个字符是字母（或者到达字符串末尾），接下来一定轮到 $s_2$ 展开数字或匹配字母，直到 $d\le 0$。所以 $s_1$ 一定是从 $d\le 0$ 的状态开始展开连续的数字，由于题目保证连续数字长度不超过 $3$，所以 $d$ 不会超过 $999$。s_2 展开数字的情况同理，$d$ 不会低于 $-999$。所以 $d$ 的范围是 $[-999,999]$。
+
+为避免重复访问同一个状态，用 $vis$ 标记访问过的状态。
+
+```Python
+class Solution:
+    def possiblyEquals(self, s1: str, s2: str) -> bool:
+        n, m = len(s1), len(s2)
+
+        @cache  # 避免重复访问相同状态
+        def dfs(i: int, j: int, d: int) -> bool:
+            if i == n and j == m:
+                return d == 0
+
+            # 展开 s1 的数字
+            if i < n and s1[i].isdigit():
+                x = 0
+                k = i
+                while k < n and s1[k].isdigit():
+                    x = x * 10 + int(s1[k])
+                    if dfs(k + 1, j, d + x):
+                        return True
+                    k += 1
+                return False  # 所有展开方式都无法匹配
+
+            # 展开 s2 的数字
+            if j < m and s2[j].isdigit():
+                x = 0
+                k = j
+                while k < m and s2[k].isdigit():
+                    x = x * 10 + int(s2[k])
+                    if dfs(i, k + 1, d - x):
+                        return True
+                    k += 1
+                return False  # 所有展开方式都无法匹配
+
+            # 现在 s1[i] 和 s2[j] 都是字母
+            if d < 0:  # s2 的一个问号与字母 s1[i] 匹配
+                return i < n and dfs(i + 1, j, d + 1)
+            if d > 0:  # s1 的一个问号与字母 s2[j] 匹配
+                return j < m and dfs(i, j + 1, d - 1)
+            # 如果一个是字母另一个下标越界，或者两个字母不相等，那么匹配失败，否则继续匹配
+            return i < n and j < m and s1[i] == s2[j] and dfs(i + 1, j + 1, 0)
+
+        return dfs(0, 0, 0)
+```
+
+```Java
+class Solution {
+    private static final int BIAS = 999;
+
+    public boolean possiblyEquals(String s1, String s2) {
+        char[] a = s1.toCharArray();
+        char[] b = s2.toCharArray();
+        boolean[][][] vis = new boolean[a.length + 1][b.length + 1][BIAS * 2 + 1];
+        return dfs(0, 0, 0, a, b, vis);
+    }
+
+    private boolean dfs(int i, int j, int d, char[] s1, char[] s2, boolean[][][] vis) {
+        if (i == s1.length && j == s2.length) {
+            return d == 0;
+        }
+        if (vis[i][j][d + BIAS]) {
+            // 之前访问 (i,j,d) 的时候没有返回 true，那么重复递归也不会返回 true
+            return false;
+        }
+        vis[i][j][d + BIAS] = true;
+
+        // 展开 s1 的数字
+        if (i < s1.length && Character.isDigit(s1[i])) {
+            int x = 0;
+            for (int k = i; k < s1.length && Character.isDigit(s1[k]); k++) {
+                x = x * 10 + s1[k] - '0';
+                if (dfs(k + 1, j, d + x, s1, s2, vis)) {
+                    return true;
+                }
+            }
+            return false; // 所有展开方式都无法匹配
+        }
+
+        // 展开 s2 的数字
+        if (j < s2.length && Character.isDigit(s2[j])) {
+            int x = 0;
+            for (int k = j; k < s2.length && Character.isDigit(s2[k]); k++) {
+                x = x * 10 + s2[k] - '0';
+                if (dfs(i, k + 1, d - x, s1, s2, vis)) {
+                    return true;
+                }
+            }
+            return false; // 所有展开方式都无法匹配
+        }
+
+        // 现在 s1[i] 和 s2[j] 都是字母
+        if (d < 0) { // s2 的一个问号与字母 s1[i] 匹配
+            return i < s1.length && dfs(i + 1, j, d + 1, s1, s2, vis);
+        }
+        if (d > 0) { // s1 的一个问号与字母 s2[j] 匹配
+            return j < s2.length && dfs(i, j + 1, d - 1, s1, s2, vis);
+        }
+        // 如果一个是字母另一个下标越界，或者两个字母不相等，那么匹配失败，否则继续匹配
+        return i < s1.length && j < s2.length && s1[i] == s2[j] && dfs(i + 1, j + 1, 0, s1, s2, vis);
+    }
+}
+```
+
+```C++
+class Solution {
+public:
+    bool possiblyEquals(string s1, string s2) {
+        constexpr int BIAS = 999;
+        int n = s1.size(), m = s2.size();
+        vector vis(n + 1, vector<array<int8_t, BIAS * 2 + 1>>(m + 1));
+
+        auto dfs = [&](this auto&& dfs, int i, int j, int d) -> bool {
+            if (i == n && j == m) {
+                return d == 0;
+            }
+            if (vis[i][j][d + BIAS]) {
+                // 之前访问 (i,j,d) 的时候没有返回 true，那么重复递归也不会返回 true
+                return false;
+            }
+            vis[i][j][d + BIAS] = true;
+
+            // 展开 s1 的数字
+            if (i < n && isdigit(s1[i])) {
+                int x = 0;
+                for (int k = i; k < n && isdigit(s1[k]); k++) {
+                    x = x * 10 + s1[k] - '0';
+                    if (dfs(k + 1, j, d + x)) {
+                        return true;
+                    }
+                }
+                return false; // 所有展开方式都无法匹配
+            }
+
+            // 展开 s2 的数字
+            if (j < m && isdigit(s2[j])) {
+                int x = 0;
+                for (int k = j; k < m && isdigit(s2[k]); k++) {
+                    x = x * 10 + s2[k] - '0';
+                    if (dfs(i, k + 1, d - x)) {
+                        return true;
+                    }
+                }
+                return false; // 所有展开方式都无法匹配
+            }
+
+            // 现在 s1[i] 和 s2[j] 都是字母
+            if (d < 0) { // s2 的一个问号与字母 s1[i] 匹配
+                return i < n && dfs(i + 1, j, d + 1);
+            }
+            if (d > 0) { // s1 的一个问号与字母 s2[j] 匹配
+                return j < m && dfs(i, j + 1, d - 1);
+            }
+            // 如果一个是字母另一个下标越界，或者两个字母不相等，那么匹配失败，否则继续匹配
+            return i < n && j < m && s1[i] == s2[j] && dfs(i + 1, j + 1, 0);
+        };
+
+        return dfs(0, 0, 0);
+    }
+};
+```
+
+```Go
+func possiblyEquals(s1, s2 string) bool {
+    const bias = 999
+    const mx = bias*2 + 1
+    n, m := len(s1), len(s2)
+    vis := make([][][mx]bool, n+1)
+    for i := range vis {
+        vis[i] = make([][mx]bool, m+1)
+    }
+
+    var dfs func(int, int, int) bool
+    dfs = func(i, j, d int) bool {
+        if i == n && j == m {
+            return d == 0
+        }
+        if vis[i][j][d+bias] {
+            // 之前访问 (i,j,d) 的时候没有返回 true，那么重复递归也不会返回 true
+            return false
+        }
+        vis[i][j][d+bias] = true
+
+        // 展开 s1 的数字
+        if i < n && unicode.IsDigit(rune(s1[i])) {
+            x := 0
+            for k := i; k < n && unicode.IsDigit(rune(s1[k])); k++ {
+                x = x*10 + int(s1[k]-'0')
+                if dfs(k+1, j, d+x) {
+                    return true
+                }
+            }
+            return false // 所有展开方式都无法匹配
+        }
+
+        // 展开 s2 的数字
+        if j < m && unicode.IsDigit(rune(s2[j])) {
+            x := 0
+            for k := j; k < m && unicode.IsDigit(rune(s2[k])); k++ {
+                x = x*10 + int(s2[k]-'0')
+                if dfs(i, k+1, d-x) {
+                    return true
+                }
+            }
+            return false // 所有展开方式都无法匹配
+        }
+
+        // 现在 s1[i] 和 s2[j] 都是字母
+        if d < 0 { // s2 的一个问号与字母 s1[i] 匹配
+            return i < n && dfs(i+1, j, d+1)
+        }
+        if d > 0 { // s1 的一个问号与字母 s2[j] 匹配
+            return j < m && dfs(i, j+1, d-1)
+        }
+        // 如果一个是字母另一个下标越界，或者两个字母不相等，那么匹配失败，否则继续匹配
+        return i < n && j < m && s1[i] == s2[j] && dfs(i+1, j+1, 0)
+    }
+
+    return dfs(0, 0, 0)
+}
+```
+
+#### 复杂度分析
+
+- 时间复杂度：$O(nmD)$，其中 $n$ 是 $s_1$ 的长度，$m$ 是 $s_2$ 的长度，$D\le 999$。
+- 空间复杂度：$O(nmD)$。
+
+#### 专题训练
+
+见下面动态规划题单的「**§7.6 多维 DP**」。
+
+#### 分类题单
+
+[如何科学刷题？](https://leetcode.cn/discuss/post/3141566/ru-he-ke-xue-shua-ti-by-endlesscheng-q3yd/)
+
+1. [滑动窗口与双指针（定长/不定长/单序列/双序列/三指针/分组循环）](https://leetcode.cn/discuss/post/3578981/ti-dan-hua-dong-chuang-kou-ding-chang-bu-rzz7/)
+2. [二分算法（二分答案/最小化最大值/最大化最小值/第K小）](https://leetcode.cn/discuss/post/3579164/ti-dan-er-fen-suan-fa-er-fen-da-an-zui-x-3rqn/)
+3. [单调栈（基础/矩形面积/贡献法/最小字典序）](https://leetcode.cn/discuss/post/3579480/ti-dan-dan-diao-zhan-ju-xing-xi-lie-zi-d-u4hk/)
+4. [网格图（DFS/BFS/综合应用）](https://leetcode.cn/discuss/post/3580195/fen-xiang-gun-ti-dan-wang-ge-tu-dfsbfszo-l3pa/)
+5. [位运算（基础/性质/拆位/试填/恒等式/思维）](https://leetcode.cn/discuss/post/3580371/fen-xiang-gun-ti-dan-wei-yun-suan-ji-chu-nth4/)
+6. [图论算法（DFS/BFS/拓扑排序/基环树/最短路/最小生成树/网络流）](https://leetcode.cn/discuss/post/3581143/fen-xiang-gun-ti-dan-tu-lun-suan-fa-dfsb-qyux/)
+7. [动态规划（入门/背包/划分/状态机/区间/状压/数位/数据结构优化/树形/博弈/概率期望）](https://leetcode.cn/discuss/post/3581838/fen-xiang-gun-ti-dan-dong-tai-gui-hua-ru-007o/)
+8. [常用数据结构（前缀和/差分/栈/队列/堆/字典树/并查集/树状数组/线段树）](https://leetcode.cn/discuss/post/3583665/fen-xiang-gun-ti-dan-chang-yong-shu-ju-j-bvmv/)
+9. [数学算法（数论/组合/概率期望/博弈/计算几何/随机算法）](https://leetcode.cn/discuss/post/3584388/fen-xiang-gun-ti-dan-shu-xue-suan-fa-shu-gcai/)
+10. [贪心与思维（基本贪心策略/反悔/区间/字典序/数学/思维/脑筋急转弯/构造）](https://leetcode.cn/discuss/post/3091107/fen-xiang-gun-ti-dan-tan-xin-ji-ben-tan-k58yb/)
+11. [链表、树与回溯（前后指针/快慢指针/DFS/BFS/直径/LCA）](https://leetcode.cn/discuss/post/3142882/fen-xiang-gun-ti-dan-lian-biao-er-cha-sh-6srp/)
+12. [字符串（KMP/Z函数/Manacher/字符串哈希/AC自动机/后缀数组/子序列自动机）](https://leetcode.cn/discuss/post/3144832/fen-xiang-gun-ti-dan-zi-fu-chuan-kmpzhan-ugt4/)
