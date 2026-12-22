@@ -1,4 +1,4 @@
-version=1
+version=2.4
 
 # This file caches language service data to improve the performance of C# Dev Kit.
 # It is not intended for manual editing. It can safely be deleted and will be
@@ -8,21 +8,26 @@ version=1
 #   "dotnet.projectsystem.cacheInProjectFolder": true
 
 [project]
+project=LeetCode.csproj
 language=C#
 primary
 lastDtbSucceeded
 
 [properties]
 AssemblyName=LeetCode
-CommandLineArgsForDesignTimeEvaluation=-langversion:12.0 -define:TRACE
-CompilerGeneratedFilesOutputPath=
+BaseIntermediateOutputPath=obj/
+BaseOutputPath=bin/
+DebugSymbols=true
+HotReloadBrowserToolsEnabled=false
+IntermediateOutputPath=obj/Debug/net8.0/
 MaxSupportedLangVersion=12.0
+Optimize=false
+OutputType=Exe
 ProjectAssetsFile=<PATH>obj/project.assets.json
 RootNamespace=LeetCode
-RunAnalyzers=
-RunAnalyzersDuringLiveAnalysis=
-SolutionPath=*Undefined*
+TargetFramework=net8.0
 TargetFrameworkIdentifier=.NETCoreApp
+TargetFrameworkVersion=v8.0
 TargetPath=<PATH>bin/Debug/net8.0/LeetCode.dll
 TargetRefPath=<PATH>obj/Debug/net8.0/ref/LeetCode.dll
 TemporaryDependencyNodeTargetIdentifier=net8.0
@@ -42,8 +47,8 @@ TemporaryDependencyNodeTargetIdentifier=net8.0
 /debug:portable
 /filealign:512
 /optimize-
-/out:obj\Debug\net8.0\LeetCode.dll
-/refout:obj\Debug\net8.0\refint\LeetCode.dll
+/out:obj/Debug/net8.0/LeetCode.dll
+/refout:obj/Debug/net8.0/refint/LeetCode.dll
 /target:exe
 /warnaserror-
 /utf8output
@@ -52,1511 +57,1831 @@ TemporaryDependencyNodeTargetIdentifier=net8.0
 /warnaserror+:NU1605,SYSLIB0011
 
 [sourceFiles]
-Interview/Interview0101/
- Interface0101.cs
- Solution0101.cs
-Interview/Interview0102/
- Interface0102.cs
- Solution0102.cs
-Interview/Interview0103/
- Interface0103.cs
- Solution0103.cs
- Test0103.cs
-Interview/Interview0104/
- Interface0104.cs
- Solution0104.cs
-Interview/Interview0106/
- Interface0106.cs
- Solution0106.cs
-Interview/Interview0107/
- Interface0107.cs
- Solution0107.cs
-Interview/Interview0108/
- Interface0108.cs
- Solution0108.cs
-Interview/Interview0109/
- Interface0109.cs
- Solution0109.cs
-Interview/Interview0201/
- Interface0201.cs
+Interview/
+ Interview0101/
+  Interface0101.cs
+  Solution0101.cs
+ Interview0102/
+  Interface0102.cs
+  Solution0102.cs
+ Interview0103/
+  Interface0103.cs
+  Solution0103.cs
+  Test0103.cs
+ Interview0104/
+  Interface0104.cs
+  Solution0104.cs
+ Interview0105/
+  Interface0105.cs
+  Solution0105.cs
+ Interview0106/
+  Interface0106.cs
+  Solution0106.cs
+ Interview0107/
+  Interface0107.cs
+  Solution0107.cs
+ Interview0108/
+  Interface0108.cs
+  Solution0108.cs
+ Interview0109/
+  Interface0109.cs
+  Solution0109.cs
+ Interview0201/
+  Interface0201.cs
+  ListNode.cs
+  Solution0201.cs
+  Solution0201_2.cs
+ Interview0202/
+  Interface0202.cs
+  ListNode.cs
+  Solution0202.cs
+ Interview0203/
+  Interface0203.cs
+  ListNode.cs
+  Solution0203.cs
+  Solution0203_2.cs
+  Test0203.cs
+ Interview0204/
+  Interface0204.cs
+  ListNode.cs
+  Solution0204.cs
+ Interview0205/
+  Interface0205.cs
+  ListNode.cs
+  Solution0205.cs
+ Interview0206/
+  Interface0206.cs
+  ListNode.cs
+  Solution0206.cs
+  Solution0206_2.cs
+  Test0206.cs
+ Interview0207/
+  Interface0207.cs
+  ListNode.cs
+  Solution0207.cs
+  Solution0207_2.cs
+ Interview0208/
+  Interface0208.cs
+  ListNode.cs
+  Solution0208.cs
+  Solution0208_2.cs
+ Interview0301/
+  Interface0301.cs
+  Solution0301.cs
+ Interview0302/
+  Interface0302.cs
+  Solution0302.cs
+ Interview0303/
+  Interface0303.cs
+  Solution0303.cs
+ Interview0304/
+  Interface0304.cs
+  Solution0304.cs
+ Interview0305/
+  Interface0305.cs
+  Solution0305.cs
+ Interview0306/
+  Interface0306.cs
+  Solution0306.cs
+  Test0306.cs
+ Interview0401/
+  Interface0401.cs
+  Solution0401.cs
+ Interview0402/
+  Interface0402.cs
+  Solution0402.cs
+  Test0402.cs
+  TreeNode.cs
+ Interview0403/
+  Interface0403.cs
+  ListNode.cs
+  Solution0403.cs
+  Solution0403_2.cs
+  TreeNode.cs
+ Interview0404/
+  Interface0404.cs
+  Solution0404.cs
+  Solution0404_err.cs
+  TreeNode.cs
+ Interview0405/
+  Interface0405.cs
+  Solution0405.cs
+  TreeNode.cs
+ Interview0406/
+  Interface0406.cs
+  Solution0406.cs
+  TreeNode.cs
+ Interview0408/
+  Interface0408.cs
+  Solution0408.cs
+  Solution0408_ai.cs
+  TreeNode.cs
+ Interview0409/
+  Interface0409.cs
+  Solution0409.cs
+  Test0409.cs
+  TreeNode.cs
+ Interview0410/
+  Interface0410.cs
+  Solution0410.cs
+  TreeNode.cs
+ Interview0501/
+  Interface0501.cs
+  Solution0501.cs
+ Interview0502/
+  Interface0502.cs
+  Solution0502.cs
+  Test0502.cs
+ Interview0503/
+  Interface0503.cs
+  Solution0503.cs
+  Solution0503_api.cs
+  Test0503.cs
+ Interview0504/
+  Interface0504.cs
+  Solution0504.cs
+  Test0504.cs
+ Interview0506/
+  Interface0506.cs
+  Solution0506.cs
+  Solution0506_2.cs
+ Interview0507/
+  Interface0507.cs
+  Solution0507.cs
+  Test0507.cs
+ Interview0508/
+  Interface0508.cs
+  Solution0508.cs
+  Test0508.cs
+ Interview0801/
+  Interface0801.cs
+  Solution0801.cs
+  Solution0801_2.cs
+  Test0801.cs
+ Interview0802/
+  Interface0802.cs
+  Solution0802.cs
+  Test0802.cs
+ Interview0803/
+  Interface0803.cs
+  Solution0803.cs
+  Solution0803_api.cs
+ Interview0804/
+  Interface0804.cs
+  Solution0804.cs
+ Interview0805/
+  Interface0805.cs
+  Solution0805.cs
+  Solution0805_2.cs
+ Interview0806/
+  Interface0806.cs
+  Solution0806.cs
+  Solution0806_2.cs
+  Test0806.cs
+ Interview0807/
+  Interface0807.cs
+  Solution0807.cs
+  Solution0807_2.cs
+  Solution0807_oth.cs
+  Test0807.cs
+ Interview0809/
+  Interface0809.cs
+  Solution0809.cs
+  Solution0809_2.cs
+  Test0809.cs
+ Interview0810/
+  Interface0810.cs
+  Solution0810.cs
+  Solution0810_2.cs
+ Interview0811/
+  Interface0811.cs
+  Solution0811.cs
+  Solution0811_err.cs
+ Interview0812/
+  Interface0812.cs
+  Solution0812.cs
+ Interview0813/
+  Interface0813.cs
+  Solution0813.cs
+ Interview0814/
+  Interface0814.cs
+  Solution0814.cs
+ Interview1001/
+  Interface1001.cs
+  Solution1001.cs
+ Interview1002/
+  Interface1002.cs
+  Solution1002.cs
+ Interview1003/
+  Interface1003.cs
+  Solution1003.cs
+  Test1003.cs
+ Interview1005/
+  Interface1005.cs
+  Solution1005.cs
+ Interview1009/
+  Interface1009.cs
+  Solution1009.cs
+ Interview1010/
+  Interface1010.cs
+  Solution1010.cs
+  Test1010.cs
+ Interview1011/
+  Interface1011.cs
+  Solution1011.cs
+ Interview1601/
+  Interface1601.cs
+  Solution1601.cs
+  Solution1601_api.cs
+ Interview1602/
+  Interface1602.cs
+  Solution1602.cs
+  Solution1602_2.cs
+ Interview1603/
+  Interface1603.cs
+  Solution1603.cs
+  Test1603.cs
+ Interview1604/
+  Interface1604.cs
+  Solution1604.cs
+ Interview1605/
+  Interface1605.cs
+  Solution1605.cs
+  Test1605.cs
+ Interview1606/
+  Interface1606.cs
+  Solution1606.cs
+ Interview1607/
+  Interface1607.cs
+  Solution1607.cs
+ Interview1608/Interface1608.cs
+ Interview1609/
+  Interface1609.cs
+  Solution1609.cs
+ Interview1610/
+  Interface1610.cs
+  Solution1610.cs
+ Interview1611/
+  Interface1611.cs
+  Solution1611.cs
+ Interview1613/
+  Interface1613.cs
+  Solution1613.cs
+ Interview1614/
+  Interface1614.cs
+  Solution1614.cs
+ Interview1615/
+  Interface1615.cs
+  Solution1615.cs
+ Interview1616/
+  Interface1616.cs
+  Solution1616.cs
+ Interview1617/
+  Interface1617.cs
+  Solution1617.cs
+  Solution1617_2.cs
+  Test1617.cs
+ Interview1618/
+  Interface1618.cs
+  Solution1618.cs
+ Interview1619/
+  Interface1619.cs
+  Solution1619.cs
+  Solution1619_2.cs
+  Test1619.cs
+ Interview1620/
+  Interface1620.cs
+  Solution1620.cs
+ Interview1621/
+  Interface1621.cs
+  Solution1621.cs
+ Interview1622/
+  Interface1622.cs
+  Solution1622.cs
+  Test1622.cs
+ Interview1624/
+  Interface1624.cs
+  Solution1624.cs
+ Interview1625/
+  Interface1625.cs
+  Solution1625.cs
+  Test1625.cs
+ Interview1626/
+  Interface1626.cs
+  Solution1626.cs
+  Test1626.cs
+ Interview1701/
+  Interface1701.cs
+  Solution1701.cs
+ Interview1704/
+  Interface1704.cs
+  Solution1704.cs
+ Interview1705/
+  Interface1705.cs
+  Solution1705.cs
+  Solution1705_2.cs
+  Test1705.cs
+ Interview1706/
+  Interface1706.cs
+  Solution1706.cs
+  Test1706.cs
+ Interview1707/
+  Interface1707.cs
+  Solution1707.cs
+  Test1707.cs
+ Interview1709/
+  Interface1709.cs
+  Solution1709.cs
+  Solution1709_2.cs
+  Test1709.cs
+ Interview1710/
+  Interface1710.cs
+  Solution1710.cs
+ Interview1711/
+  Interface1711.cs
+  Solution1711.cs
+  Solution1711_2.cs
+ Interview1712/
+  Interface1712.cs
+  Solution1712.cs
+  Solution1712_2.cs
+  Solution1712_3.cs
+  Solution1712_4.cs
+  TreeNode.cs
+ Interview1713/
+  Interface1713.cs
+  Solution1713.cs
+  Solution1713_2.cs
+ Interview1714/
+  Interface1714.cs
+  Solution1714.cs
+  Solution1714_2.cs
+ Interview1716/
+  Interface1716.cs
+  Solution1716.cs
+ Interview1717/
+  Interface1717.cs
+  Solution1717.cs
+ Interview1719/
+  Interface1719.cs
+  Solution1719.cs
+  Solution1719_3_1.cs
+  Solution1719_3_2.cs
+  Test1719.cs
+ Interview1720/
+  Interface1720.cs
+  Solution1720.cs
+ Interview1723/
+  Interface1723.cs
+  Solution1723.cs
+ Interview1724/
+  Interface1724.cs
+  Solution1724.cs
+ Interview1725/
+  Interface1725.cs
+  Solution1725.cs
+  Solution1725_2.cs
+LCP/
+ LCP0001/
+  Interface0001.cs
+  Solution0001.cs
+ LCP0002/
+  Interface0002.cs
+  Solution0002.cs
+ LCP0005/
+  Interface0005.cs
+  Solution0005.cs
+ LCP0006/
+  Interface0006.cs
+  Solution0006.cs
+ LCP0007/
+  Interface0007.cs
+  Solution0007.cs
+  Solution0007_2.cs
+  Solution0007_2_2.cs
+  Solution0007_2_3.cs
+ LCP0009/
+  Interface0009.cs
+  Solution0009.cs
+  Solution0009_oth.cs
+  Test0009.cs
+ LCP0011/
+  Interface0011.cs
+  Solution0011.cs
+ LCP0014/Interface0014.cs
+ LCP0017/
+  Interface0017.cs
+  Solution0017.cs
+  Solution0017_2.cs
+  Solution0017_3.cs
+ LCP0018/
+  Interface0018.cs
+  Solution0018.cs
+  Test0018.cs
+ LCP0019/
+  Interface0019.cs
+  Solution0019.cs
+ LCP0022/
+  Interface0022.cs
+  Solution0022.cs
+  Test0022.cs
+ LCP0027/Interface0027.cs
+ LCP0028/
+  Interface0028.cs
+  Solution0028.cs
+ LCP0029/
+  Interface0029.cs
+  Solution0029.cs
+  Test0029.cs
+ LCP0030/
+  Interface0030.cs
+  Solution0030.cs
+  Solution0030_2.cs
+  Solution0030_3.cs
+  Test0030.cs
+ LCP0033/
+  Interface0033.cs
+  Solution0033.cs
+  Test0033.cs
+ LCP0034/
+  Interface0034.cs
+  Solution0034.cs
+  Test0034.cs
+  TreeNode.cs
+ LCP0037/Interface0037.cs
+ LCP0039/
+  Interface0039.cs
+  Solution0039.cs
+ LCP0040/
+  Interface0040.cs
+  Solution0040.cs
+  Test0040.cs
+ LCP0041/
+  Interface0041.cs
+  Solution0041.cs
+  Test0041.cs
+ LCP0044/
+  Interface0044.cs
+  Solution0044.cs
+  Solution0044_2.cs
+  TreeNode.cs
+ LCP0048/Interface0048.cs
+ LCP0050/
+  Interface0050.cs
+  Solution0050.cs
+ LCP0051/
+  Interface0051.cs
+  Solution0051.cs
+  Solution0051_2.cs
+  Test0051.cs
+ LCP0052/
+  Interface0052.cs
+  Solution0052.cs
+  Solution0052_err.cs
+  Test0052.cs
+  TreeNode.cs
+ LCP0055/
+  Interface0055.cs
+  Solution0055.cs
+  Solution0055_api.cs
+ LCP0059/Interface0059.cs
+ LCP0060/
+  Interface0060.cs
+  TreeNode.cs
+ LCP0061/
+  Interface0061.cs
+  Solution0061.cs
+  Solution0061_2.cs
+ LCP0063/Interface0063.cs
+ LCP0064/
+  Interface0064.cs
+  TreeNode.cs
+ LCP0066/
+  Interface0066.cs
+  Solution0066.cs
+ LCP0067/
+  Interface0067.cs
+  Solution0067.cs
+  Solution0067_off_2.cs
+  TreeNode.cs
+ LCP0068/
+  Interface0068.cs
+  Solution0068.cs
+  Test0068.cs
+ LCP0072/
+  Interface0072.cs
+  Solution0072.cs
+ LCP0077/
+  Interface0077.cs
+  Solution0077.cs
+ LCP0078/
+  Interface0078.cs
+  Solution0078.cs
+LCR/
+ LCR0001/
+  Interface0001.cs
+  Solution0001.cs
+  Solution0001_2.cs
+ LCR0002/
+  Interface0002.cs
+  Solution0002.cs
+  Test0002.cs
+ LCR0003/
+  Interface0003.cs
+  Solution0003.cs
+  Solution0003_2.cs
+ LCR0004/
+  Interface0004.cs
+  Solution0004.cs
+ LCR0005/
+  Interface0005.cs
+  Solution0005.cs
+ LCR0006/
+  Interface0006.cs
+  Solution0006.cs
+ LCR0008/
+  Interface0008.cs
+  Solution0008.cs
+ LCR0009/
+  Interface0009.cs
+  Solution0009.cs
+ LCR0010/
+  Interface0010.cs
+  Solution0010.cs
+ LCR0011/
+  Interface0011.cs
+  Solution0011.cs
+ LCR0012/
+  Interface0012.cs
+  Solution0012.cs
+ LCR0013/
+  Interface0013.cs
+  Solution0013.cs
+ LCR0014/
+  Interface0014.cs
+  Solution0014.cs
+  Test0014.cs
+ LCR0017/
+  Interface0017.cs
+  Solution0017.cs
+  Test0017.cs
+ LCR0018/
+  Interface0018.cs
+  Solution0018.cs
+ LCR0019/
+  Interface0019.cs
+  Solution0019.cs
+ LCR0020/
+  Interface0020.cs
+  Solution0020.cs
+ LCR0021/
+  Interface0021.cs
+  Solution0021.cs
+ LCR0022/
+  Interface0022.cs
+  ListNode.cs
+  Solution0022.cs
+ LCR0023/
+  Interface0023.cs
+  ListNode.cs
+  Solution0023.cs
+ LCR0024/
+  Interface0024.cs
+  ListNode.cs
+  Solution0024.cs
+  Solution0024_2.cs
+ LCR0025/
+  Interface0025.cs
+  ListNode.cs
+  Solution0025.cs
+ LCR0026/
+  Interface0026.cs
+  ListNode.cs
+  Solution0026.cs
+ LCR0027/
+  Interface0027.cs
+  ListNode.cs
+  Solution0027.cs
+  Solution0027_2.cs
+ LCR0028/
+  Interface0028.cs
+  Node.cs
+  Solution0028.cs
+  Solution0028_2.cs
+ LCR0030/
+  Interface0030.cs
+  Solution0030.cs
+  Solution0030_err.cs
+ LCR0031/
+  Interface0031.cs
+  LinkedNode.cs
+  Solution0031.cs
+  Test0031.cs
+ LCR0032/
+  Interface0032.cs
+  Solution0032.cs
+ LCR0033/
+  Interface0033.cs
+  Solution0033.cs
+  Solution0033_2.cs
+ LCR0034/
+  Interface0034.cs
+  Solution0034.cs
+  Test0034.cs
+ LCR0035/
+  Interface0035.cs
+  Solution0035.cs
+ LCR0036/
+  Interface0036.cs
+  Solution0036.cs
+ LCR0038/
+  Interface0038.cs
+  Solution0038.cs
+ LCR0041/
+  Interface0041.cs
+  Solution0041.cs
+ LCR0042/
+  Interface0042.cs
+  Solution0042.cs
+ LCR0043/
+  Interface0043.cs
+  Solution0043.cs
+  TreeNode.cs
+ LCR0044/
+  Interface0044.cs
+  Solution0044.cs
+  Solution0044_2.cs
+  TreeNode.cs
+ LCR0045/
+  Interface0045.cs
+  Solution0045.cs
+  Solution0045_2.cs
+  TreeNode.cs
+ LCR0046/
+  Interface0046.cs
+  Solution0046.cs
+  Solution0046_2.cs
+  TreeNode.cs
+ LCR0047/
+  Interface0047.cs
+  Solution0047.cs
+  TreeNode.cs
+ LCR0049/
+  Interface0049.cs
+  Solution0049.cs
+  Solution0049_2.cs
+  TreeNode.cs
+ LCR0052/
+  Interface0052.cs
+  Solution0052.cs
+  Solution0052_2.cs
+  TreeNode.cs
+ LCR0054/
+  Interface0054.cs
+  Solution0054.cs
+  Solution0054_2.cs
+  TreeNode.cs
+ LCR0055/
+  Interface0055.cs
+  Solution0055.cs
+  Solution0055_2.cs
+  TreeNode.cs
+ LCR0056/
+  Interface0056.cs
+  Solution0056.cs
+  Solution0056_2.cs
+  Solution0056_3.cs
+  Solution0056_3_2.cs
+  Test0056.cs
+  TreeNode.cs
+ LCR0058/
+  Interface0058.cs
+  Solution0058.cs
+ LCR0059/
+  Interface0059.cs
+  Solution0059.cs
+ LCR0060/
+  Interface0060.cs
+  Solution0060.cs
+ LCR0061/
+  Interface0061.cs
+  Solution0061.cs
+ LCR0062/
+  Interface0062.cs
+  Solution0062.cs
+  Solution0062_2.cs
+ LCR0063/
+  Interface0063.cs
+  Solution0063.cs
+  Test0063.cs
+ LCR0064/
+  Interface0064.cs
+  Solution0064.cs
+  Solution0064_2.cs
+ LCR0065/
+  Interface0065.cs
+  Solution0065.cs
+ LCR0066/
+  Interface0066.cs
+  Solution0066.cs
+  Solution0066_2.cs
+  Solution0066_3.cs
+ LCR0067/
+  Interface0067.cs
+  Solution0067.cs
+  Solution0067_2.cs
+ LCR0068/
+  Interface0068.cs
+  Solution0068.cs
+ LCR0069/
+  Interface0069.cs
+  Solution0069.cs
+  Solution0069_2.cs
+ LCR0070/
+  Interface0070.cs
+  Solution0070.cs
+  Solution0070_2.cs
+  Test0070.cs
+ LCR0071/
+  Interface0071.cs
+  Solution0071.cs
+  Test0071.cs
+ LCR0072/
+  Interface0072.cs
+  Solution0072.cs
+ LCR0073/
+  Interface0073.cs
+  Solution0073.cs
+ LCR0075/
+  Interface0075.cs
+  Solution0075.cs
+  Solution0075_2.cs
+ LCR0076/
+  Interface0076.cs
+  Solution0076.cs
+  Solution0076_2.cs
+  Test0076.cs
+ LCR0078/
+  Interface0078.cs
+  ListNode.cs
+  Solution0078.cs
+  Solution0078_2.cs
+ LCR0079/
+  Interface0079.cs
+  Solution0079.cs
+  Solution0079_2.cs
+  Solution0079_3.cs
+ LCR0080/
+  Interface0080.cs
+  Solution0080.cs
+  Solution0080_2.cs
+  Solution0080_3.cs
+ LCR0081/
+  Interface0081.cs
+  Solution0081.cs
+ LCR0083/
+  Interface0083.cs
+  Solution0083.cs
+  Solution0083_2.cs
+  Solution0083_3.cs
+  Solution0083_4.cs
+ LCR0085/
+  Interface0085.cs
+  Solution0085.cs
+  Solution0085_2.cs
+ LCR0086/
+  Interface0086.cs
+  Solution0086.cs
+ LCR0087/
+  Interface0087.cs
+  Solution0087.cs
+ LCR0088/
+  Interface0088.cs
+  Solution0088.cs
+ LCR0089/
+  Interface0089.cs
+  Solution0089.cs
+ LCR0091/
+  Interface0091.cs
+  Solution0091.cs
+ LCR0092/
+  Interface0092.cs
+  Solution0092.cs
+ LCR0093/
+  Interface0093.cs
+  Solution0093.cs
+ LCR0095/
+  Interface0095.cs
+  Solution0095.cs
+ LCR0096/
+  Interface0096.cs
+  Solution0096.cs
+ LCR0098/
+  Interface0098.cs
+  Solution0098.cs
+ LCR0099/
+  Interface0099.cs
+  Solution0099.cs
+ LCR0100/
+  Interface0100.cs
+  Solution0100.cs
+ LCR0101/
+  Interface0101.cs
+  Solution0101.cs
+ LCR0103/
+  Interface0103.cs
+  Solution0103.cs
+ LCR0105/
+  Interface0105.cs
+  Solution0105.cs
+  Solution0105_2.cs
+  Solution0105_3.cs
+ LCR0106/
+  Interface0106.cs
+  Solution0106.cs
+ LCR0107/
+  Interface0107.cs
+  Solution0107.cs
+ LCR0109/
+  Interface0109.cs
+  Solution0109.cs
+  Test0109.cs
+ LCR0110/
+  Interface0110.cs
+  Solution0110.cs
+  Solution0110_2.cs
+ LCR0111/
+  Interface0111.cs
+  Solution0111.cs
+  Solution0111_err.cs
+  Test0111.cs
+ LCR0112/
+  Interface0112.cs
+  Solution0112.cs
+ LCR0113/
+  Interface0113.cs
+  Solution0113.cs
+ LCR0115/Interface0115.cs
+ LCR0116/
+  Interface0116.cs
+  Solution0116.cs
+  Solution0116_2.cs
+ LCR0117/
+  Interface0117.cs
+  Solution0117.cs
+  Solution0117_2.cs
+  Test0117.cs
+ LCR0118/
+  Interface0118.cs
+  Solution0118.cs
+  Solution0118_2.cs
+ LCR0120/
+  Interface0120.cs
+  Solution0120.cs
+ LCR0121/
+  Interface0121.cs
+  Solution0121_err.cs
+  Test0121.cs
+ LCR0122/
+  Interface0122.cs
+  Solution0122.cs
+ LCR0123/
+  Interface0123.cs
+  ListNode.cs
+  Solution0123.cs
+  Solution0123_2.cs
+ LCR0124/
+  Interface0124.cs
+  Solution0124.cs
+  TreeNode.cs
+ LCR0125/
+  Interface0125.cs
+  Solution0125.cs
+ LCR0126/
+  Interface0126.cs
+  Solution0126.cs
+  Solution0126_2.cs
+ LCR0127/
+  Interface0127.cs
+  Solution0127.cs
+  Solution0127_2.cs
+  Solution0127_3.cs
+ LCR0128/
+  Interface0128.cs
+  Solution0128.cs
+ LCR0129/
+  Interface0129.cs
+  Solution0129.cs
+ LCR0131/
+  Interface0131.cs
+  Solution0131.cs
+ LCR0132/
+  Interface0132.cs
+  Solution0132.cs
+  Solution0132_2.cs
+  Test0132.cs
+ LCR0133/
+  Interface0133.cs
+  Solution0133.cs
+  Solution0133_2.cs
+  Solution0133_3.cs
+ LCR0136/
+  Interface0136.cs
+  ListNode.cs
+  Solution0136.cs
+  Solution0136_2.cs
+ LCR0140/
+  Interface0140.cs
+  ListNode.cs
+  Solution0140.cs
+ LCR0141/
+  Interface0141.cs
+  ListNode.cs
+  Solution0141.cs
+  Solution0141_2.cs
+  Solution0141_3.cs
+ LCR0142/
+  Interface0142.cs
+  ListNode.cs
+  Solution0142.cs
+  Solution0142_2.cs
+ LCR0143/
+  Interface0143.cs
+  Solution0143.cs
+  Solution0143_err.cs
+  Test0143.cs
+  TreeNode.cs
+ LCR0144/
+  Interface0144.cs
+  Solution0144.cs
+  Solution0144_2.cs
+  TreeNode.cs
+ LCR0145/
+  Interface0145.cs
+  Solution0145.cs
+  Solution0145_2.cs
+  Solution0145_3.cs
+  TreeNode.cs
+ LCR0146/
+  Interface0146.cs
+  Solution0146.cs
+ LCR0147/
+  Interface0147.cs
+  Solution0147.cs
+  Solution0147_2.cs
+  Solution0147_3.cs
+  Solution0147_4.cs
+ LCR0148/
+  Interface0148.cs
+  Solution0148.cs
+ LCR0150/
+  Interface0150.cs
+  Solution0150.cs
+  Solution0150_2.cs
+  Solution0150_3.cs
+  TreeNode.cs
+ LCR0151/
+  Interface0151.cs
+  Solution0151.cs
+  TreeNode.cs
+ LCR0152/
+  Interface0152.cs
+  Solution0152.cs
+ LCR0153/
+  Interface0153.cs
+  Solution0153.cs
+  TreeNode.cs
+ LCR0154/
+  Interface0154.cs
+  Node.cs
+  Solution0154.cs
+ LCR0155/
+  Interface0155.cs
+  Node.cs
+  Solution0155.cs
+ LCR0156/
+  Interface0156.cs
+  Solution0156.cs
+  TreeNode.cs
+ LCR0157/
+  Interface0157.cs
+  Solution0157.cs
+  Solution0157_2.cs
+  Test0157.cs
+ LCR0158/
+  Interface0158.cs
+  Solution0158.cs
+ LCR0159/
+  Interface0159.cs
+  Solution0159.cs
+  Solution0159_2.cs
+  Solution0159_3.cs
+  Solution0159_4.cs
+  Solution0159_api.cs
+  Test0159.cs
+ LCR0160/
+  Interface0160.cs
+  Solution0160.cs
+ LCR0161/
+  Interface0161.cs
+  Solution0161.cs
+ LCR0163/
+  Interface0163.cs
+  Solution0163.cs
+ LCR0164/
+  Interface0164.cs
+  Solution0164.cs
+ LCR0168/
+  Interface0168.cs
+  Solution0168_err.cs
+ LCR0169/
+  Interface0169.cs
+  Solution0169.cs
+ LCR0170/
+  Interface0170.cs
+  Solution0170.cs
+ LCR0174/
+  Interface0174.cs
+  Solution0174.cs
+  Solution0174_2.cs
+  TreeNode.cs
+ LCR0175/
+  Interface0175.cs
+  Solution0175.cs
+  Solution0175_2.cs
+  TreeNode.cs
+ LCR0176/
+  Interface0176.cs
+  Solution0176.cs
+  TreeNode.cs
+ LCR0177/
+  Interface0177.cs
+  Solution0177.cs
+ LCR0178/
+  Interface0178.cs
+  Solution0178.cs
+ LCR0179/
+  Interface0179.cs
+  Solution0179.cs
+ LCR0184/
+  Interface0184.cs
+  Solution0184.cs
+ LCR0185/
+  Interface0185.cs
+  Solution0185.cs
+ LCR0186/
+  Interface0186.cs
+  Solution0186.cs
+ LCR0188/
+  Interface0188.cs
+  Solution0188.cs
+ LCR0189/
+  Interface0189.cs
+  Solution0189.cs
+  Solution0189_err.cs
+ LCR0190/
+  Interface0190.cs
+  Solution0190.cs
+ LCR0191/
+  Interface0191.cs
+  Solution0191.cs
+ LCR0193/
+  Interface0193.cs
+  Solution0193.cs
+  TreeNode.cs
+ LCR0194/
+  Interface0194.cs
+  Solution0194.cs
+  Test0194.cs
+  TreeNode.cs
  ListNode.cs
- Solution0201.cs
- Solution0201_2.cs
-Interview/Interview0202/
- Interface0202.cs
- ListNode.cs
- Solution0202.cs
-Interview/Interview0203/
- Interface0203.cs
- ListNode.cs
- Solution0203.cs
- Solution0203_2.cs
- Test0203.cs
-Interview/Interview0206/
- Interface0206.cs
- ListNode.cs
- Solution0206.cs
- Solution0206_2.cs
- Test0206.cs
-Interview/Interview0207/
- Interface0207.cs
- ListNode.cs
- Solution0207.cs
- Solution0207_2.cs
-Interview/Interview0301/
- Interface0301.cs
- Solution0301.cs
-Interview/Interview0302/
- Interface0302.cs
- Solution0302.cs
-Interview/Interview0304/
- Interface0304.cs
- Solution0304.cs
-Interview/Interview0306/
- Interface0306.cs
- Solution0306.cs
- Test0306.cs
-Interview/Interview0401/
- Interface0401.cs
- Solution0401.cs
-Interview/Interview0402/
- Interface0402.cs
- Solution0402.cs
- Test0402.cs
- TreeNode.cs
-Interview/Interview0403/
- Interface0403.cs
- ListNode.cs
- Solution0403.cs
- Solution0403_2.cs
- TreeNode.cs
-Interview/Interview0404/
- Interface0404.cs
- Solution0404.cs
- Solution0404_err.cs
- TreeNode.cs
-Interview/Interview0408/
- Interface0408.cs
- Solution0408.cs
- Solution0408_ai.cs
- TreeNode.cs
-Interview/Interview0501/
- Interface0501.cs
- Solution0501.cs
-Interview/Interview0502/
- Interface0502.cs
- Solution0502.cs
- Test0502.cs
-Interview/Interview0503/
- Interface0503.cs
- Solution0503.cs
- Solution0503_api.cs
- Test0503.cs
-Interview/Interview0506/
- Interface0506.cs
- Solution0506.cs
- Solution0506_2.cs
-Interview/Interview0507/
- Interface0507.cs
- Solution0507.cs
- Test0507.cs
-Interview/Interview0508/
- Interface0508.cs
- Solution0508.cs
- Test0508.cs
-Interview/Interview0801/
- Interface0801.cs
- Solution0801.cs
- Solution0801_2.cs
- Test0801.cs
-Interview/Interview0802/
- Interface0802.cs
- Solution0802.cs
- Test0802.cs
-Interview/Interview0803/
- Interface0803.cs
- Solution0803.cs
- Solution0803_api.cs
-Interview/Interview0804/
- Interface0804.cs
- Solution0804.cs
-Interview/Interview0806/
- Interface0806.cs
- Solution0806.cs
- Solution0806_2.cs
- Test0806.cs
-Interview/Interview0807/
- Interface0807.cs
- Solution0807.cs
- Solution0807_2.cs
- Solution0807_oth.cs
- Test0807.cs
-Interview/Interview0809/
- Interface0809.cs
- Solution0809.cs
- Solution0809_2.cs
- Test0809.cs
-Interview/Interview0810/
- Interface0810.cs
- Solution0810.cs
- Solution0810_2.cs
-Interview/Interview0812/
- Interface0812.cs
- Solution0812.cs
-Interview/Interview0813/
- Interface0813.cs
- Solution0813.cs
-Interview/Interview1001/
- Interface1001.cs
- Solution1001.cs
-Interview/Interview1002/
- Interface1002.cs
- Solution1002.cs
-Interview/Interview1005/
- Interface1005.cs
- Solution1005.cs
-Interview/Interview1010/
- Interface1010.cs
- Solution1010.cs
- Test1010.cs
-Interview/Interview1601/
- Interface1601.cs
- Solution1601.cs
- Solution1601_api.cs
-Interview/Interview1602/
- Interface1602.cs
- Solution1602.cs
- Solution1602_2.cs
-Interview/Interview1605/
- Interface1605.cs
- Solution1605.cs
- Test1605.cs
-Interview/Interview1607/
- Interface1607.cs
- Solution1607.cs
-Interview/Interview1611/
- Interface1611.cs
- Solution1611.cs
-Interview/Interview1615/
- Interface1615.cs
- Solution1615.cs
-Interview/Interview1617/
- Interface1617.cs
- Solution1617.cs
- Solution1617_2.cs
- Test1617.cs
-Interview/Interview1619/
- Interface1619.cs
- Solution1619.cs
- Solution1619_2.cs
- Test1619.cs
-Interview/Interview1620/
- Interface1620.cs
- Solution1620.cs
-Interview/Interview1625/
- Interface1625.cs
- Solution1625.cs
- Test1625.cs
-Interview/Interview1701/
- Interface1701.cs
- Solution1701.cs
-Interview/Interview1704/
- Interface1704.cs
- Solution1704.cs
-Interview/Interview1705/
- Interface1705.cs
- Solution1705.cs
- Solution1705_2.cs
- Test1705.cs
-Interview/Interview1706/
- Interface1706.cs
- Solution1706.cs
- Test1706.cs
-Interview/Interview1709/
- Interface1709.cs
- Solution1709.cs
- Solution1709_2.cs
- Test1709.cs
-Interview/Interview1710/
- Interface1710.cs
- Solution1710.cs
-Interview/Interview1711/
- Interface1711.cs
- Solution1711.cs
- Solution1711_2.cs
-Interview/Interview1712/
- Interface1712.cs
- Solution1712.cs
- Solution1712_2.cs
- Solution1712_3.cs
- Solution1712_4.cs
- TreeNode.cs
-Interview/Interview1713/
- Interface1713.cs
- Solution1713.cs
- Solution1713_2.cs
-Interview/Interview1714/
- Interface1714.cs
- Solution1714.cs
- Solution1714_2.cs
-Interview/Interview1716/
- Interface1716.cs
- Solution1716.cs
-Interview/Interview1717/
- Interface1717.cs
- Solution1717.cs
-Interview/Interview1719/
- Interface1719.cs
- Solution1719.cs
- Solution1719_3_1.cs
- Solution1719_3_2.cs
- Test1719.cs
-Interview/Interview1725/Interface1725.cs
-LCP/LCP0001/
- Interface0001.cs
- Solution0001.cs
-LCP/LCP0002/
- Interface0002.cs
- Solution0002.cs
-LCP/LCP0006/
- Interface0006.cs
- Solution0006.cs
-LCP/LCP0007/
- Interface0007.cs
- Solution0007.cs
- Solution0007_2.cs
- Solution0007_2_2.cs
- Solution0007_2_3.cs
-LCP/LCP0011/
- Interface0011.cs
- Solution0011.cs
-LCP/LCP0017/
- Interface0017.cs
- Solution0017.cs
- Solution0017_2.cs
- Solution0017_3.cs
-LCP/LCP0018/
- Interface0018.cs
- Solution0018.cs
- Test0018.cs
-LCP/LCP0022/
- Interface0022.cs
- Solution0022.cs
- Test0022.cs
-LCP/LCP0028/
- Interface0028.cs
- Solution0028.cs
-LCP/LCP0030/
- Interface0030.cs
- Solution0030.cs
- Solution0030_2.cs
- Solution0030_3.cs
- Test0030.cs
-LCP/LCP0033/
- Interface0033.cs
- Solution0033.cs
- Test0033.cs
-LCP/LCP0039/
- Interface0039.cs
- Solution0039.cs
-LCP/LCP0040/
- Interface0040.cs
- Solution0040.cs
- Test0040.cs
-LCP/LCP0041/
- Interface0041.cs
- Solution0041.cs
- Test0041.cs
-LCP/LCP0044/
- Interface0044.cs
- Solution0044.cs
- Solution0044_2.cs
- TreeNode.cs
-LCP/LCP0050/
- Interface0050.cs
- Solution0050.cs
-LCP/LCP0051/
- Interface0051.cs
- Solution0051.cs
- Solution0051_2.cs
- Test0051.cs
-LCP/LCP0055/
- Interface0055.cs
- Solution0055.cs
- Solution0055_api.cs
-LCP/LCP0061/
- Interface0061.cs
- Solution0061.cs
- Solution0061_2.cs
-LCP/LCP0066/
- Interface0066.cs
- Solution0066.cs
-LCP/LCP0067/
- Interface0067.cs
- Solution0067.cs
- Solution0067_off_2.cs
- TreeNode.cs
-LCP/LCP0068/
- Interface0068.cs
- Solution0068.cs
- Test0068.cs
-LCP/LCP0072/
- Interface0072.cs
- Solution0072.cs
-LCP/LCP0077/
- Interface0077.cs
- Solution0077.cs
-LCR/LCR0001/
- Interface0001.cs
- Solution0001.cs
- Solution0001_2.cs
-LCR/LCR0002/
- Interface0002.cs
- Solution0002.cs
- Test0002.cs
-LCR/LCR0003/
- Interface0003.cs
- Solution0003.cs
- Solution0003_2.cs
-LCR/LCR0004/
- Interface0004.cs
- Solution0004.cs
-LCR/LCR0005/
- Interface0005.cs
- Solution0005.cs
-LCR/LCR0006/
- Interface0006.cs
- Solution0006.cs
-LCR/LCR0009/
- Interface0009.cs
- Solution0009.cs
-LCR/LCR0012/
- Interface0012.cs
- Solution0012.cs
-LCR/LCR0013/
- Interface0013.cs
- Solution0013.cs
-LCR/LCR0014/
- Interface0014.cs
- Solution0014.cs
- Test0014.cs
-LCR/LCR0018/
- Interface0018.cs
- Solution0018.cs
-LCR/LCR0019/
- Interface0019.cs
- Solution0019.cs
-LCR/LCR0020/
- Interface0020.cs
- Solution0020.cs
-LCR/LCR0022/
- Interface0022.cs
- ListNode.cs
- Solution0022.cs
-LCR/LCR0023/
- Interface0023.cs
- ListNode.cs
- Solution0023.cs
-LCR/LCR0024/
- Interface0024.cs
- ListNode.cs
- Solution0024.cs
- Solution0024_2.cs
-LCR/LCR0027/
- Interface0027.cs
- ListNode.cs
- Solution0027.cs
- Solution0027_2.cs
-LCR/LCR0030/
- Interface0030.cs
- Solution0030_err.cs
-LCR/LCR0031/
- Interface0031.cs
- LinkedNode.cs
- Solution0031.cs
- Test0031.cs
-LCR/LCR0032/
- Interface0032.cs
- Solution0032.cs
-LCR/LCR0033/
- Interface0033.cs
- Solution0033.cs
- Solution0033_2.cs
-LCR/LCR0034/
- Interface0034.cs
- Solution0034.cs
- Test0034.cs
-LCR/LCR0036/
- Interface0036.cs
- Solution0036.cs
-LCR/LCR0038/
- Interface0038.cs
- Solution0038.cs
-LCR/LCR0041/
- Interface0041.cs
- Solution0041.cs
-LCR/LCR0042/
- Interface0042.cs
- Solution0042.cs
-LCR/LCR0044/
- Interface0044.cs
- Solution0044.cs
- Solution0044_2.cs
- TreeNode.cs
-LCR/LCR0045/
- Interface0045.cs
- Solution0045.cs
- Solution0045_2.cs
- TreeNode.cs
-LCR/LCR0046/
- Interface0046.cs
- Solution0046.cs
- Solution0046_2.cs
- TreeNode.cs
-LCR/LCR0049/
- Interface0049.cs
- Solution0049.cs
- Solution0049_2.cs
- TreeNode.cs
-LCR/LCR0052/
- Interface0052.cs
- Solution0052.cs
- Solution0052_2.cs
- TreeNode.cs
-LCR/LCR0054/
- Interface0054.cs
- Solution0054.cs
- Solution0054_2.cs
- TreeNode.cs
-LCR/LCR0055/
- Interface0055.cs
- Solution0055.cs
- Solution0055_2.cs
- TreeNode.cs
-LCR/LCR0056/
- Interface0056.cs
- Solution0056.cs
- Solution0056_2.cs
- Solution0056_3.cs
- Solution0056_3_2.cs
- Test0056.cs
- TreeNode.cs
-LCR/LCR0059/
- Interface0059.cs
- Solution0059.cs
-LCR/LCR0060/
- Interface0060.cs
- Solution0060.cs
-LCR/LCR0062/
- Interface0062.cs
- Solution0062.cs
- Solution0062_2.cs
-LCR/LCR0063/
- Interface0063.cs
- Solution0063.cs
- Test0063.cs
-LCR/LCR0064/
- Interface0064.cs
- Solution0064.cs
- Solution0064_2.cs
-LCR/LCR0065/
- Interface0065.cs
- Solution0065.cs
-LCR/LCR0066/
- Interface0066.cs
- Solution0066.cs
- Solution0066_2.cs
- Solution0066_3.cs
-LCR/LCR0067/
- Interface0067.cs
- Solution0067.cs
- Solution0067_2.cs
-LCR/LCR0068/
- Interface0068.cs
- Solution0068.cs
-LCR/LCR0069/
- Interface0069.cs
- Solution0069.cs
- Solution0069_2.cs
-LCR/LCR0071/
- Interface0071.cs
- Solution0071.cs
- Test0071.cs
-LCR/LCR0072/
- Interface0072.cs
- Solution0072.cs
-LCR/LCR0075/
- Interface0075.cs
- Solution0075.cs
- Solution0075_2.cs
-LCR/LCR0076/
- Interface0076.cs
- Solution0076.cs
- Solution0076_2.cs
- Test0076.cs
-LCR/LCR0078/
- Interface0078.cs
- ListNode.cs
-LCR/LCR0079/
- Interface0079.cs
- Solution0079.cs
- Solution0079_2.cs
- Solution0079_3.cs
-LCR/LCR0080/
- Interface0080.cs
- Solution0080.cs
- Solution0080_2.cs
- Solution0080_3.cs
-LCR/LCR0081/
- Interface0081.cs
- Solution0081.cs
-LCR/LCR0083/
- Interface0083.cs
- Solution0083.cs
- Solution0083_2.cs
- Solution0083_3.cs
- Solution0083_4.cs
-LCR/LCR0085/
- Interface0085.cs
- Solution0085.cs
- Solution0085_2.cs
-LCR/LCR0086/
- Interface0086.cs
- Solution0086.cs
-LCR/LCR0088/
- Interface0088.cs
- Solution0088.cs
-LCR/LCR0091/
- Interface0091.cs
- Solution0091.cs
-LCR/LCR0095/
- Interface0095.cs
- Solution0095.cs
-LCR/LCR0098/
- Interface0098.cs
- Solution0098.cs
-LCR/LCR0099/
- Interface0099.cs
- Solution0099.cs
-LCR/LCR0100/
- Interface0100.cs
- Solution0100.cs
-LCR/LCR0101/
- Interface0101.cs
- Solution0101.cs
-LCR/LCR0103/
- Interface0103.cs
- Solution0103.cs
-LCR/LCR0105/
- Interface0105.cs
- Solution0105.cs
- Solution0105_2.cs
- Solution0105_3.cs
-LCR/LCR0110/
- Interface0110.cs
- Solution0110.cs
- Solution0110_2.cs
-LCR/LCR0111/
- Interface0111.cs
- Solution0111.cs
- Solution0111_err.cs
- Test0111.cs
-LCR/LCR0116/
- Interface0116.cs
- Solution0116.cs
- Solution0116_2.cs
-LCR/LCR0117/
- Interface0117.cs
- Solution0117.cs
- Solution0117_2.cs
- Test0117.cs
-LCR/LCR0118/
- Interface0118.cs
- Solution0118.cs
- Solution0118_2.cs
-LCR/LCR0120/
- Interface0120.cs
- Solution0120.cs
-LCR/LCR0122/
- Interface0122.cs
- Solution0122.cs
-LCR/LCR0123/
- Interface0123.cs
- ListNode.cs
- Solution0123.cs
- Solution0123_2.cs
-LCR/LCR0124/
- Interface0124.cs
- Solution0124.cs
- TreeNode.cs
-LCR/LCR0125/
- Interface0125.cs
- Solution0125.cs
-LCR/LCR0126/
- Interface0126.cs
- Solution0126.cs
- Solution0126_2.cs
-LCR/LCR0127/
- Interface0127.cs
- Solution0127.cs
- Solution0127_2.cs
- Solution0127_3.cs
-LCR/LCR0128/
- Interface0128.cs
- Solution0128.cs
-LCR/LCR0132/
- Interface0132.cs
- Solution0132.cs
- Solution0132_2.cs
- Test0132.cs
-LCR/LCR0133/
- Interface0133.cs
- Solution0133.cs
- Solution0133_2.cs
- Solution0133_3.cs
-LCR/LCR0136/
- Interface0136.cs
- ListNode.cs
- Solution0136.cs
- Solution0136_2.cs
-LCR/LCR0140/
- Interface0140.cs
- ListNode.cs
- Solution0140.cs
-LCR/LCR0141/
- Interface0141.cs
- ListNode.cs
- Solution0141.cs
- Solution0141_2.cs
- Solution0141_3.cs
-LCR/LCR0142/
- Interface0142.cs
- ListNode.cs
- Solution0142.cs
- Solution0142_2.cs
-LCR/LCR0144/
- Interface0144.cs
- Solution0144.cs
- Solution0144_2.cs
- TreeNode.cs
-LCR/LCR0145/
- Interface0145.cs
- Solution0145.cs
- Solution0145_2.cs
- Solution0145_3.cs
- TreeNode.cs
-LCR/LCR0146/
- Interface0146.cs
- Solution0146.cs
-LCR/LCR0147/
- Interface0147.cs
- Solution0147.cs
- Solution0147_2.cs
- Solution0147_3.cs
- Solution0147_4.cs
-LCR/LCR0148/
- Interface0148.cs
- Solution0148.cs
-LCR/LCR0150/
- Interface0150.cs
- Solution0150.cs
- Solution0150_2.cs
- Solution0150_3.cs
- TreeNode.cs
-LCR/LCR0154/
- Interface0154.cs
- Node.cs
- Solution0154.cs
-LCR/LCR0158/
- Interface0158.cs
- Solution0158.cs
-LCR/LCR0159/
- Interface0159.cs
- Solution0159.cs
- Solution0159_2.cs
- Solution0159_3.cs
- Solution0159_4.cs
- Solution0159_api.cs
- Test0159.cs
-LCR/LCR0160/
- Interface0160.cs
- Solution0160.cs
-LCR/LCR0161/
- Interface0161.cs
- Solution0161.cs
-LCR/LCR0164/
- Interface0164.cs
- Solution0164.cs
-LCR/LCR0168/
- Interface0168.cs
- Solution0168.cs
-LCR/LCR0169/
- Interface0169.cs
- Solution0169.cs
-LCR/LCR0170/
- Interface0170.cs
- Solution0170.cs
-LCR/LCR0174/
- Interface0174.cs
- Solution0174.cs
- Solution0174_2.cs
- TreeNode.cs
-LCR/LCR0175/
- Interface0175.cs
- Solution0175.cs
- Solution0175_2.cs
- TreeNode.cs
-LCR/LCR0176/
- Interface0176.cs
- Solution0176.cs
- TreeNode.cs
-LCR/LCR0178/
- Interface0178.cs
- Solution0178.cs
-LCR/LCR0179/
- Interface0179.cs
- Solution0179.cs
-LCR/LCR0186/
- Interface0186.cs
- Solution0186.cs
-LCR/LCR0188/
- Interface0188.cs
- Solution0188.cs
-LCR/LCR0189/
- Interface0189.cs
- Solution0189.cs
- Solution0189_err.cs
-LCR/LCR0190/
- Interface0190.cs
- Solution0190.cs
-LCR/LCR0191/
- Interface0191.cs
- Solution0191.cs
-LCR/LCR0193/
- Interface0193.cs
- Solution0193.cs
- TreeNode.cs
-LCR/LCR0194/
- Interface0194.cs
- Solution0194.cs
- Test0194.cs
- TreeNode.cs
-LCS/LCS0001/
- Interface0001.cs
- Solution0001.cs
-LCS/LCS0002/
- Interface0002.cs
- Solution0002.cs
- Solution0002_api.cs
+LCS/
+ LCS0001/
+  Interface0001.cs
+  Solution0001.cs
+ LCS0002/
+  Interface0002.cs
+  Solution0002.cs
+  Solution0002_api.cs
+ LCS0003/
+  Interface0003.cs
+  Solution0003.cs
 obj/Debug/net8.0/
  .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
  LeetCode.AssemblyInfo.cs
-Program.cs
-QuestionBank/Question0001/
- Interface0001.cs
- Solution0001.cs
- Solution0001_2.cs
- Solution0001_api.cs
- Test0001.cs
-QuestionBank/Question0002/
- Interface0002.cs
- ListNode.cs
- Solution0002.cs
- Solution0002_2.cs
- Solution0002_3.cs
-QuestionBank/Question0003/
- Interface0003.cs
- Solution0003.cs
- Solution0003_2.cs
-QuestionBank/Question0004/
- Interface0004.cs
- Solution0004.cs
- Test0004.cs
-QuestionBank/Question0005/
- Interface0005.cs
- Solution0005.cs
- Solution0005_2.cs
- Solution0005_3.cs
-QuestionBank/Question0006/
- Interface0006.cs
- Solution0006.cs
- Solution0006_2.cs
-QuestionBank/Question0007/
- Interface0007.cs
- Solution0007.cs
- Solution0007_2.cs
-QuestionBank/Question0008/
- Interface0008.cs
- Solution0008.cs
- Test0008.cs
-QuestionBank/Question0009/
- Interface0009.cs
- Solution0009.cs
- Solution0009_2.cs
- Solution0009_3.cs
- Test0009.cs
-QuestionBank/Question0010/
- Interface0010.cs
- Solution0010.cs
- Test0010.cs
-QuestionBank/Question0011/
- Interface0011.cs
- Solution0011.cs
- Test0011.cs
-QuestionBank/Question0012/
- Interface0012.cs
- Solution0012.cs
- Solution0012_2.cs
- Solution0012_3.cs
-QuestionBank/Question0013/
- Interface0013.cs
- Solution0013.cs
- Solution0013_2.cs
-QuestionBank/Question0014/
- Interface0014.cs
- Solution0014.cs
- Solution0014_2.cs
- Solution0014_oth.cs
- Test0014.cs
-QuestionBank/Question0015/
- Interface0015.cs
- Solution0015.cs
- Solution0015_2.cs
- Solution0015_off.cs
-QuestionBank/Question0016/
- Interface0016.cs
- Solution0016.cs
- Solution0016_2.cs
- Solution0016_3.cs
- Solution0016_off.cs
- Test0016.cs
-QuestionBank/Question0017/
- Interface0017.cs
- Solution0017.cs
-QuestionBank/Question0018/
- Interface0018.cs
- Solution0018.cs
- Solution0018_2.cs
- Solution0018_3.cs
- Test0018.cs
-QuestionBank/Question0019/
- Interface0019.cs
- ListNode.cs
- Solution0019.cs
- Solution0019_3.cs
-QuestionBank/Question0020/
- Interface0020.cs
- Solution0020.cs
-QuestionBank/Question0021/
- Interface0021.cs
- ListNode.cs
- Solution0021.cs
- Solution0021_2.cs
-QuestionBank/Question0022/
- Interface0022.cs
- Solution0022.cs
-QuestionBank/Question0023/
- Interface0023.cs
- ListNode.cs
- Solution0023.cs
- Solution0023_2.cs
- Solution0023_3.cs
- Solution0023_4.cs
-QuestionBank/Question0024/
- Interface0024.cs
- ListNode.cs
- Solution0024.cs
- Solution0024_2.cs
- Solution0024_oth.cs
-QuestionBank/Question0025/
- Interface0025.cs
- ListNode.cs
- Solution0025.cs
- Solution0025_2.cs
- Solution0025_3.cs
- Solution0025_3_2.cs
- Test0025.cs
-QuestionBank/Question0026/
- Interface0026.cs
- Solution0026.cs
- Solution0026_2.cs
- Solution0026_3.cs
-QuestionBank/Question0027/
- Interface0027.cs
- Solution0027.cs
- Test0027.cs
-QuestionBank/Question0028/
- Interface0028.cs
- Solution0028.cs
- Solution0028_2.cs
- Solution0028_3.cs
- Solution0028_4.cs
-QuestionBank/Question0029/
- Interface0029.cs
- Solution0029.cs
- Solution0029_2_1.cs
- Solution0029_2_2.cs
- Solution0029_3.cs
- Test0029.cs
-QuestionBank/Question0030/
- Interface0030.cs
- Solution0030.cs
- Solution0030_2.cs
- Test0030.cs
-QuestionBank/Question0031/
- Interface0031.cs
- Solution0031.cs
- Test0031.cs
-QuestionBank/Question0032/
- Interface0032.cs
- Solution0032.cs
- Solution0032_2.cs
- Solution0032_5.cs
- Test0032.cs
-QuestionBank/Question0033/
- Interface0033.cs
- Solution0033.cs
- Solution0033_2.cs
- Test0033.cs
-QuestionBank/Question0034/
- Interface0034.cs
- Solution0034.cs
- Test0034.cs
-QuestionBank/Question0035/
- Interface0035.cs
- Solution0035.cs
-QuestionBank/Question0036/
- Interface0036.cs
- Solution0036.cs
- Solution0036_2.cs
- Solution0036_3.cs
-QuestionBank/Question0037/
- Interface0037.cs
- Solution0037.cs
- Solution0037_2.cs
- Solution0037_3.cs
- Test0037.cs
-QuestionBank/Question0038/
- Interface0038.cs
- Solution0038.cs
- Solution0038_2.cs
- Solution0038_3.cs
- Test0038.cs
-QuestionBank/Question0039/
- Interface0039.cs
- Solution0039.cs
- Solution0039_2.cs
- Solution0039_3.cs
- Solution0039_4.cs
- Solution0039_err.cs
- Test0039.cs
-QuestionBank/Question0040/
- Interface0040.cs
- Solution0040.cs
- Solution0040_2.cs
- Test0040.cs
-QuestionBank/Question0041/
- Interface0041.cs
- Solution0041.cs
- Test0041.cs
-QuestionBank/Question0042/
- Interface0042.cs
- Solution0042.cs
-QuestionBank/Question0043/
- Interface0043.cs
- Solution0043.cs
- Test0043.cs
-QuestionBank/Question0045/
- Interface0045.cs
- Solution0045.cs
- Solution0045_2.cs
- Solution0045_3.cs
- Solution0045_4.cs
-QuestionBank/Question0046/
- Interface0046.cs
- Solution0046.cs
- Solution0046_2.cs
- Solution0046_3.cs
-QuestionBank/Question0047/
- Interface0047.cs
- Solution0047.cs
- Solution0047_2.cs
- Solution0047_3.cs
-QuestionBank/Question0048/
- Interface0048.cs
- Solution0048.cs
- Solution0048_2.cs
- Solution0048_3.cs
- Solution0048_4.cs
- Solution0048_5.cs
- Test0048.cs
-QuestionBank/Question0049/
- Interface0049.cs
- Solution0049.cs
- Solution0049_2.cs
- Solution0049_api.cs
-QuestionBank/Question0050/
- Interface0050.cs
- Solution0050.cs
- Solution0050_2.cs
-QuestionBank/Question0051/
- Interface0051.cs
- Solution0051.cs
- Solution0051_2.cs
- Solution0051_dial.cs
- Utils0051.cs
-QuestionBank/Question0052/
- Interface0052.cs
- Solution0052.cs
- Solution0052_2.cs
- Solution0052_dial.cs
- Utils0052.cs
-QuestionBank/Question0053/
- Interface0053.cs
- Solution0053.cs
- Solution0053_err.cs
- Test0053.cs
-QuestionBank/Question0054/
- Interface0054.cs
- Solution0054.cs
- Solution0054_2.cs
-QuestionBank/Question0055/
- Interface0055.cs
- Solution0055.cs
- Solution0055_2.cs
- Solution0055_3.cs
- Solution0055_4.cs
-QuestionBank/Question0056/
- Interface0056.cs
- Solution0056.cs
-QuestionBank/Question0057/
- Interface0057.cs
- Solution0057.cs
-QuestionBank/Question0058/
- Interface0058.cs
- Solution0058.cs
- Solution0058_2.cs
-QuestionBank/Question0059/
- Interface0059.cs
- Solution0059.cs
- Solution0059_2.cs
- Test0059.cs
-QuestionBank/Question0060/
- Interface0060.cs
- Solution0060.cs
-QuestionBank/Question0061/
- Interface0061.cs
- ListNode.cs
- Solution0061.cs
-QuestionBank/Question0062/
- Interface0062.cs
- Solution0062.cs
- Solution0062_2.cs
-QuestionBank/Question0063/
- Interface0063.cs
- Solution0063.cs
-QuestionBank/Question0064/
- Interface0064.cs
- Solution0064.cs
-QuestionBank/Question0066/
- Interface0066.cs
- Solution0066.cs
- Solution0066_2.cs
- Solution0066_3.cs
-QuestionBank/Question0067/
- Interface0067.cs
- Solution0067.cs
- Solution0067_2.cs
- Solution0067_3.cs
- Test0067.cs
-QuestionBank/Question0069/
- Interface0069.cs
- Solution0069.cs
-QuestionBank/Question0070/
- Interface0070.cs
- Solution0070.cs
-QuestionBank/Question0071/
- Interface0071.cs
- Solution0071.cs
-QuestionBank/Question0072/
- Interface0072.cs
- Solution0072.cs
- Solution0072_2.cs
-QuestionBank/Question0073/
- Interface0073.cs
- Solution0073.cs
- Solution0073_2.cs
- Test0073.cs
-QuestionBank/Question0074/
- Interface0074.cs
- Solution0074.cs
- Solution0074_2.cs
- Solution0074_5.cs
- Test0074.cs
-QuestionBank/Question0075/
- Interface0075.cs
- Solution0075.cs
-QuestionBank/Question0076/
- Interface0076.cs
- Solution0076.cs
- Test0076.cs
-QuestionBank/Question0077/
- Interface0077.cs
- Solution0077.cs
- Solution0077_2.cs
- Test0077.cs
-QuestionBank/Question0078/
- Interface0078.cs
- Solution0078.cs
- Solution0078_2.cs
-QuestionBank/Question0079/
- Interface0079.cs
- Solution0079.cs
-QuestionBank/Question0080/
- Interface0080.cs
- Solution0080.cs
-QuestionBank/Question0082/
- Interface0082.cs
- ListNode.cs
- Solution0082.cs
-QuestionBank/Question0083/
- Interface0083.cs
- ListNode.cs
- Solution0083.cs
-QuestionBank/Question0084/
- Interface0084.cs
- Solution0084.cs
-QuestionBank/Question0085/
- Interface0085.cs
- Solution0085.cs
- Solution0085_2.cs
- Test0085.cs
-QuestionBank/Question0086/
- Interface0086.cs
- ListNode.cs
- Solution0086.cs
- Solution0086_err.cs
- Test0086.cs
-QuestionBank/Question0088/
- Interface0088.cs
- Solution0088.cs
- Solution0088_2.cs
- Solution0088_3.cs
- Solution0088_4.cs
- Test0088.cs
-QuestionBank/Question0089/
- Interface0089.cs
- Solution0089.cs
- Solution0089_2.cs
- Solution0089_dial.cs
- Solution0089_err.cs
- Test0089.cs
-QuestionBank/Question0090/
- Interface0090.cs
- Solution0090.cs
- Solution0090_2.cs
- Solution0090_3.cs
- Solution0090_4.cs
-QuestionBank/Question0091/
- Interface0091.cs
- Solution0091.cs
-QuestionBank/Question0092/
- Interface0092.cs
- ListNode.cs
- Solution0092.cs
- Solution0092_2.cs
-QuestionBank/Question0093/
- Interface0093.cs
- Solution0093.cs
-QuestionBank/Question0094/
- Interface0094.cs
- Solution0094.cs
- Solution0094_2.cs
- Solution0094_3.cs
- Solution0094_4.cs
- Solution0094_5.cs
- Solution0094_oth.cs
- TreeNode.cs
-QuestionBank/Question0095/
- Interface0095.cs
- Solution0095.cs
- Solution0095_2.cs
- Solution0095_3.cs
- TreeNode.cs
-QuestionBank/Question0096/
- Interface0096.cs
- Solution0096.cs
- Solution0096_2.cs
- Solution0096_3.cs
- Solution0096_dial.cs
- Utils0096.cs
-QuestionBank/Question0097/
- Interface0097.cs
- Solution0097.cs
-QuestionBank/Question0098/
- Interface0098.cs
- Solution0098.cs
- Solution0098_2.cs
- TreeNode.cs
-QuestionBank/Question0099/
- Interface0099.cs
- Solution0099.cs
- Solution0099_2.cs
- Solution0099_3.cs
- Test0099.cs
- TreeNode.cs
-QuestionBank/Question0100/
- Interface0100.cs
- Solution0100.cs
- Solution0100_2.cs
- Solution0100_3.cs
- TreeNode.cs
-QuestionBank/Question0101/
- Interface0101.cs
- Solution0101.cs
- Solution0101_2.cs
- Solution0101_3.cs
- TreeNode.cs
-QuestionBank/Question0102/
- Interface0102.cs
- Solution0102.cs
- Solution0102_2.cs
- Solution0102_3.cs
- Solution0102_4.cs
- Solution0102_5.cs
- TreeNode.cs
-QuestionBank/Question0103/
- Interface0103.cs
- Solution0103.cs
- Solution0103_2.cs
- Solution0103_3.cs
- Solution0103_4.cs
- Solution0103_5.cs
- TreeNode.cs
-QuestionBank/Question0104/
- Interface0104.cs
- Solution0104.cs
- Solution0104_2.cs
- TreeNode.cs
-QuestionBank/Question0105/
- Interface0105.cs
- Solution0105.cs
- Solution0105_2.cs
- Solution0105_3.cs
- Test0105.cs
- TreeNode.cs
- Utils0105.cs
-QuestionBank/Question0106/
- Interface0106.cs
- Solution0106.cs
- Solution0106_2.cs
- Test0106.cs
- TreeNode.cs
- Utils0106.cs
-QuestionBank/Question0107/
- Interface0107.cs
- Solution0107.cs
- Solution0107_2.cs
- TreeNode.cs
-QuestionBank/Question0108/
- Interface0108.cs
- Solution0108.cs
- Solution0108_2.cs
- TreeNode.cs
-QuestionBank/Question0109/
- Interface0109.cs
- ListNode.cs
- Solution0109.cs
- Solution0109_err.cs
- TreeNode.cs
-QuestionBank/Question0110/
- Interface0110.cs
- Solution0110.cs
- Solution0110_2.cs
- Solution0110_3.cs
- Solution0110_3_2.cs
- TreeNode.cs
-QuestionBank/Question0111/
- Interface0111.cs
- Solution0111.cs
- Solution0111_2.cs
- TreeNode.cs
-QuestionBank/Question0112/
- Interface0112.cs
- Solution0112.cs
- Solution0112_2.cs
- TreeNode.cs
-QuestionBank/Question0113/
- Interface0113.cs
- Solution0113.cs
- Solution0113_2.cs
- TreeNode.cs
-QuestionBank/Question0114/
- Interface0114.cs
- Solution0114.cs
- Solution0114_2.cs
- TreeNode.cs
-QuestionBank/Question0115/
- Interface0115.cs
- Solution0115.cs
-QuestionBank/Question0116/
- Interface0116.cs
- Node.cs
- Solution0116.cs
- Solution0116_2.cs
-QuestionBank/Question0117/
- Interface0117.cs
- Node.cs
- Solution0117.cs
- Solution0117_2.cs
-QuestionBank/Question0118/
- Interface0118.cs
- Solution0118.cs
- Solution0118_2.cs
-QuestionBank/Question0119/
- Interface0119.cs
- Solution0119.cs
- Solution0119_2.cs
- Solution0119_3.cs
- Solution0119_3_2.cs
- Solution0119_4.cs
- Solution0119_5.cs
- Test0119.cs
-QuestionBank/Question0120/
- Interface0120.cs
- Solution0120.cs
-QuestionBank/Question0121/
- Interface0121.cs
- Solution0121.cs
-QuestionBank/Question0124/
- Interface0124.cs
- Solution0124.cs
- Solution0124_err.cs
- Test0124.cs
- TreeNode.cs
-QuestionBank/Question0125/
- Interface0125.cs
- Solution0125.cs
-QuestionBank/Question0128/
- Interface0128.cs
- Solution0128.cs
- Solution0128_2.cs
- Solution0128_off.cs
-QuestionBank/Question0129/
- Interface0129.cs
- Solution0129.cs
- Solution0129_2.cs
- TreeNode.cs
-QuestionBank/Question0130/
- Interface0130.cs
- Solution0130.cs
- Solution0130_2.cs
-QuestionBank/Question0131/
- Interface0131.cs
- Solution0131.cs
- Solution0131_2.cs
- Solution0131_3.cs
- Solution0131_4.cs
- Solution0131_err.cs
-QuestionBank/Question0132/
- Interface0132.cs
- Solution0132.cs
- Test0132.cs
-QuestionBank/Question0133/
- Interface0133.cs
- Node.cs
- Solution0133.cs
- Solution0133_2.cs
-QuestionBank/Question0134/
- Interface0134.cs
- Solution0134_err.cs
-QuestionBank/Question0135/
- Interface0135.cs
- Solution0135.cs
-QuestionBank/Question0136/
- Interface0136.cs
- Solution0136.cs
-QuestionBank/Question0137/
- Interface0137.cs
- Solution0137.cs
- Solution0137_2.cs
-QuestionBank/Question0138/
- Interface0138.cs
- Node.cs
- Solution0138.cs
-QuestionBank/Question0139/
- Interface0139.cs
- Solution0139.cs
- Solution0139_2.cs
- Test0139.cs
-QuestionBank/Question0140/
- Interface0140.cs
- Solution0140.cs
- Solution0140_2.cs
- Solution0140_3.cs
- Test0140.cs
-QuestionBank/Question0141/
- Interface0141.cs
- ListNode.cs
- Solution0141.cs
- Solution0141_2.cs
-QuestionBank/Question0142/
- Interface0142.cs
- ListNode.cs
- Solution0142.cs
- Solution0142_2.cs
-QuestionBank/Question0143/
- Interface0143.cs
- ListNode.cs
- Solution0143.cs
- Test0143.cs
-QuestionBank/Question0144/
- Interface0144.cs
- Solution0144.cs
- Solution0144_2.cs
- Solution0144_3.cs
- Solution0144_4.cs
- Solution0144_5.cs
- Solution0144_6.cs
- TreeNode.cs
-QuestionBank/Question0145/
- Interface0145.cs
- Solution0145.cs
- Solution0145_2.cs
- Solution0145_2_2.cs
- Solution0145_3.cs
- Solution0145_4.cs
- Solution0145_5.cs
- Solution0145_6.cs
- TreeNode.cs
-QuestionBank/Question0146/
- Interface0146.cs
- Solution0146.cs
-QuestionBank/Question0147/
- Interface0147.cs
- ListNode.cs
- Solution0147.cs
-QuestionBank/Question0148/
- Interface0148.cs
- ListNode.cs
- Solution0148.cs
- Solution0148_2.cs
- Test0148.cs
-QuestionBank/Question0149/
- Interface0149.cs
- Solution0149.cs
- Solution0149_2.cs
- Test0149.cs
-QuestionBank/Question0150/
- Interface0150.cs
- Solution0150.cs
-QuestionBank/Question0151/
- Interface0151.cs
- Solution0151.cs
- Solution0151_2.cs
- Test0151.cs
 QuestionBank/
- Question0152/Interface0152.cs
+ Question0001/
+  Interface0001.cs
+  Solution0001.cs
+  Solution0001_2.cs
+  Solution0001_api.cs
+  Test0001.cs
+ Question0002/
+  Interface0002.cs
+  ListNode.cs
+  Solution0002.cs
+  Solution0002_2.cs
+  Solution0002_3.cs
+ Question0003/
+  Interface0003.cs
+  Solution0003.cs
+  Solution0003_2.cs
+ Question0004/
+  Interface0004.cs
+  Solution0004.cs
+  Test0004.cs
+ Question0005/
+  Interface0005.cs
+  Solution0005.cs
+  Solution0005_2.cs
+  Solution0005_3.cs
+ Question0006/
+  Interface0006.cs
+  Solution0006.cs
+  Solution0006_2.cs
+ Question0007/
+  Interface0007.cs
+  Solution0007.cs
+  Solution0007_2.cs
+ Question0008/
+  Interface0008.cs
+  Solution0008.cs
+  Test0008.cs
+ Question0009/
+  Interface0009.cs
+  Solution0009.cs
+  Solution0009_2.cs
+  Solution0009_3.cs
+  Test0009.cs
+ Question0010/
+  Interface0010.cs
+  Solution0010.cs
+  Test0010.cs
+ Question0011/
+  Interface0011.cs
+  Solution0011.cs
+  Test0011.cs
+ Question0012/
+  Interface0012.cs
+  Solution0012.cs
+  Solution0012_2.cs
+  Solution0012_3.cs
+ Question0013/
+  Interface0013.cs
+  Solution0013.cs
+  Solution0013_2.cs
+ Question0014/
+  Interface0014.cs
+  Solution0014.cs
+  Solution0014_2.cs
+  Solution0014_oth.cs
+  Test0014.cs
+ Question0015/
+  Interface0015.cs
+  Solution0015.cs
+  Solution0015_2.cs
+  Solution0015_off.cs
+ Question0016/
+  Interface0016.cs
+  Solution0016.cs
+  Solution0016_2.cs
+  Solution0016_3.cs
+  Solution0016_off.cs
+  Test0016.cs
+ Question0017/
+  Interface0017.cs
+  Solution0017.cs
+ Question0018/
+  Interface0018.cs
+  Solution0018.cs
+  Solution0018_2.cs
+  Solution0018_3.cs
+  Test0018.cs
+ Question0019/
+  Interface0019.cs
+  ListNode.cs
+  Solution0019.cs
+  Solution0019_3.cs
+ Question0020/
+  Interface0020.cs
+  Solution0020.cs
+ Question0021/
+  Interface0021.cs
+  ListNode.cs
+  Solution0021.cs
+  Solution0021_2.cs
+ Question0022/
+  Interface0022.cs
+  Solution0022.cs
+ Question0023/
+  Interface0023.cs
+  ListNode.cs
+  Solution0023.cs
+  Solution0023_2.cs
+  Solution0023_3.cs
+  Solution0023_4.cs
+ Question0024/
+  Interface0024.cs
+  ListNode.cs
+  Solution0024.cs
+  Solution0024_2.cs
+  Solution0024_oth.cs
+ Question0025/
+  Interface0025.cs
+  ListNode.cs
+  Solution0025.cs
+  Solution0025_2.cs
+  Solution0025_3.cs
+  Solution0025_3_2.cs
+  Test0025.cs
+ Question0026/
+  Interface0026.cs
+  Solution0026.cs
+  Solution0026_2.cs
+  Solution0026_3.cs
+ Question0027/
+  Interface0027.cs
+  Solution0027.cs
+  Test0027.cs
+ Question0028/
+  Interface0028.cs
+  Solution0028.cs
+  Solution0028_2.cs
+  Solution0028_3.cs
+  Solution0028_4.cs
+ Question0029/
+  Interface0029.cs
+  Solution0029.cs
+  Solution0029_2_1.cs
+  Solution0029_2_2.cs
+  Solution0029_3.cs
+  Test0029.cs
+ Question0030/
+  Interface0030.cs
+  Solution0030.cs
+  Solution0030_2.cs
+  Test0030.cs
+ Question0031/
+  Interface0031.cs
+  Solution0031.cs
+  Test0031.cs
+ Question0032/
+  Interface0032.cs
+  Solution0032.cs
+  Solution0032_2.cs
+  Solution0032_5.cs
+  Test0032.cs
+ Question0033/
+  Interface0033.cs
+  Solution0033.cs
+  Solution0033_2.cs
+  Solution0033_3.cs
+  Test0033.cs
+ Question0034/
+  Interface0034.cs
+  Solution0034.cs
+  Test0034.cs
+ Question0035/
+  Interface0035.cs
+  Solution0035.cs
+ Question0036/
+  Interface0036.cs
+  Solution0036.cs
+  Solution0036_2.cs
+  Solution0036_3.cs
+ Question0037/
+  Interface0037.cs
+  Solution0037.cs
+  Solution0037_2.cs
+  Solution0037_3.cs
+  Test0037.cs
+ Question0038/
+  Interface0038.cs
+  Solution0038.cs
+  Solution0038_2.cs
+  Solution0038_3.cs
+  Test0038.cs
+ Question0039/
+  Interface0039.cs
+  Solution0039.cs
+  Solution0039_2.cs
+  Solution0039_3.cs
+  Solution0039_4.cs
+  Solution0039_err.cs
+  Test0039.cs
+ Question0040/
+  Interface0040.cs
+  Solution0040.cs
+  Solution0040_2.cs
+  Test0040.cs
+ Question0041/
+  Interface0041.cs
+  Solution0041.cs
+  Test0041.cs
+ Question0042/
+  Interface0042.cs
+  Solution0042.cs
+ Question0043/
+  Interface0043.cs
+  Solution0043.cs
+  Test0043.cs
+ Question0044/Interface0044.cs
+ Question0045/
+  Interface0045.cs
+  Solution0045.cs
+  Solution0045_2.cs
+  Solution0045_3.cs
+  Solution0045_4.cs
+ Question0046/
+  Interface0046.cs
+  Solution0046.cs
+  Solution0046_2.cs
+  Solution0046_3.cs
+ Question0047/
+  Interface0047.cs
+  Solution0047.cs
+  Solution0047_2.cs
+  Solution0047_3.cs
+ Question0048/
+  Interface0048.cs
+  Solution0048.cs
+  Solution0048_2.cs
+  Solution0048_3.cs
+  Solution0048_4.cs
+  Solution0048_5.cs
+  Test0048.cs
+ Question0049/
+  Interface0049.cs
+  Solution0049.cs
+  Solution0049_2.cs
+  Solution0049_api.cs
+ Question0050/
+  Interface0050.cs
+  Solution0050.cs
+  Solution0050_2.cs
+ Question0051/
+  Interface0051.cs
+  Solution0051.cs
+  Solution0051_2.cs
+  Solution0051_dial.cs
+  Utils0051.cs
+ Question0052/
+  Interface0052.cs
+  Solution0052.cs
+  Solution0052_2.cs
+  Solution0052_dial.cs
+  Utils0052.cs
+ Question0053/
+  Interface0053.cs
+  Solution0053.cs
+  Solution0053_err.cs
+  Test0053.cs
+ Question0054/
+  Interface0054.cs
+  Solution0054.cs
+  Solution0054_2.cs
+ Question0055/
+  Interface0055.cs
+  Solution0055.cs
+  Solution0055_2.cs
+  Solution0055_3.cs
+  Solution0055_4.cs
+ Question0056/
+  Interface0056.cs
+  Solution0056.cs
+ Question0057/
+  Interface0057.cs
+  Solution0057.cs
+ Question0058/
+  Interface0058.cs
+  Solution0058.cs
+  Solution0058_2.cs
+ Question0059/
+  Interface0059.cs
+  Solution0059.cs
+  Solution0059_2.cs
+  Test0059.cs
+ Question0060/
+  Interface0060.cs
+  Solution0060.cs
+ Question0061/
+  Interface0061.cs
+  ListNode.cs
+  Solution0061.cs
+ Question0062/
+  Interface0062.cs
+  Solution0062.cs
+  Solution0062_2.cs
+ Question0063/
+  Interface0063.cs
+  Solution0063.cs
+ Question0064/
+  Interface0064.cs
+  Solution0064.cs
+ Question0065/Interface0065.cs
+ Question0066/
+  Interface0066.cs
+  Solution0066.cs
+  Solution0066_2.cs
+  Solution0066_3.cs
+ Question0067/
+  Interface0067.cs
+  Solution0067.cs
+  Solution0067_2.cs
+  Solution0067_3.cs
+  Test0067.cs
+ Question0069/
+  Interface0069.cs
+  Solution0069.cs
+ Question0070/
+  Interface0070.cs
+  Solution0070.cs
+ Question0071/
+  Interface0071.cs
+  Solution0071.cs
+ Question0072/
+  Interface0072.cs
+  Solution0072.cs
+  Solution0072_2.cs
+ Question0073/
+  Interface0073.cs
+  Solution0073.cs
+  Solution0073_2.cs
+  Test0073.cs
+ Question0074/
+  Interface0074.cs
+  Solution0074.cs
+  Solution0074_2.cs
+  Solution0074_5.cs
+  Test0074.cs
+ Question0075/
+  Interface0075.cs
+  Solution0075.cs
+ Question0076/
+  Interface0076.cs
+  Solution0076.cs
+  Test0076.cs
+ Question0077/
+  Interface0077.cs
+  Solution0077.cs
+  Solution0077_2.cs
+  Test0077.cs
+ Question0078/
+  Interface0078.cs
+  Solution0078.cs
+  Solution0078_2.cs
+ Question0079/
+  Interface0079.cs
+  Solution0079.cs
+ Question0080/
+  Interface0080.cs
+  Solution0080.cs
+ Question0082/
+  Interface0082.cs
+  ListNode.cs
+  Solution0082.cs
+ Question0083/
+  Interface0083.cs
+  ListNode.cs
+  Solution0083.cs
+ Question0084/
+  Interface0084.cs
+  Solution0084.cs
+ Question0085/
+  Interface0085.cs
+  Solution0085.cs
+  Solution0085_2.cs
+  Test0085.cs
+ Question0086/
+  Interface0086.cs
+  ListNode.cs
+  Solution0086.cs
+  Solution0086_err.cs
+  Test0086.cs
+ Question0087/Interface0087.cs
+ Question0088/
+  Interface0088.cs
+  Solution0088.cs
+  Solution0088_2.cs
+  Solution0088_3.cs
+  Solution0088_4.cs
+  Test0088.cs
+ Question0089/
+  Interface0089.cs
+  Solution0089.cs
+  Solution0089_2.cs
+  Solution0089_dial.cs
+  Solution0089_err.cs
+  Test0089.cs
+ Question0090/
+  Interface0090.cs
+  Solution0090.cs
+  Solution0090_2.cs
+  Solution0090_3.cs
+  Solution0090_4.cs
+ Question0091/
+  Interface0091.cs
+  Solution0091.cs
+ Question0092/
+  Interface0092.cs
+  ListNode.cs
+  Solution0092.cs
+  Solution0092_2.cs
+ Question0093/
+  Interface0093.cs
+  Solution0093.cs
+ Question0094/
+  Interface0094.cs
+  Solution0094.cs
+  Solution0094_2.cs
+  Solution0094_3.cs
+  Solution0094_4.cs
+  Solution0094_5.cs
+  Solution0094_oth.cs
+  TreeNode.cs
+ Question0095/
+  Interface0095.cs
+  Solution0095.cs
+  Solution0095_2.cs
+  Solution0095_3.cs
+  TreeNode.cs
+ Question0096/
+  Interface0096.cs
+  Solution0096.cs
+  Solution0096_2.cs
+  Solution0096_3.cs
+  Solution0096_dial.cs
+  Utils0096.cs
+ Question0097/
+  Interface0097.cs
+  Solution0097.cs
+ Question0098/
+  Interface0098.cs
+  Solution0098.cs
+  Solution0098_2.cs
+  TreeNode.cs
+ Question0099/
+  Interface0099.cs
+  Solution0099.cs
+  Solution0099_2.cs
+  Solution0099_3.cs
+  Test0099.cs
+  TreeNode.cs
+ Question0100/
+  Interface0100.cs
+  Solution0100.cs
+  Solution0100_2.cs
+  Solution0100_3.cs
+  TreeNode.cs
+ Question0101/
+  Interface0101.cs
+  Solution0101.cs
+  Solution0101_2.cs
+  Solution0101_3.cs
+  TreeNode.cs
+ Question0102/
+  Interface0102.cs
+  Solution0102.cs
+  Solution0102_2.cs
+  Solution0102_3.cs
+  Solution0102_4.cs
+  Solution0102_5.cs
+  TreeNode.cs
+ Question0103/
+  Interface0103.cs
+  Solution0103.cs
+  Solution0103_2.cs
+  Solution0103_3.cs
+  Solution0103_4.cs
+  Solution0103_5.cs
+  TreeNode.cs
+ Question0104/
+  Interface0104.cs
+  Solution0104.cs
+  Solution0104_2.cs
+  TreeNode.cs
+ Question0105/
+  Interface0105.cs
+  Solution0105.cs
+  Solution0105_2.cs
+  Solution0105_3.cs
+  Test0105.cs
+  TreeNode.cs
+  Utils0105.cs
+ Question0106/
+  Interface0106.cs
+  Solution0106.cs
+  Solution0106_2.cs
+  Test0106.cs
+  TreeNode.cs
+  Utils0106.cs
+ Question0107/
+  Interface0107.cs
+  Solution0107.cs
+  Solution0107_2.cs
+  TreeNode.cs
+ Question0108/
+  Interface0108.cs
+  Solution0108.cs
+  Solution0108_2.cs
+  TreeNode.cs
+ Question0109/
+  Interface0109.cs
+  ListNode.cs
+  Solution0109.cs
+  Solution0109_err.cs
+  TreeNode.cs
+ Question0110/
+  Interface0110.cs
+  Solution0110.cs
+  Solution0110_2.cs
+  Solution0110_3.cs
+  Solution0110_3_2.cs
+  TreeNode.cs
+ Question0111/
+  Interface0111.cs
+  Solution0111.cs
+  Solution0111_2.cs
+  TreeNode.cs
+ Question0112/
+  Interface0112.cs
+  Solution0112.cs
+  Solution0112_2.cs
+  TreeNode.cs
+ Question0113/
+  Interface0113.cs
+  Solution0113.cs
+  Solution0113_2.cs
+  TreeNode.cs
+ Question0114/
+  Interface0114.cs
+  Solution0114.cs
+  Solution0114_2.cs
+  TreeNode.cs
+ Question0115/
+  Interface0115.cs
+  Solution0115.cs
+  Solution0115_2.cs
+ Question0116/
+  Interface0116.cs
+  Node.cs
+  Solution0116.cs
+  Solution0116_2.cs
+ Question0117/
+  Interface0117.cs
+  Node.cs
+  Solution0117.cs
+  Solution0117_2.cs
+ Question0118/
+  Interface0118.cs
+  Solution0118.cs
+  Solution0118_2.cs
+ Question0119/
+  Interface0119.cs
+  Solution0119.cs
+  Solution0119_2.cs
+  Solution0119_3.cs
+  Solution0119_3_2.cs
+  Solution0119_4.cs
+  Solution0119_5.cs
+  Test0119.cs
+ Question0120/
+  Interface0120.cs
+  Solution0120.cs
+ Question0121/
+  Interface0121.cs
+  Solution0121.cs
+ Question0124/
+  Interface0124.cs
+  Solution0124.cs
+  Solution0124_err.cs
+  Test0124.cs
+  TreeNode.cs
+ Question0125/
+  Interface0125.cs
+  Solution0125.cs
+ Question0128/
+  Interface0128.cs
+  Solution0128.cs
+  Solution0128_2.cs
+  Solution0128_off.cs
+ Question0129/
+  Interface0129.cs
+  Solution0129.cs
+  Solution0129_2.cs
+  TreeNode.cs
+ Question0130/
+  Interface0130.cs
+  Solution0130.cs
+  Solution0130_2.cs
+ Question0131/
+  Interface0131.cs
+  Solution0131.cs
+  Solution0131_2.cs
+  Solution0131_3.cs
+  Solution0131_4.cs
+  Solution0131_err.cs
+ Question0132/
+  Interface0132.cs
+  Solution0132.cs
+  Test0132.cs
+ Question0133/
+  Interface0133.cs
+  Node.cs
+  Solution0133.cs
+  Solution0133_2.cs
+ Question0134/
+  Interface0134.cs
+  Solution0134_err.cs
+ Question0135/
+  Interface0135.cs
+  Solution0135.cs
+ Question0136/
+  Interface0136.cs
+  Solution0136.cs
+ Question0137/
+  Interface0137.cs
+  Solution0137.cs
+  Solution0137_2.cs
+ Question0138/
+  Interface0138.cs
+  Node.cs
+  Solution0138.cs
+ Question0139/
+  Interface0139.cs
+  Solution0139.cs
+  Solution0139_2.cs
+  Test0139.cs
+ Question0140/
+  Interface0140.cs
+  Solution0140.cs
+  Solution0140_2.cs
+  Solution0140_3.cs
+  Test0140.cs
+ Question0141/
+  Interface0141.cs
+  ListNode.cs
+  Solution0141.cs
+  Solution0141_2.cs
+ Question0142/
+  Interface0142.cs
+  ListNode.cs
+  Solution0142.cs
+  Solution0142_2.cs
+ Question0143/
+  Interface0143.cs
+  ListNode.cs
+  Solution0143.cs
+  Test0143.cs
+ Question0144/
+  Interface0144.cs
+  Solution0144.cs
+  Solution0144_2.cs
+  Solution0144_3.cs
+  Solution0144_4.cs
+  Solution0144_5.cs
+  Solution0144_6.cs
+  TreeNode.cs
+ Question0145/
+  Interface0145.cs
+  Solution0145.cs
+  Solution0145_2.cs
+  Solution0145_2_2.cs
+  Solution0145_3.cs
+  Solution0145_4.cs
+  Solution0145_5.cs
+  Solution0145_6.cs
+  TreeNode.cs
+ Question0146/
+  Interface0146.cs
+  Solution0146.cs
+ Question0147/
+  Interface0147.cs
+  ListNode.cs
+  Solution0147.cs
+ Question0148/
+  Interface0148.cs
+  ListNode.cs
+  Solution0148.cs
+  Solution0148_2.cs
+  Test0148.cs
+ Question0149/
+  Interface0149.cs
+  Solution0149.cs
+  Solution0149_2.cs
+  Test0149.cs
+ Question0150/
+  Interface0150.cs
+  Solution0150.cs
+ Question0151/
+  Interface0151.cs
+  Solution0151.cs
+  Solution0151_2.cs
+  Test0151.cs
+ Question0152/
+  Interface0152.cs
+  Solution0152.cs
+  Test0152.cs
  Question0153/
   Interface0153.cs
   Solution0153.cs
@@ -1701,6 +2026,9 @@ QuestionBank/
   Solution0208_2.cs
   Solution0208_3.cs
   Test0208.cs
+ Question0209/
+  Interface0209.cs
+  Solution0209.cs
  Question0210/
   Interface0210.cs
   Solution0210.cs
@@ -1761,6 +2089,11 @@ QuestionBank/
  Question0228/
   Interface0228.cs
   Solution0228.cs
+ Question0229/
+  Interface0229.cs
+  Solution0229.cs
+  Solution0229_err.cs
+  Test0229.cs
  Question0230/
   Interface0230.cs
   Solution0230.cs
@@ -1823,6 +2156,7 @@ QuestionBank/
  Question0241/
   Interface0241.cs
   Solution0241.cs
+  Solution0241_err.cs
   Test0241.cs
  Question0242/
   Interface0242.cs
@@ -1848,11 +2182,14 @@ QuestionBank/
  Question0263/
   Interface0263.cs
   Solution0263.cs
- Question0264/Interface0264.cs
+ Question0264/
+  Interface0264.cs
+  Solution0264.cs
  Question0268/
   Interface0268.cs
   Solution0268.cs
   Solution0268_2.cs
+ Question0273/Interface0273.cs
  Question0278/
   Interface0278.cs
   Solution0278.cs
@@ -1860,6 +2197,7 @@ QuestionBank/
  Question0279/
   Interface0279.cs
   Solution0279.cs
+  Test0279.cs
  Question0283/
   Interface0283.cs
   Solution0283.cs
@@ -1882,18 +2220,30 @@ QuestionBank/
  Question0292/
   Interface0292.cs
   Solution0292.cs
+ Question0295/
+  Interface0295.cs
+  Solution0295.cs
  Question0299/
   Interface0299.cs
   Solution0299.cs
  Question0300/
   Interface0300.cs
   Solution0300.cs
+ Question0301/
+  Interface0301.cs
+  Solution0301.cs
+  Solution0301_err.cs
+  Test0301.cs
  Question0303/
   Interface0303.cs
   Solution0303.cs
  Question0304/
   Interface0304.cs
   Solution0304.cs
+ Question0306/
+  Interface0306.cs
+  Solution0306.cs
+  Test0306.cs
  Question0307/
   Interface0307.cs
   Solution0307.cs
@@ -1909,7 +2259,9 @@ QuestionBank/
   Solution0310_2.cs
   Solution0310_3.cs
   Test0310.cs
- Question0313/Interface0313.cs
+ Question0313/
+  Interface0313.cs
+  Solution0313.cs
  Question0315/
   Interface0315.cs
   Solution0315.cs
@@ -1933,6 +2285,9 @@ QuestionBank/
   Solution0322_3.cs
   Solution0322_4.cs
   Test0322.cs
+ Question0324/
+  Interface0324.cs
+  Solution0324.cs
  Question0326/
   Interface0326.cs
   Solution0326.cs
@@ -1944,7 +2299,14 @@ QuestionBank/
   Interface0328.cs
   ListNode.cs
   Solution0328.cs
- Question0330/Interface0330.cs
+ Question0329/
+  Interface0329.cs
+  Solution0329.cs
+  Solution0329_2.cs
+ Question0330/
+  Interface0330.cs
+  Solution0330.cs
+  Test0330.cs
  Question0331/
   Interface0331.cs
   Solution0331.cs
@@ -2054,10 +2416,15 @@ QuestionBank/
  Question0382/
   Interface0382.cs
   ListNode.cs
+  Solution0382.cs
+  Solution0382_2.cs
  Question0383/
   Interface0383.cs
   Solution0383.cs
   Solution0383_api.cs
+ Question0384/
+  Interface0384.cs
+  Solution0384.cs
  Question0385/
   Interface0385.cs
   NestedInteger.cs
@@ -2073,6 +2440,11 @@ QuestionBank/
   Interface0389.cs
   Solution0389.cs
   Solution0389_2.cs
+ Question0390/
+  Interface0390.cs
+  Solution0390.cs
+  Solution0390_2.cs
+  Utils0390.cs
  Question0392/
   Interface0392.cs
   Solution0392.cs
@@ -2094,6 +2466,9 @@ QuestionBank/
  Question0398/
   Interface0398.cs
   Solution0398.cs
+ Question0400/
+  Interface0400.cs
+  Solution0400.cs
  Question0401/
   Interface0401.cs
   Solution0401.cs
@@ -2189,9 +2564,17 @@ QuestionBank/
  Question0432/
   Interface0432.cs
   Solution0432.cs
+ Question0433/
+  Interface0433.cs
+  Solution0433.cs
  Question0434/
   Interface0434.cs
   Solution0434.cs
+ Question0435/Interface0435.cs
+ Question0436/
+  Interface0436.cs
+  Solution0436.cs
+  Solution0436_2.cs
  Question0438/
   Interface0438.cs
   Solution0438.cs
@@ -2207,6 +2590,10 @@ QuestionBank/
  Question0441/
   Interface0441.cs
   Solution0441.cs
+ Question0442/
+  Interface0442.cs
+  Solution0442.cs
+  Solution0442_2.cs
  Question0443/
   Interface0443.cs
   Solution0443.cs
@@ -2232,9 +2619,17 @@ QuestionBank/
   Solution0449_2.cs
   Test0449.cs
   TreeNode.cs
+ Question0450/
+  Interface0450.cs
+  Solution0450.cs
+  TreeNode.cs
  Question0451/
   Interface0451.cs
   Solution0451.cs
+ Question0452/
+  Interface0452.cs
+  Solution0452.cs
+  Test0452.cs
  Question0453/
   Interface0453.cs
   Solution0453.cs
@@ -2288,6 +2683,9 @@ QuestionBank/
   Interface0474.cs
   Solution0474.cs
   Test0474.cs
+ Question0475/
+  Interface0475.cs
+  Solution0475.cs
  Question0476/
   Interface0476.cs
   Solution0476.cs
@@ -2297,6 +2695,13 @@ QuestionBank/
  Question0477/
   Interface0477.cs
   Solution0477.cs
+ Question0478/
+  Interface0478.cs
+  Solution0478.cs
+  Solution0478_2.cs
+ Question0480/
+  Interface0480.cs
+  Solution0480.cs
  Question0481/
   Interface0481.cs
   Solution0481.cs
@@ -2304,10 +2709,18 @@ QuestionBank/
  Question0482/
   Interface0482.cs
   Solution0482.cs
- Question0483/Interface0483.cs
+ Question0483/
+  Interface0483.cs
+  Solution0483.cs
  Question0485/
   Interface0485.cs
   Solution0485.cs
+ Question0486/
+  Interface0486.cs
+  Solution0486.cs
+ Question0491/
+  Interface0491.cs
+  Solution0491.cs
  Question0492/
   Interface0492.cs
   Solution0492.cs
@@ -2328,6 +2741,10 @@ QuestionBank/
   Solution0496.cs
   Solution0496_2.cs
   Solution0496_3.cs
+ Question0497/
+  Interface0497.cs
+  Solution0497.cs
+  Test0497.cs
  Question0498/
   Interface0498.cs
   Solution0498.cs
@@ -2360,6 +2777,10 @@ QuestionBank/
   Solution0507.cs
   Solution0507_api.cs
   Test0507.cs
+ Question0508/
+  Interface0508.cs
+  Solution0508.cs
+  TreeNode.cs
  Question0509/
   Interface0509.cs
   Solution0509.cs
@@ -2392,6 +2813,10 @@ QuestionBank/
   Solution0518_3.cs
   Solution0518_off.cs
   Test0518.cs
+ Question0519/
+  Interface0519.cs
+  Solution0519.cs
+  Solution0519_off_1.cs
  Question0520/
   Interface0520.cs
   Solution0520.cs
@@ -2404,6 +2829,10 @@ QuestionBank/
   Interface0522.cs
   Solution0522.cs
   Solution0522_2.cs
+ Question0523/
+  Interface0523.cs
+  Solution0523.cs
+  Test0523.cs
  Question0524/
   Interface0524.cs
   Solution0524.cs
@@ -2417,6 +2846,9 @@ QuestionBank/
   Interface0526.cs
   Solution0526.cs
   Solution0526_dial.cs
+ Question0528/
+  Interface0528.cs
+  Solution0528.cs
  Question0529/
   Interface0529.cs
   Solution0529.cs
@@ -2449,10 +2881,16 @@ QuestionBank/
   Interface0541.cs
   Solution0541.cs
   Solution0541_2.cs
+ Question0542/
+  Interface0542.cs
+  Solution0542.cs
  Question0543/
   Interface0543.cs
   Solution0543.cs
   TreeNode.cs
+ Question0547/
+  Interface0547.cs
+  Solution0547.cs
  Question0551/
   Interface0551.cs
   Solution0551.cs
@@ -2462,6 +2900,16 @@ QuestionBank/
   Solution0552_2.cs
   Solution0552_3.cs
   Test0552.cs
+ Question0553/
+  Interface0553.cs
+  Solution0553.cs
+  Solution0553_2.cs
+ Question0554/
+  Interface0554.cs
+  Solution0554.cs
+ Question0556/
+  Interface0556.cs
+  Solution0556.cs
  Question0557/
   Interface0557.cs
   Solution0557.cs
@@ -2496,6 +2944,10 @@ QuestionBank/
   Interface0566.cs
   Solution0566.cs
   Test0566.cs
+ Question0567/
+  Interface0567.cs
+  Solution0567.cs
+  Test0567.cs
  Question0572/
   Interface0572.cs
   Solution0572.cs
@@ -2505,6 +2957,15 @@ QuestionBank/
   Interface0575.cs
   Solution0575.cs
   Solution0575_api.cs
+ Question0576/
+  Interface0576.cs
+  Solution0576.cs
+ Question0581/
+  Interface0581.cs
+  Solution0581.cs
+ Question0583/
+  Interface0583.cs
+  Solution0583.cs
  Question0589/
   Interface0589.cs
   Node.cs
@@ -2516,6 +2977,7 @@ QuestionBank/
   Node.cs
   Solution0590.cs
   Solution0590_2.cs
+ Question0591/Interface0591.cs
  Question0592/
   Interface0592.cs
   Solution0592.cs
@@ -2558,6 +3020,9 @@ QuestionBank/
   Solution0617.cs
   Solution0617_2.cs
   TreeNode.cs
+ Question0621/
+  Interface0621.cs
+  Solution0621.cs
  Question0622/
   Interface0622.cs
   Solution0622.cs
@@ -2615,7 +3080,9 @@ QuestionBank/
  Question0645/
   Interface0645.cs
   Solution0645.cs
- Question0647/Interface0647.cs
+ Question0647/
+  Interface0647.cs
+  Solution0647.cs
  Question0648/
   Interface0648.cs
   Solution0648.cs
@@ -2624,6 +3091,10 @@ QuestionBank/
  Question0649/
   Interface0649.cs
   Solution0649.cs
+ Question0650/
+  Interface0650.cs
+  Solution0650.cs
+  Test0650.cs
  Question0652/
   Interface0652.cs
   Solution0652.cs
@@ -2667,6 +3138,9 @@ QuestionBank/
   Solution0662.cs
   Solution0662_2.cs
   TreeNode.cs
+ Question0664/
+  Interface0664.cs
+  Solution0664.cs
  Question0665/
   Interface0665.cs
   Solution0665.cs
@@ -2704,6 +3178,7 @@ QuestionBank/
  Question0675/
   Interface0675.cs
   Solution0675.cs
+  Test0675.cs
  Question0676/
   Interface0676.cs
   Solution0676.cs
@@ -2749,6 +3224,9 @@ QuestionBank/
   Interface0690.cs
   Solution0690.cs
   Solution0690_2.cs
+ Question0691/
+  Interface0691.cs
+  Solution0691.cs
  Question0692/
   Interface0692.cs
   Solution0692.cs
@@ -2757,6 +3235,10 @@ QuestionBank/
   Interface0693.cs
   Solution0693.cs
   Solution0693_dial.cs
+ Question0695/
+  Interface0695.cs
+  Solution0695.cs
+  Solution0695_2.cs
  Question0696/
   Interface0696.cs
   Solution0696.cs
@@ -2780,6 +3262,10 @@ QuestionBank/
   Interface0700.cs
   Solution0700.cs
   Solution0700_2.cs
+  TreeNode.cs
+ Question0701/
+  Interface0701.cs
+  Solution0701.cs
   TreeNode.cs
  Question0703/
   Interface0703.cs
@@ -2808,10 +3294,17 @@ QuestionBank/
  Question0709/
   Interface0709.cs
   Solution0709.cs
+ Question0710/
+  Interface0710.cs
+  Solution0710.cs
  Question0712/
   Interface0712.cs
   Solution0712.cs
   Test0712.cs
+ Question0713/
+  Interface0713.cs
+  Solution0713.cs
+  Test0713.cs
  Question0714/
   Interface0714.cs
   Solution0714.cs
@@ -2825,6 +3318,9 @@ QuestionBank/
   Interface0718.cs
   Solution0718.cs
   Solution0718_2.cs
+ Question0720/
+  Interface0720.cs
+  Solution0720.cs
  Question0721/
   Interface0721.cs
   Solution0721.cs
@@ -2842,6 +3338,9 @@ QuestionBank/
   ListNode.cs
   Solution0725.cs
   Test0725.cs
+ Question0726/
+  Interface0726.cs
+  Solution0726.cs
  Question0728/
   Interface0728.cs
   Solution0728.cs
@@ -2865,9 +3364,17 @@ QuestionBank/
   Solution0733.cs
   Solution0733_2.cs
   Test0733.cs
+ Question0735/
+  Interface0735.cs
+  Solution0735.cs
  Question0739/
   Interface0739.cs
   Solution0739.cs
+ Question0740/
+  Interface0740.cs
+  Solution0740.cs
+  Solution0740_err.cs
+  Test0740.cs
  Question0741/
   Interface0741.cs
   Solution0741.cs
@@ -2899,6 +3406,10 @@ QuestionBank/
  Question0748/
   Interface0748.cs
   Solution0748.cs
+ Question0752/
+  Interface0752.cs
+  Solution0752.cs
+  Test0752.cs
  Question0753/
   Interface0753.cs
   Solution0753.cs
@@ -2951,6 +3462,10 @@ QuestionBank/
   Interface0771.cs
   Solution0771.cs
   Solution0771_api.cs
+ Question0773/
+  Interface0773.cs
+  Solution0773.cs
+  Test0773.cs
  Question0775/
   Interface0775.cs
   Solution0775.cs
@@ -2984,6 +3499,10 @@ QuestionBank/
   Solution0784_2.cs
   Solution0784_3.cs
   Solution0784_5.cs
+ Question0785/
+  Interface0785.cs
+  Solution0785.cs
+  Test0785.cs
  Question0786/
   Interface0786.cs
   Solution0786.cs
@@ -3066,6 +3585,7 @@ QuestionBank/
   Solution0809_2.cs
   Solution0809_3.cs
   Test0809.cs
+ Question0810/Interface0810.cs
  Question0811/
   Interface0811.cs
   Solution0811.cs
@@ -3097,6 +3617,10 @@ QuestionBank/
   Interface0819.cs
   Solution0819.cs
   Solution0819_api.cs
+ Question0820/
+  Interface0820.cs
+  Solution0820.cs
+  Test0820.cs
  Question0821/
   Interface0821.cs
   Solution0821.cs
@@ -3151,6 +3675,9 @@ QuestionBank/
   Interface0834.cs
   Solution0834.cs
   Test0834.cs
+ Question0835/
+  Interface0835.cs
+  Solution0835.cs
  Question0836/
   Interface0836.cs
   Solution0836.cs
@@ -3167,21 +3694,35 @@ QuestionBank/
  Question0840/
   Interface0840.cs
   Solution0840.cs
+ Question0841/
+  Interface0841.cs
+  Solution0841.cs
  Question0844/
   Interface0844.cs
   Solution0844.cs
   Solution0844_2.cs
   Solution0844_3.cs
   Test0844.cs
+ Question0846/
+  Interface0846.cs
+  Solution0846.cs
+ Question0848/
+  Interface0848.cs
+  Solution0848.cs
  Question0849/
   Interface0849.cs
   Solution0849.cs
  Question0850/
   Interface0850.cs
   Solution0850.cs
+ Question0851/Interface0851.cs
  Question0852/
   Interface0852.cs
   Solution0852.cs
+ Question0853/
+  Interface0853.cs
+  Solution0853.cs
+  Test0853.cs
  Question0854/
   Interface0854.cs
   Solution0854.cs
@@ -3259,11 +3800,18 @@ QuestionBank/
   Solution0872_2.cs
   Solution0872_3.cs
   TreeNode.cs
+ Question0873/
+  Interface0873.cs
+  Solution0873.cs
+  Test0873.cs
  Question0874/
   Interface0874.cs
   Solution0874.cs
   Solution0874_2.cs
   Test0874.cs
+ Question0875/
+  Interface0875.cs
+  Solution0875.cs
  Question0876/
   Interface0876.cs
   ListNode.cs
@@ -3275,6 +3823,7 @@ QuestionBank/
   Interface0878.cs
   Solution0878.cs
   Test0878.cs
+ Question0880/Interface0880.cs
  Question0882/
   Interface0882.cs
   Solution0882.cs
@@ -3287,6 +3836,10 @@ QuestionBank/
   Interface0884.cs
   Solution0884.cs
   Solution0884_api.cs
+ Question0885/
+  Interface0885.cs
+  Solution0885.cs
+  Test0885.cs
  Question0886/
   Interface0886.cs
   Solution0886.cs
@@ -3335,6 +3888,12 @@ QuestionBank/
   Solution0897_4.cs
   Solution0897_5.cs
   TreeNode.cs
+ Question0898/
+  Interface0898.cs
+  Solution0898.cs
+ Question0900/
+  Interface0900.cs
+  Solution0900.cs
  Question0901/
   Interface0901.cs
   Solution0901.cs
@@ -3367,6 +3926,11 @@ QuestionBank/
  Question0910/
   Interface0910.cs
   Solution0910.cs
+ Question0911/
+  Interface0911.cs
+  Solution0911.cs
+  Solution0911_2.cs
+  Solution0911_3.cs
  Question0912/
   Interface0912.cs
   Solution0912.cs
@@ -3382,6 +3946,9 @@ QuestionBank/
   Solution0915_2.cs
   Solution0915_3.cs
   Test0915.cs
+ Question0916/
+  Interface0916.cs
+  Solution0916.cs
  Question0917/
   Interface0917.cs
   Solution0917.cs
@@ -3391,16 +3958,22 @@ QuestionBank/
   Interface0918.cs
   Solution0918.cs
   Test0918.cs
+ Question0919/
+  Interface0919.cs
+  Solution0919.cs
+  TreeNode.cs
  Question0921/
   Interface0921.cs
   Solution0921.cs
-  Solution0921_2_1.cs
-  Solution0921_2_2.cs
+  Solution0921_3.cs
  Question0922/
   Interface0922.cs
   Solution0922.cs
   Solution0922_2.cs
   Solution0922_api.cs
+ Question0923/
+  Interface0923.cs
+  Solution0923.cs
  Question0924/
   Interface0924.cs
   Solution0924.cs
@@ -3412,6 +3985,9 @@ QuestionBank/
   Solution0925.cs
   Solution0925_2.cs
   Solution0925_3.cs
+ Question0926/
+  Interface0926.cs
+  Solution0926.cs
  Question0927/
   Interface0927.cs
   Solution0927.cs
@@ -3423,6 +3999,9 @@ QuestionBank/
   Interface0929.cs
   Solution0929.cs
   Solution0929_2.cs
+ Question0930/
+  Interface0930.cs
+  Solution0930.cs
  Question0931/
   Interface0931.cs
   Solution0931.cs
@@ -3447,6 +4026,9 @@ QuestionBank/
   Solution0935.cs
   Solution0935_2.cs
   Test0935.cs
+ Question0936/
+  Interface0936.cs
+  Solution0936.cs
  Question0938/
   Interface0938.cs
   Solution0938.cs
@@ -3466,10 +4048,16 @@ QuestionBank/
  Question0944/
   Interface0944.cs
   Solution0944.cs
+ Question0945/
+  Interface0945.cs
+  Solution0945.cs
  Question0946/
   Interface0946.cs
   Solution0946.cs
   Solution0946_2.cs
+ Question0948/
+  Interface0948.cs
+  Solution0948.cs
  Question0950/
   Interface0950.cs
   Solution0950.cs
@@ -3494,6 +4082,10 @@ QuestionBank/
  Question0956/
   Interface0956.cs
   Solution0956.cs
+ Question0958/
+  Interface0958.cs
+  Solution0958.cs
+  TreeNode.cs
  Question0959/
   Interface0959.cs
   Solution0959.cs
@@ -3504,6 +4096,9 @@ QuestionBank/
   Interface0961.cs
   Solution0961.cs
   Solution0961_2.cs
+ Question0962/
+  Interface0962.cs
+  Solution0962.cs
  Question0965/
   Interface0965.cs
   Solution0965.cs
@@ -3512,12 +4107,23 @@ QuestionBank/
  Question0966/
   Interface0966.cs
   Solution0966.cs
+ Question0967/
+  Interface0967.cs
+  Solution0967.cs
+ Question0968/
+  Interface0968.cs
+  Solution0968.cs
+  TreeNode.cs
  Question0969/
   Interface0969.cs
   Solution0969.cs
  Question0970/
   Interface0970.cs
   Solution0970.cs
+ Question0971/
+  Interface0971.cs
+  Solution0971.cs
+  TreeNode.cs
  Question0973/
   Interface0973.cs
   Solution0973.cs
@@ -3533,6 +4139,10 @@ QuestionBank/
   Interface0977.cs
   Solution0977.cs
   Solution0977_api.cs
+ Question0978/
+  Interface0978.cs
+  Solution0978.cs
+  Test0978.cs
  Question0979/
   Interface0979.cs
   Solution0979.cs
@@ -3545,6 +4155,9 @@ QuestionBank/
   Solution0980_4.cs
   Solution0980_5.cs
   Test0980.cs
+ Question0981/
+  Interface0981.cs
+  Solution0981.cs
  Question0982/
   Interface0982.cs
   Solution0982.cs
@@ -3553,6 +4166,9 @@ QuestionBank/
  Question0984/
   Interface0984.cs
   Solution0984.cs
+ Question0985/
+  Interface0985.cs
+  Solution0985.cs
  Question0986/
   Interface0986.cs
   Solution0986.cs
@@ -3566,10 +4182,17 @@ QuestionBank/
   Solution0989.cs
   Solution0989_2.cs
   Test0989.cs
+ Question0990/
+  Interface0990.cs
+  Solution0990.cs
  Question0991/
   Interface0991.cs
   Solution0991.cs
   Test0991.cs
+ Question0992/
+  Interface0992.cs
+  Solution0992.cs
+  Test0992.cs
  Question0993/
   Interface0993.cs
   Solution0993.cs
@@ -3579,6 +4202,11 @@ QuestionBank/
  Question0994/
   Interface0994.cs
   Solution0994.cs
+ Question0996/
+  Interface0996.cs
+  Solution0996.cs
+  Solution0996_tle.cs
+  Test0996.cs
  Question0997/
   Interface0997.cs
   Solution0997.cs
@@ -3604,15 +4232,23 @@ QuestionBank/
   Interface1003.cs
   Solution1003.cs
   Test1003.cs
+ Question1004/
+  Interface1004.cs
+  Solution1004.cs
  Question1005/
   Interface1005.cs
   Solution1005.cs
   Solution1005_2.cs
+ Question1006/
+  Interface1006.cs
+  Solution1006.cs
+  Solution1006_err.cs
  Question1007/
   Interface1007.cs
   Solution1007.cs
  Question1008/
   Interface1008.cs
+  Solution1008.cs
   TreeNode.cs
  Question1009/
   Interface1009.cs
@@ -3672,6 +4308,10 @@ QuestionBank/
   Solution1023.cs
   Solution1023_api.cs
   Test1023.cs
+ Question1024/
+  Interface1024.cs
+  Solution1024.cs
+  Test1024.cs
  Question1025/
   Interface1025.cs
   Solution1025.cs
@@ -3703,6 +4343,11 @@ QuestionBank/
  Question1033/
   Interface1033.cs
   Solution1033.cs
+ Question1034/
+  Interface1034.cs
+  Solution1034.cs
+  Solution1034_2.cs
+  Test1034.cs
  Question1035/
   Interface1035.cs
   Solution1035.cs
@@ -3803,6 +4448,10 @@ QuestionBank/
   Solution1080_2.cs
   Solution1080_err.cs
   TreeNode.cs
+ Question1081/
+  Interface1081.cs
+  Solution1081.cs
+  Solution1081_err.cs
  Question1089/
   Interface1089.cs
   Solution1089.cs
@@ -3861,10 +4510,17 @@ QuestionBank/
   Solution1110_2.cs
   Solution1110_off.cs
   TreeNode.cs
+ Question1111/
+  Interface1111.cs
+  Solution1111.cs
  Question1114/
   Interface1114.cs
   Solution1114.cs
   Solution1114_2.cs
+ Question1115/Interface1115.cs
+ Question1116/
+  Interface1116.cs
+  Solution1116.cs
  Question1117/
   Interface1117.cs
   Solution1117.cs
@@ -4020,14 +4676,39 @@ QuestionBank/
  Question1189/
   Interface1189.cs
   Solution1189.cs
+ Question1190/
+  Interface1190.cs
+  Solution1190.cs
+  Solution1190_off_2.cs
+ Question1191/
+  Interface1191.cs
+  Solution1191.cs
+  Test1191.cs
+ Question1192/Interface1192.cs
  Question1200/
   Interface1200.cs
   Solution1200.cs
  Question1201/Interface1201.cs
+ Question1202/
+  Interface1202.cs
+  Solution1202.cs
+  Solution1202_err.cs
+  Test1202.cs
+ Question1203/
+  Interface1203.cs
+  Solution1203.cs
  Question1206/Interface1206.cs
  Question1207/
   Interface1207.cs
   Solution1207.cs
+ Question1208/
+  Interface1208.cs
+  Solution1208.cs
+ Question1209/
+  Interface1209.cs
+  Solution1209.cs
+  Solution1209_2.cs
+  Test1209.cs
  Question1210/
   Interface1210.cs
   Solution1210.cs
@@ -4041,6 +4722,9 @@ QuestionBank/
  Question1219/
   Interface1219.cs
   Solution1219.cs
+ Question1220/
+  Interface1220.cs
+  Solution1220.cs
  Question1221/
   Interface1221.cs
   Solution1221.cs
@@ -4101,6 +4785,13 @@ QuestionBank/
  Question1247/
   Interface1247.cs
   Solution1247.cs
+ Question1248/
+  Interface1248.cs
+  Solution1248.cs
+ Question1249/
+  Interface1249.cs
+  Solution1249.cs
+  Test1249.cs
  Question1250/
   Interface1250.cs
   Solution1250.cs
@@ -4188,6 +4879,12 @@ QuestionBank/
   Interface1282.cs
   Solution1282.cs
   Solution1282_2.cs
+ Question1283/
+  Interface1283.cs
+  Solution1283.cs
+ Question1286/
+  Interface1286.cs
+  Solution1286.cs
  Question1287/
   Interface1287.cs
   Solution1287.cs
@@ -4198,6 +4895,9 @@ QuestionBank/
   Solution1287_off_2.cs
   Solution1287_oth.cs
   Test1287.cs
+ Question1288/
+  Interface1288.cs
+  Solution1288.cs
  Question1289/
   Interface1289.cs
   Solution1289.cs
@@ -4207,6 +4907,11 @@ QuestionBank/
   Interface1290.cs
   ListNode.cs
   Solution1290.cs
+ Question1291/
+  Interface1291.cs
+  Solution1291.cs
+  Solution1291_dial.cs
+  Test1291.cs
  Question1292/
   Interface1292.cs
   Solution1292.cs
@@ -4233,6 +4938,10 @@ QuestionBank/
   Interface1299.cs
   Solution1299.cs
   Solution1299_api.cs
+ Question1301/
+  Interface1301.cs
+  Solution1301.cs
+  Test1301.cs
  Question1302/
   Interface1302.cs
   Solution1302.cs
@@ -4258,6 +4967,7 @@ QuestionBank/
   Interface1311.cs
   Solution1311.cs
   Test1311.cs
+ Question1312/Interface1312.cs
  Question1313/
   Interface1313.cs
   Solution1313.cs
@@ -4333,6 +5043,10 @@ QuestionBank/
   Solution1339_2.cs
   Test1339.cs
   TreeNode.cs
+ Question1340/
+  Interface1340.cs
+  Solution1340.cs
+  Test1340.cs
  Question1342/
   Interface1342.cs
   Solution1342.cs
@@ -4340,9 +5054,17 @@ QuestionBank/
  Question1343/
   Interface1343.cs
   Solution1343.cs
+ Question1344/
+  Interface1344.cs
+  Solution1344.cs
+ Question1345/
+  Interface1345.cs
+  Solution1345.cs
+  Test1345.cs
  Question1346/
   Interface1346.cs
   Solution1346.cs
+ Question1348/Interface1348.cs
  Question1349/
   Interface1349.cs
   Solution1349.cs
@@ -4370,6 +5092,9 @@ QuestionBank/
   Interface1356.cs
   Solution1356.cs
   Solution1356_2.cs
+ Question1357/
+  Interface1357.cs
+  Solution1357.cs
  Question1358/
   Interface1358.cs
   Solution1358.cs
@@ -4379,6 +5104,10 @@ QuestionBank/
   Solution1360_2.cs
   Solution1360_api.cs
   Test1360.cs
+ Question1362/
+  Interface1362.cs
+  Solution1362.cs
+  Test1362.cs
  Question1365/
   Interface1365.cs
   Solution1365.cs
@@ -4401,6 +5130,11 @@ QuestionBank/
   Interface1370.cs
   Solution1370.cs
   Test1370.cs
+ Question1372/
+  Interface1372.cs
+  Solution1372.cs
+  Solution1372_2.cs
+  TreeNode.cs
  Question1373/
   Interface1373.cs
   Solution1373.cs
@@ -4485,9 +5219,15 @@ QuestionBank/
  Question1395/
   Interface1395.cs
   Solution1395.cs
+ Question1396/
+  Interface1396.cs
+  Solution1396.cs
  Question1399/
   Interface1399.cs
   Solution1399.cs
+ Question1400/
+  Interface1400.cs
+  Solution1400.cs
  Question1401/
   Interface1401.cs
   Solution1401.cs
@@ -4504,6 +5244,11 @@ QuestionBank/
  Question1404/
   Interface1404.cs
   Solution1404.cs
+ Question1406/
+  Interface1406.cs
+  Solution1406.cs
+  Solution1406_2.cs
+  Test1406.cs
  Question1408/
   Interface1408.cs
   Solution1408.cs
@@ -4546,6 +5291,10 @@ QuestionBank/
   Interface1423.cs
   Solution1423.cs
   Solution1423_2.cs
+ Question1425/
+  Interface1425.cs
+  Solution1425.cs
+  Test1425.cs
  Question1431/
   Interface1431.cs
   Solution1431.cs
@@ -4553,6 +5302,10 @@ QuestionBank/
   Interface1432.cs
   Solution1432.cs
   Test1432.cs
+ Question1434/
+  Interface1434.cs
+  Solution1434.cs
+  Test1434.cs
  Question1436/
   Interface1436.cs
   Solution1436.cs
@@ -4560,6 +5313,10 @@ QuestionBank/
  Question1437/
   Interface1437.cs
   Solution1437.cs
+ Question1438/
+  Interface1438.cs
+  Solution1438.cs
+  Test1438.cs
  Question1439/Interface1439.cs
  Question1441/
   Interface1441.cs
@@ -4578,6 +5335,9 @@ QuestionBank/
  Question1446/
   Interface1446.cs
   Solution1446.cs
+ Question1447/
+  Interface1447.cs
+  Solution1447.cs
  Question1448/
   Interface1448.cs
   Solution1448.cs
@@ -4591,6 +5351,9 @@ QuestionBank/
  Question1451/
   Interface1451.cs
   Solution1451.cs
+ Question1452/
+  Interface1452.cs
+  Solution1452.cs
  Question1455/
   Interface1455.cs
   Solution1455.cs
@@ -4645,9 +5408,21 @@ QuestionBank/
  Question1476/
   Interface1476.cs
   Solution1476.cs
+ Question1477/
+  Interface1477.cs
+  Solution1477.cs
+  Test1477.cs
+ Question1478/
+  Interface1478.cs
+  Solution1478.cs
+  Test1478.cs
  Question1480/
   Interface1480.cs
   Solution1480.cs
+ Question1482/
+  Interface1482.cs
+  Solution1482.cs
+  Test1482.cs
  Question1483/
   Interface1483.cs
   Solution1483.cs
@@ -4671,9 +5446,13 @@ QuestionBank/
   Solution1488_err.cs
   Solution1488_oth_2.cs
   Test1488.cs
+ Question1489/Interface1489.cs
  Question1491/
   Interface1491.cs
   Solution1491.cs
+ Question1492/
+  Interface1492.cs
+  Solution1492.cs
  Question1493/
   Interface1493.cs
   Solution1493.cs
@@ -4704,10 +5483,14 @@ QuestionBank/
  Question1507/
   Interface1507.cs
   Solution1507.cs
+ Question1509/
+  Interface1509.cs
+  Solution1509.cs
  Question1510/
   Interface1510.cs
   Solution1510.cs
   Solution1510_2.cs
+  Solution1510_3.cs
  Question1512/
   Interface1512.cs
   Solution1512.cs
@@ -4720,10 +5503,23 @@ QuestionBank/
   Interface1518.cs
   Solution1518.cs
   Solution1518_2.cs
+ Question1520/
+  Interface1520.cs
+  Solution1520.cs
+  Solution1520_err.cs
+  Test1520.cs
+ Question1521/
+  Interface1521.cs
+  Solution1521.cs
  Question1523/
   Interface1523.cs
   Solution1523.cs
   Solution1523_off.cs
+ Question1524/
+  Interface1524.cs
+  Solution1524.cs
+  Solution1524_2.cs
+  Solution1524_3.cs
  Question1526/
   Interface1526.cs
   Solution1526.cs
@@ -4755,6 +5551,14 @@ QuestionBank/
   Solution1539.cs
   Solution1539_2.cs
   Solution1539_3.cs
+ Question1540/
+  Interface1540.cs
+  Solution1540.cs
+ Question1541/
+  Interface1541.cs
+  Solution1541.cs
+  Solution1541_err.cs
+  Test1541.cs
  Question1542/
   Interface1542.cs
   Solution1542.cs
@@ -4770,6 +5574,9 @@ QuestionBank/
   Solution1545_2.cs
   Solution1545_3.cs
   Test1545.cs
+ Question1546/
+  Interface1546.cs
+  Solution1546.cs
  Question1547/
   Interface1547.cs
   Solution1547.cs
@@ -4817,6 +5624,10 @@ QuestionBank/
   Solution1566.cs
   Solution1566_2.cs
   Test1566.cs
+ Question1569/
+  Interface1569.cs
+  Solution1569_err.cs
+  Test1569.cs
  Question1572/
   Interface1572.cs
   Solution1572.cs
@@ -4832,6 +5643,9 @@ QuestionBank/
  Question1576/
   Interface1576.cs
   Solution1576.cs
+ Question1577/
+  Interface1577.cs
+  Solution1577.cs
  Question1578/
   Interface1578.cs
   Solution1578.cs
@@ -4842,6 +5656,11 @@ QuestionBank/
   Solution1582_3.cs
   Solution1582_off.cs
   Test1582.cs
+ Question1584/
+  Interface1584.cs
+  Solution1584.cs
+  Solution1584_2.cs
+  Test1584.cs
  Question1588/
   Interface1588.cs
   Solution1588.cs
@@ -4886,6 +5705,9 @@ QuestionBank/
  Question1605/
   Interface1605.cs
   Solution1605.cs
+ Question1606/
+  Interface1606.cs
+  Solution1606.cs
  Question1608/
   Interface1608.cs
   Solution1608.cs
@@ -4915,6 +5737,10 @@ QuestionBank/
   Interface1620.cs
   Solution1620.cs
   Test1620.cs
+ Question1621/
+  Interface1621.cs
+  Solution1621.cs
+  Test1621.cs
  Question1622/
   Interface1622.cs
   Solution1622.cs
@@ -4974,11 +5800,24 @@ QuestionBank/
   Interface1641.cs
   Solution1641.cs
   Solution1641_3.cs
+ Question1642/
+  Interface1642.cs
+  Solution1642.cs
+  Solution1642_2.cs
+  Test1642.cs
+ Question1643/
+  Interface1643.cs
+  Solution1643.cs
+  Test1643.cs
  Question1646/
   Interface1646.cs
   Solution1646.cs
   Solution1646_dial.cs
   Utils1646.cs
+ Question1647/
+  Interface1647.cs
+  Solution1647.cs
+  Test1647.cs
  Question1649/
   Interface1649.cs
   Solution1649.cs
@@ -5013,6 +5852,7 @@ QuestionBank/
   Solution1658.cs
   Solution1658_2.cs
   Solution1658_2_2.cs
+  Solution1658_3.cs
   Test1658.cs
  Question1659/
   Interface1659.cs
@@ -5160,6 +6000,10 @@ QuestionBank/
  Question1720/
   Interface1720.cs
   Solution1720.cs
+ Question1721/
+  Interface1721.cs
+  ListNode.cs
+  Solution1721.cs
  Question1722/
   Interface1722.cs
   Solution1722.cs
@@ -5295,6 +6139,9 @@ QuestionBank/
   Interface1775.cs
   Solution1775.cs
   Test1775.cs
+ Question1776/
+  Interface1776.cs
+  Solution1776.cs
  Question1779/
   Interface1779.cs
   Solution1779.cs
@@ -5383,6 +6230,8 @@ QuestionBank/
   Solution1807_2.cs
   Solution1807_3.cs
   Solution1807_4.cs
+  Solution1807_5.cs
+  Solution1807_6.cs
   Test1807.cs
  Question1812/
   Interface1812.cs
@@ -5438,22 +6287,39 @@ QuestionBank/
  Question1829/
   Interface1829.cs
   Solution1829.cs
+ Question1830/
+  Interface1830.cs
+  Solution1830.cs
+  Test1830.cs
  Question1832/
   Interface1832.cs
   Solution1832.cs
   Solution1832_2.cs
   Solution1832_3.cs
+ Question1833/
+  Interface1833.cs
+  Solution1833.cs
+  Solution1833_2.cs
+  Solution1833_3.cs
+  Utils1833.cs
  Question1837/
   Interface1837.cs
   Solution1837.cs
   Solution1837_dial.cs
   Utils1837.cs
+ Question1840/
+  Interface1840.cs
+  Solution1840.cs
+  Test1840.cs
  Question1844/
   Interface1844.cs
   Solution1844.cs
  Question1845/
   Interface1845.cs
   Solution1845.cs
+ Question1846/
+  Interface1846.cs
+  Solution1846.cs
  Question1847/
   Interface1847.cs
   Solution1847_err.cs
@@ -5462,6 +6328,7 @@ QuestionBank/
   Interface1848.cs
   Solution1848.cs
   Solution1848_api.cs
+ Question1850/Interface1850.cs
  Question1851/
   Interface1851.cs
   Solution1851.cs
@@ -5502,6 +6369,12 @@ QuestionBank/
   Interface1869.cs
   Solution1869.cs
   Test1869.cs
+ Question1871/
+  Interface1871.cs
+  Solution1871.cs
+  Solution1871_2.cs
+  Solution1871_3.cs
+  Test1871.cs
  Question1876/
   Interface1876.cs
   Solution1876.cs
@@ -5569,6 +6442,10 @@ QuestionBank/
  Question1903/
   Interface1903.cs
   Solution1903.cs
+ Question1905/
+  Interface1905.cs
+  Solution1905.cs
+  Solution1905_2.cs
  Question1909/
   Interface1909.cs
   Solution1909.cs
@@ -5624,10 +6501,20 @@ QuestionBank/
   Interface1935.cs
   Solution1935.cs
   Solution1935_api.cs
+ Question1937/
+  Interface1937.cs
+  Solution1937.cs
+  Solution1937_2.cs
+  Test1937.cs
  Question1941/
   Interface1941.cs
   Solution1941.cs
   Solution1941_api.cs
+ Question1943/
+  Interface1943.cs
+  Solution1943.cs
+  Solution1943_err.cs
+  Test1943.cs
  Question1944/
   Interface1944.cs
   Solution1944.cs
@@ -5667,6 +6554,10 @@ QuestionBank/
  Question1958/
   Interface1958.cs
   Solution1958.cs
+ Question1959/
+  Interface1959.cs
+  Solution1959.cs
+  Test1959.cs
  Question1960/
   Interface1960.cs
   Solution1960.cs
@@ -5729,10 +6620,16 @@ QuestionBank/
   Interface1991.cs
   Solution1991.cs
   Solution1991_2.cs
+ Question1992/
+  Interface1992.cs
+  Solution1992.cs
  Question1993/
   Interface1993.cs
   Solution1993.cs
   Test1993.cs
+ Question1994/
+  Interface1994.cs
+  Solution1994.cs
  Question1995/
   Interface1995.cs
   Solution1995.cs
@@ -5743,6 +6640,10 @@ QuestionBank/
   Solution1995_off2.cs
   Solution1995_off3.cs
   Test1995.cs
+ Question1996/
+  Interface1996.cs
+  Solution1996.cs
+  Test1996.cs
  Question1997/
   Interface1997.cs
   Solution1997.cs
@@ -5756,6 +6657,9 @@ QuestionBank/
   Interface2000.cs
   Solution2000.cs
   Solution2000_api.cs
+ Question2001/
+  Interface2001.cs
+  Solution2001.cs
  Question2002/
   Interface2002.cs
   Solution2002.cs
@@ -5784,6 +6688,9 @@ QuestionBank/
  Question2012/
   Interface2012.cs
   Solution2012.cs
+ Question2013/
+  Interface2013.cs
+  Solution2013.cs
  Question2014/
   Interface2014.cs
   Solution2014.cs
@@ -5791,6 +6698,7 @@ QuestionBank/
   Interface2016.cs
   Solution2016.cs
   Solution2016_2.cs
+ Question2017/Interface2017.cs
  Question2022/
   Interface2022.cs
   Solution2022.cs
@@ -5809,6 +6717,10 @@ QuestionBank/
  Question2028/
   Interface2028.cs
   Solution2028.cs
+ Question2029/
+  Interface2029.cs
+  Solution2029.cs
+  Test2029.cs
  Question2032/
   Interface2032.cs
   Solution2032.cs
@@ -5826,6 +6738,10 @@ QuestionBank/
  Question2038/
   Interface2038.cs
   Solution2038.cs
+ Question2039/
+  Interface2039.cs
+  Solution2039.cs
+  Test2039.cs
  Question2042/
   Interface2042.cs
   Solution2042.cs
@@ -5873,11 +6789,25 @@ QuestionBank/
  Question2057/
   Interface2057.cs
   Solution2057.cs
+ Question2058/
+  Interface2058.cs
+  ListNode.cs
+  Solution2058.cs
+ Question2060/
+  Interface2060.cs
+  Solution2060.cs
  Question2062/
   Interface2062.cs
   Solution2062.cs
   Solution2062_2.cs
   Test2062.cs
+ Question2063/
+  Interface2063.cs
+  Solution2063.cs
+ Question2064/
+  Interface2064.cs
+  Solution2064.cs
+  Test2064.cs
  Question2065/
   Interface2065.cs
   Solution2065.cs
@@ -5934,9 +6864,15 @@ QuestionBank/
   Interface2085.cs
   Solution2085.cs
   Solution2085_api.cs
+ Question2086/
+  Interface2086.cs
+  Solution2086.cs
  Question2087/
   Interface2087.cs
   Solution2087.cs
+ Question2088/
+  Interface2088.cs
+  Solution2088.cs
  Question2089/
   Interface2089.cs
   Solution2089.cs
@@ -5950,6 +6886,14 @@ QuestionBank/
   Interface2094.cs
   Solution2094.cs
   Solution2094_2.cs
+ Question2095/
+  Interface2095.cs
+  ListNode.cs
+  Solution2095.cs
+ Question2097/
+  Interface2097.cs
+  Solution2097_err.cs
+  Test2097.cs
  Question2099/
   Interface2099.cs
   Solution2099.cs
@@ -5962,11 +6906,18 @@ QuestionBank/
   Solution2101.cs
   Solution2101_err.cs
   Test2101.cs
+ Question2102/Interface2102.cs
  Question2103/
   Interface2103.cs
   Solution2103.cs
   Solution2103_2.cs
   Solution2103_api.cs
+ Question2104/
+  Interface2104.cs
+  Solution2104.cs
+  Solution2104_2.cs
+  Solution2104_3.cs
+  Test2104.cs
  Question2105/
   Interface2105.cs
   Solution2105.cs
@@ -5992,6 +6943,9 @@ QuestionBank/
  Question2114/
   Interface2114.cs
   Solution2114.cs
+ Question2115/
+  Interface2115.cs
+  Solution2115.cs
  Question2116/
   Interface2116.cs
   Solution2116.cs
@@ -6033,11 +6987,17 @@ QuestionBank/
  Question2133/
   Interface2133.cs
   Solution2133.cs
+ Question2134/
+  Interface2134.cs
+  Solution2134.cs
  Question2136/Interface2136.cs
  Question2138/
   Interface2138.cs
   Solution2138.cs
   Test2138.cs
+ Question2139/
+  Interface2139.cs
+  Solution2139.cs
  Question2140/
   Interface2140.cs
   Solution2140.cs
@@ -6070,6 +7030,9 @@ QuestionBank/
   Interface2154.cs
   Solution2154.cs
   Solution2154_2.cs
+ Question2155/
+  Interface2155.cs
+  Solution2155.cs
  Question2160/
   Interface2160.cs
   Solution2160.cs
@@ -6088,9 +7051,18 @@ QuestionBank/
   Interface2164.cs
   Solution2164.cs
   Test2164.cs
+ Question2165/
+  Interface2165.cs
+  Solution2165.cs
+ Question2166/
+  Interface2166.cs
+  Solution2166.cs
  Question2169/
   Interface2169.cs
   Solution2169.cs
+ Question2170/
+  Interface2170.cs
+  Solution2170.cs
  Question2171/
   Interface2171.cs
   Solution2171.cs
@@ -6100,6 +7072,9 @@ QuestionBank/
   Interface2176.cs
   Solution2176.cs
   Solution2176_2.cs
+ Question2177/
+  Interface2177.cs
+  Solution2177.cs
  Question2178/
   Interface2178.cs
   Solution2178.cs
@@ -6134,6 +7109,9 @@ QuestionBank/
  Question2194/
   Interface2194.cs
   Solution2194.cs
+ Question2195/
+  Interface2195.cs
+  Solution2195.cs
  Question2196/
   Interface2196.cs
   Solution2196.cs
@@ -6149,6 +7127,17 @@ QuestionBank/
  Question2200/
   Interface2200.cs
   Solution2200.cs
+ Question2201/
+  Interface2201.cs
+  Solution2201.cs
+ Question2202/
+  Interface2202.cs
+  Solution2202.cs
+  Test2202.cs
+ Question2203/
+  Interface2203.cs
+  Solution2203.cs
+  Test2203.cs
  Question2206/
   Interface2206.cs
   Solution2206.cs
@@ -6171,6 +7160,9 @@ QuestionBank/
  Question2211/
   Interface2211.cs
   Solution2211.cs
+ Question2213/
+  Interface2213.cs
+  Solution2213.cs
  Question2215/
   Interface2215.cs
   Solution2215.cs
@@ -6190,6 +7182,11 @@ QuestionBank/
   Solution2221_3.cs
   Solution2221_err.cs
   Test2221.cs
+ Question2222/
+  Interface2222.cs
+  Solution2222.cs
+  Solution2222_2.cs
+  Test2222.cs
  Question2223/
   Interface2223.cs
   Solution2223.cs
@@ -6203,6 +7200,10 @@ QuestionBank/
  Question2225/
   Interface2225.cs
   Solution2225.cs
+ Question2227/
+  Interface2227.cs
+  Solution2227.cs
+  Solution2227_2.cs
  Question2231/
   Interface2231.cs
   Solution2231.cs
@@ -6238,6 +7239,7 @@ QuestionBank/
  Question2243/
   Interface2243.cs
   Solution2243.cs
+  Solution2243_api.cs
  Question2244/
   Interface2244.cs
   Solution2244.cs
@@ -6254,6 +7256,9 @@ QuestionBank/
   Interface2255.cs
   Solution2255.cs
   Solution2255_api.cs
+ Question2256/
+  Interface2256.cs
+  Solution2256.cs
  Question2257/
   Interface2257.cs
   Solution2257.cs
@@ -6284,6 +7289,10 @@ QuestionBank/
   Solution2266.cs
   Solution2266_2.cs
   Solution2266_3.cs
+ Question2267/
+  Interface2267.cs
+  Solution2267.cs
+  Test2267.cs
  Question2269/
   Interface2269.cs
   Solution2269.cs
@@ -6339,6 +7348,9 @@ QuestionBank/
   Interface2293.cs
   Solution2293.cs
   Test2293.cs
+ Question2295/
+  Interface2295.cs
+  Solution2295.cs
  Question2296/
   Interface2296.cs
   Solution2296.cs
@@ -6353,6 +7365,9 @@ QuestionBank/
   Solution2300_2.cs
   Solution2300_3.cs
   Test2300.cs
+ Question2301/
+  Interface2301.cs
+  Solution2301.cs
  Question2302/
   Interface2302.cs
   Solution2302.cs
@@ -6398,6 +7413,10 @@ QuestionBank/
  Question2319/
   Interface2319.cs
   Solution2319.cs
+ Question2320/
+  Interface2320.cs
+  Solution2320.cs
+  Solution2320_2.cs
  Question2322/
   Interface2322.cs
   Solution2322.cs
@@ -6426,6 +7445,11 @@ QuestionBank/
   Interface2332.cs
   Solution2332.cs
   Test2332.cs
+ Question2333/
+  Interface2333.cs
+  Solution2333.cs
+  Solution2333_tle.cs
+  Test2333.cs
  Question2335/
   Interface2335.cs
   Solution2335.cs
@@ -6493,6 +7517,7 @@ QuestionBank/
   Solution2364.cs
   Solution2364_2.cs
   Solution2364_api.cs
+ Question2365/Interface2365.cs
  Question2367/
   Interface2367.cs
   Solution2367.cs
@@ -6522,6 +7547,9 @@ QuestionBank/
   Interface2374.cs
   Solution2374.cs
   Test2374.cs
+ Question2375/
+  Interface2375.cs
+  Solution2375.cs
  Question2376/
   Interface2376.cs
   Solution2376.cs
@@ -6540,6 +7568,9 @@ QuestionBank/
  Question2383/
   Interface2383.cs
   Solution2383.cs
+ Question2384/
+  Interface2384.cs
+  Solution2384.cs
  Question2385/
   Interface2385.cs
   Solution2385.cs
@@ -6577,6 +7608,9 @@ QuestionBank/
   Interface2399.cs
   Solution2399.cs
   Solution2399_api.cs
+ Question2401/
+  Interface2401.cs
+  Solution2401.cs
  Question2402/
   Interface2402.cs
   Solution2402.cs
@@ -6589,6 +7623,9 @@ QuestionBank/
  Question2405/
   Interface2405.cs
   Solution2405.cs
+ Question2408/
+  Interface2408.cs
+  Solution2408.cs
  Question2409/
   Interface2409.cs
   Solution2409.cs
@@ -6639,6 +7676,10 @@ QuestionBank/
   Solution2427.cs
   Solution2427_dial.cs
   Utils2427.cs
+ Question2428/
+  Interface2428.cs
+  Solution2428.cs
+  Solution2428_2.cs
  Question2432/
   Interface2432.cs
   Solution2432.cs
@@ -6671,6 +7712,16 @@ QuestionBank/
  Question2446/
   Interface2446.cs
   Solution2446.cs
+ Question2447/
+  Interface2447.cs
+  Solution2447.cs
+  Solution2447_2.cs
+ Question2448/
+  Interface2448.cs
+  Solution2448.cs
+ Question2449/
+  Interface2449.cs
+  Solution2449.cs
  Question2451/
   Interface2451.cs
   Solution2451.cs
@@ -6683,6 +7734,11 @@ QuestionBank/
   Interface2455.cs
   Solution2455.cs
   Solution2455_api.cs
+ Question2456/
+  Interface2456.cs
+  Solution2456.cs
+  Solution2456_err.cs
+  Test2456.cs
  Question2460/
   Interface2460.cs
   Solution2460.cs
@@ -6692,6 +7748,7 @@ QuestionBank/
   Interface2465.cs
   Solution2465.cs
   Solution2465_api.cs
+ Question2466/Interface2466.cs
  Question2467/
   Interface2467.cs
   Solution2467.cs
@@ -6700,6 +7757,9 @@ QuestionBank/
  Question2469/
   Interface2469.cs
   Solution2469.cs
+ Question2472/
+  Interface2472.cs
+  Solution2472.cs
  Question2475/
   Interface2475.cs
   Solution2475.cs
@@ -6743,11 +7803,16 @@ QuestionBank/
   Interface2490.cs
   Solution2490.cs
   Solution2490_api.cs
+ Question2491/
+  Interface2491.cs
+  Solution2491.cs
+  Test2491.cs
  Question2492/
   Interface2492.cs
   Solution2492.cs
   Solution2492_2.cs
   Solution2492_3.cs
+  Solution2492_err.cs
  Question2496/
   Interface2496.cs
   Solution2496.cs
@@ -6794,6 +7859,12 @@ QuestionBank/
   Interface2520.cs
   Solution2520.cs
   Solution2520_api.cs
+ Question2521/
+  Interface2521.cs
+  Solution2521.cs
+ Question2522/
+  Interface2522.cs
+  Solution2522.cs
  Question2523/
   Interface2523.cs
   Solution2523.cs
@@ -6840,6 +7911,13 @@ QuestionBank/
   Interface2540.cs
   Solution2540.cs
   Solution2540_2.cs
+ Question2541/
+  Interface2541.cs
+  Solution2541.cs
+ Question2542/
+  Interface2542.cs
+  Solution2542.cs
+  Test2542.cs
  Question2544/
   Interface2544.cs
   Solution2544.cs
@@ -6853,6 +7931,13 @@ QuestionBank/
   Solution2549.cs
   Solution2549_2.cs
   Test2549.cs
+ Question2550/
+  Interface2550.cs
+  Solution2550.cs
+ Question2551/
+  Interface2551.cs
+  Solution2551.cs
+  Test2551.cs
  Question2552/
   Interface2552.cs
   Solution2552.cs
@@ -6892,6 +7977,10 @@ QuestionBank/
  Question2566/
   Interface2566.cs
   Solution2566.cs
+ Question2567/
+  Interface2567.cs
+  Solution2567.cs
+  Solution2567_2.cs
  Question2568/
   Interface2568.cs
   Solution2568.cs
@@ -6902,6 +7991,11 @@ QuestionBank/
  Question2570/
   Interface2570.cs
   Solution2570.cs
+ Question2571/Interface2571.cs
+ Question2572/
+  Interface2572.cs
+  Solution2572.cs
+  Test2572.cs
  Question2573/
   Interface2573.cs
   Solution2573.cs
@@ -6921,6 +8015,9 @@ QuestionBank/
  Question2578/
   Interface2578.cs
   Solution2578.cs
+ Question2579/
+  Interface2579.cs
+  Solution2579.cs
  Question2580/
   Interface2580.cs
   Solution2580.cs
@@ -6942,10 +8039,18 @@ QuestionBank/
   Solution2583.cs
   Solution2583_2.cs
   TreeNode.cs
+ Question2584/
+  Interface2584.cs
+  Solution2584.cs
+  Test2584.cs
  Question2586/
   Interface2586.cs
   Solution2586.cs
   Solution2586_2.cs
+ Question2587/
+  Interface2587.cs
+  Solution2587.cs
+  Solution2587_2.cs
  Question2588/
   Interface2588.cs
   Solution2588.cs
@@ -6958,6 +8063,9 @@ QuestionBank/
   Interface2591.cs
   Solution2591.cs
   Test2591.cs
+ Question2593/
+  Interface2593.cs
+  Solution2593.cs
  Question2594/
   Interface2594.cs
   Solution2594.cs
@@ -6983,12 +8091,22 @@ QuestionBank/
   Interface2600.cs
   Solution2600.cs
   Solution2600_2.cs
+ Question2601/
+  Interface2601.cs
+  Solution2601.cs
+ Question2602/
+  Interface2602.cs
+  Solution2602.cs
+  Test2602.cs
  Question2603/
   Interface2603.cs
   Solution2603.cs
  Question2605/
   Interface2605.cs
   Solution2605.cs
+ Question2607/
+  Interface2607.cs
+  Solution2607.cs
  Question2609/
   Interface2609.cs
   Solution2609.cs
@@ -7061,6 +8179,7 @@ QuestionBank/
   Solution2652_2.cs
   Solution2652_3.cs
   Solution2652_api.cs
+ Question2653/Interface2653.cs
  Question2654/
   Interface2654.cs
   Solution2654.cs
@@ -7082,6 +8201,7 @@ QuestionBank/
  Question2661/
   Interface2661.cs
   Solution2661.cs
+ Question2662/Interface2662.cs
  Question2670/
   Interface2670.cs
   Solution2670.cs
@@ -7192,6 +8312,9 @@ QuestionBank/
   Solution2729.cs
   Solution2729_dial.cs
   Utils2729.cs
+ Question2730/
+  Interface2730.cs
+  Solution2730.cs
  Question2731/
   Interface2731.cs
   Solution2731.cs
@@ -7230,6 +8353,13 @@ QuestionBank/
  Question2744/
   Interface2744.cs
   Solution2744.cs
+ Question2745/Interface2745.cs
+ Question2747/
+  Interface2747.cs
+  Solution2747.cs
+  Solution2747_2.cs
+  Solution2747_err.cs
+  Test2747.cs
  Question2748/
   Interface2748.cs
   Solution2748.cs
@@ -7246,12 +8376,21 @@ QuestionBank/
  Question2760/
   Interface2760.cs
   Solution2760.cs
+ Question2762/
+  Interface2762.cs
+  Solution2762.cs
+  Solution2762_2.cs
+  Test2762.cs
  Question2765/
   Interface2765.cs
   Solution2765.cs
  Question2766/
   Interface2766.cs
   Solution2766.cs
+ Question2767/
+  Interface2767.cs
+  Solution2767.cs
+  Test2767.cs
  Question2769/
   Interface2769.cs
   Solution2769.cs
@@ -7260,6 +8399,9 @@ QuestionBank/
   Solution2770.cs
   Solution2770_2.cs
   Test2770.cs
+ Question2771/
+  Interface2771.cs
+  Solution2771.cs
  Question2778/
   Interface2778.cs
   Solution2778.cs
@@ -7268,6 +8410,13 @@ QuestionBank/
   Interface2779.cs
   Solution2779.cs
   Solution2779_2.cs
+ Question2780/
+  Interface2780.cs
+  Solution2780.cs
+ Question2781/
+  Interface2781.cs
+  Solution2781_err.cs
+  Test2781.cs
  Question2784/
   Interface2784.cs
   Solution2784.cs
@@ -7297,6 +8446,12 @@ QuestionBank/
  Question2799/
   Interface2799.cs
   Solution2799.cs
+ Question2800/
+  Interface2800.cs
+  Solution2800.cs
+ Question2801/
+  Interface2801.cs
+  Solution2801.cs
  Question2806/
   Interface2806.cs
   Solution2806.cs
@@ -7318,6 +8473,11 @@ QuestionBank/
   Solution2810_2.cs
   Solution2810_err.cs
   Test2810.cs
+ Question2812/
+  Interface2812.cs
+  Solution2812.cs
+  Solution2812_2.cs
+  Test2812.cs
  Question2813/
   Interface2813.cs
   Solution2813.cs
@@ -7325,6 +8485,11 @@ QuestionBank/
   Interface2815.cs
   Solution2815.cs
   Solution2815_2.cs
+ Question2816/
+  Interface2816.cs
+  ListNode.cs
+  Solution2816.cs
+  Solution2816_err.cs
  Question2824/
   Interface2824.cs
   Solution2824.cs
@@ -7333,6 +8498,9 @@ QuestionBank/
  Question2825/
   Interface2825.cs
   Solution2825.cs
+ Question2826/
+  Interface2826.cs
+  Solution2826.cs
  Question2827/
   Interface2827.cs
   Solution2827_err.cs
@@ -7386,6 +8554,9 @@ QuestionBank/
   Solution2848_2.cs
   Solution2848_3.cs
   Test2848.cs
+ Question2849/
+  Interface2849.cs
+  Solution2849.cs
  Question2850/
   Interface2850.cs
   Solution2850.cs
@@ -7395,6 +8566,9 @@ QuestionBank/
   Interface2855.cs
   Solution2855.cs
   Test2855.cs
+ Question2856/
+  Interface2856.cs
+  Solution2856.cs
  Question2859/
   Interface2859.cs
   Solution2859.cs
@@ -7407,6 +8581,7 @@ QuestionBank/
   Interface2861.cs
   Solution2861.cs
   Test2861.cs
+ Question2862/Interface2862.cs
  Question2864/
   Interface2864.cs
   Solution2864.cs
@@ -7427,6 +8602,9 @@ QuestionBank/
  Question2869/
   Interface2869.cs
   Solution2869.cs
+ Question2870/
+  Interface2870.cs
+  Solution2870.cs
  Question2872/
   Interface2872.cs
   Solution2872.cs
@@ -7445,6 +8623,12 @@ QuestionBank/
  Question2894/
   Interface2894.cs
   Solution2894.cs
+ Question2895/
+  Interface2895.cs
+  Solution2895.cs
+ Question2897/
+  Interface2897.cs
+  Solution2897.cs
  Question2899/
   Interface2899.cs
   Solution2899.cs
@@ -7455,6 +8639,10 @@ QuestionBank/
   Interface2903.cs
   Solution2903.cs
   Solution2903_2.cs
+ Question2904/
+  Interface2904.cs
+  Solution2904.cs
+  Test2904.cs
  Question2906/
   Interface2906.cs
   Solution2906.cs
@@ -7469,9 +8657,27 @@ QuestionBank/
  Question2909/
   Interface2909.cs
   Solution2909.cs
+ Question2910/
+  Interface2910.cs
+  Solution2910.cs
+  Solution2910_err.cs
+  Solution2910_err2.cs
+  Test2910.cs
+ Question2911/
+  Interface2911.cs
+  Solution2911.cs
  Question2913/
   Interface2913.cs
+  Soluition2913.cs
+ Question2913_old/
+  Interface2913.cs
   Solution2913.cs
+ Question2914/
+  Interface2914.cs
+  Solution2914.cs
+ Question2915/
+  Interface2915.cs
+  Solution2915.cs
  Question2917/
   Interface2917.cs
   Solution2917.cs
@@ -7535,6 +8741,10 @@ QuestionBank/
  Question2946/
   Interface2946.cs
   Solution2946.cs
+ Question2948/
+  Interface2948.cs
+  Solution2948.cs
+  Test2948.cs
  Question2951/
   Interface2951.cs
   Solution2951.cs
@@ -7546,6 +8756,10 @@ QuestionBank/
  Question2956/
   Interface2956.cs
   Solution2956.cs
+ Question2958/
+  Interface2958.cs
+  Solution2958.cs
+  Test2958.cs
  Question2959/
   Interface2959.cs
   Solution2959.cs
@@ -7561,9 +8775,15 @@ QuestionBank/
  Question2962/
   Interface2962.cs
   Solution2962.cs
+ Question2963/
+  Interface2963.cs
+  Solution2963.cs
  Question2965/
   Interface2965.cs
   Solution2965.cs
+ Question2968/
+  Interface2968.cs
+  Solution2968.cs
  Question2970/
   Interface2970.cs
   Solution2970.cs
@@ -7606,6 +8826,10 @@ QuestionBank/
  Question2997/
   Interface2997.cs
   Solution2997.cs
+ Question2998/
+  Interface2998.cs
+  Solution2998.cs
+  Test2998.cs
  Question2999/
   Interface2999.cs
   Solution2999.cs
@@ -7642,9 +8866,15 @@ QuestionBank/
   Interface3014.cs
   Solution3014.cs
   Solution3014_2.cs
+ Question3016/
+  Interface3016.cs
+  Solution3016.cs
  Question3019/
   Interface3019.cs
   Solution3019.cs
+ Question3020/
+  Interface3020.cs
+  Solution3020.cs
  Question3021/
   Interface3021.cs
   Solution3021.cs
@@ -7660,6 +8890,9 @@ QuestionBank/
  Question3028/
   Interface3028.cs
   Solution3028.cs
+ Question3030/
+  Interface3030.cs
+  Solution3030.cs
  Question3033/
   Interface3033.cs
   Solution3033.cs
@@ -7667,16 +8900,26 @@ QuestionBank/
   Interface3038.cs
   Solution3038.cs
   Test3038.cs
+ Question3039/
+  Interface3039.cs
+  Solution3039.cs
  Question3040/
   Interface3040.cs
   Solution3040.cs
   Solution3040_2.cs
   Solution3040_3.cs
   Test3040.cs
+ Question3041/
+  Interface3041.cs
+  Solution3041.cs
  Question3042/
   Interface3042.cs
   Solution3042.cs
   Solution3042_2.cs
+ Question3043/
+  Interface3043.cs
+  Solution3043.cs
+  Test3043.cs
  Question3044/
   Interface3044.cs
   Solution3044.cs
@@ -7717,6 +8960,9 @@ QuestionBank/
  Question3075/
   Interface3075.cs
   Solution3075.cs
+ Question3076/
+  Interface3076.cs
+  Solution3076.cs
  Question3079/
   Interface3079.cs
   Solution3079.cs
@@ -7741,6 +8987,12 @@ QuestionBank/
   Solution3090.cs
   Solution3090_2.cs
   Test3090.cs
+ Question3091/
+  Interface3091.cs
+  Solution3091.cs
+ Question3093/
+  Interface3093.cs
+  Solution3093.cs
  Question3095/
   Interface3095.cs
   Solution3095.cs
@@ -7775,6 +9027,9 @@ QuestionBank/
  Question3106/
   Interface3106.cs
   Solution3106.cs
+ Question3107/
+  Interface3107.cs
+  Solution3107.cs
  Question3110/
   Interface3110.cs
   Solution3110.cs
@@ -7804,7 +9059,11 @@ QuestionBank/
  Question3120/
   Interface3120.cs
   Solution3120.cs
+  Solution3120_2.cs
   Solution3120_oth.cs
+ Question3121/
+  Interface3121.cs
+  Solution3121.cs
  Question3127/
   Interface3127.cs
   Solution3127.cs
@@ -7838,6 +9097,10 @@ QuestionBank/
   Interface3138.cs
   Solution3138.cs
   Test3138.cs
+ Question3139/
+  Interface3139.cs
+  Solution3139_err.cs
+  Test3139.cs
  Question3142/
   Interface3142.cs
   Solution3142.cs
@@ -7893,10 +9156,16 @@ QuestionBank/
  Question3159/
   Interface3159.cs
   Solution3159.cs
+ Question3161/
+  Interface3161.cs
+  Solution3161.cs
  Question3162/
   Interface3162.cs
   Solution3162.cs
   Solution3162_api.cs
+ Question3163/
+  Interface3163.cs
+  Solution3163.cs
  Question3164/
   Interface3164.cs
   Solution3164.cs
@@ -7986,6 +9255,10 @@ QuestionBank/
  Question3208/
   Interface3208.cs
   Solution3208.cs
+ Question3209/
+  Interface3209.cs
+  Solution3209.cs
+  Test3209.cs
  Question3210/
   Interface3210.cs
   Solution3210.cs
@@ -8137,10 +9410,18 @@ QuestionBank/
   Interface3280.cs
   Solution3280.cs
   Solution3280_api.cs
+ Question3282/
+  Interface3282.cs
+  Solution3282.cs
  Question3285/
   Interface3285.cs
   Solution3285.cs
   Solution3285_api.cs
+ Question3286/
+  Interface3286.cs
+  Solution3286.cs
+  Solution3286_2.cs
+  Test3286.cs
  Question3289/
   Interface3289.cs
   Solution3289.cs
@@ -8191,6 +9472,10 @@ QuestionBank/
  Question3309/
   Interface3309.cs
   Solution3309.cs
+ Question3310/
+  Interface3310.cs
+  Solution3310.cs
+ Question3312/Interface3312.cs
  Question3314/
   Interface3314.cs
   Solution3314.cs
@@ -8218,6 +9503,9 @@ QuestionBank/
  Question3330/
   Interface3330.cs
   Solution3330.cs
+ Question3331/
+  Interface3331.cs
+  Solution3331.cs
  Question3333/
   Interface3333.cs
   Solution3333.cs
@@ -8229,6 +9517,9 @@ QuestionBank/
   Solution3335_2.cs
   Test3335.cs
   Utils3335.cs
+ Question3336/
+  Interface3336.cs
+  Solution3336.cs
  Question3337/
   Interface3337.cs
   Solution3337.cs
@@ -8247,6 +9538,9 @@ QuestionBank/
  Question3343/
   Interface3343.cs
   Solution3343.cs
+ Question3345/
+  Interface3345.cs
+  Solution3345.cs
  Question3346/
   Interface3346.cs
   Solution3346.cs
@@ -8255,6 +9549,9 @@ QuestionBank/
   Interface3347.cs
   Solution3347.cs
   Test3347.cs
+ Question3348/
+  Interface3348.cs
+  Solution3348.cs
  Question3349/
   Interface3349.cs
   Solution3349.cs
@@ -8277,6 +9574,9 @@ QuestionBank/
   Solution3360.cs
   Solution3360_2.cs
   Solution3360_dial.cs
+ Question3361/
+  Interface3361.cs
+  Solution3361.cs
  Question3362/
   Interface3362.cs
   Interface3489.cs
@@ -8288,6 +9588,9 @@ QuestionBank/
   Interface3364.cs
   Solution3364.cs
   Solution3364_2.cs
+ Question3365/
+  Interface3365.cs
+  Solution3365.cs
  Question3366/
   Interface3366.cs
   Solution3366.cs
@@ -8310,6 +9613,13 @@ QuestionBank/
  Question3375/
   Interface3375.cs
   Solution3375.cs
+ Question3376/
+  Interface3376.cs
+  Solution3376_err.cs
+  Test3376.cs
+ Question3377/
+  Interface3377.cs
+  Solution3377.cs
  Question3379/
   Interface3379.cs
   Solution3379.cs
@@ -8322,6 +9632,13 @@ QuestionBank/
  Question3392/
   Interface3392.cs
   Solution3392.cs
+ Question3393/
+  Interface3393.cs
+  Solution3393.cs
+  Test3393.cs
+ Question3394/
+  Interface3394.cs
+  Solution3394.cs
  Question3396/
   Interface3396.cs
   Solution3396.cs
@@ -8348,6 +9665,13 @@ QuestionBank/
  Question3411/
   Interface3411.cs
   Solution3411.cs
+  Solution3411_2.cs
+ Question3412/
+  Interface3412.cs
+  Solution3412.cs
+ Question3414/
+  Interface3414.cs
+  Solution3414.cs
  Question3417/
   Interface3417.cs
   Solution3417.cs
@@ -8355,12 +9679,22 @@ QuestionBank/
   Interface3418.cs
   Solution3418.cs
   Test3418.cs
+ Question3420/
+  Interface3420.cs
+  Solution3420.cs
  Question3423/
   Interface3423.cs
   Solution3423.cs
+ Question3424/
+  Interface3424.cs
+  Solution3424.cs
  Question3427/
   Interface3427.cs
   Solution3427.cs
+ Question3429/
+  Interface3429.cs
+  Solution3429.cs
+  Test3429.cs
  Question3432/
   Interface3432.cs
   Solution3432.cs
@@ -8417,6 +9751,9 @@ QuestionBank/
  Question3467/
   Interface3467.cs
   Solution3467.cs
+ Question3468/
+  Interface3468.cs
+  Solution3468.cs
  Question3474/
   Interface3474.cs
   Solution3474_err.cs
@@ -8447,6 +9784,9 @@ QuestionBank/
  Question3492/
   Interface3492.cs
   Solution3492.cs
+ Question3493/
+  Interface3493.cs
+  Solution3493.cs
  Question3494/
   Interface3494.cs
   Solution3494.cs
@@ -8454,9 +9794,21 @@ QuestionBank/
  Question3495/
   Interface3495.cs
   Solution3495.cs
+ Question3499/
+  Interface3499.cs
+  Solution3499.cs
+  Test3499.cs
+ Question3500/Interface3500.cs
+ Question3501/Interface3501.cs
  Question3502/
   Interface3502.cs
   Solution3502.cs
+ Question3503/Interface3503.cs
+ Question3504/Interface3504.cs
+ Question3505/
+  Interface3505.cs
+  Solution3505.cs
+  Test3505.cs
  Question3507/
   Interface3507.cs
   Solution3507.cs
@@ -8471,12 +9823,32 @@ QuestionBank/
  Question3512/
   Interface3512.cs
   Solution3512.cs
+ Question3513/
+  Interface3513.cs
+  Solution3513.cs
+ Question3514/
+  Interface3514.cs
+  Solution3514.cs
+  Solution3514_2.cs
+  Test3514.cs
  Question3516/
   Interface3516.cs
   Solution3516.cs
  Question3517/
   Interface3517.cs
   Solution3517.cs
+ Question3518/
+  Interface3518.cs
+  Solution3518.cs
+  Solution3518_2.cs
+  Test3518.cs
+ Question3522/
+  Interface3522.cs
+  Solution3522.cs
+ Question3524/
+  Interface3524.cs
+  Solution3524.cs
+ Question3525/Interface3525.cs
  Question3527/
   Interface3527.cs
   Solution3527.cs
@@ -8486,6 +9858,12 @@ QuestionBank/
   Interface3531.cs
   Solution3531.cs
   Test3531.cs
+ Question3532/
+  Interface3532.cs
+  Solution3532.cs
+ Question3534/
+  Interface3534.cs
+  Solution3534.cs
  Question3536/
   Interface3536.cs
   Solution3536.cs
@@ -8518,6 +9896,23 @@ QuestionBank/
  Question3550/
   Interface3550.cs
   Solution3550.cs
+ Question3551/
+  Interface3551.cs
+  Solution3551.cs
+  Test3551.cs
+ Question3552/Interface3552.cs
+ Question3553/Interface3553.cs
+ Question3558/
+  Interface3558.cs
+  Solution3558.cs
+  Solution3558_2.cs
+  Solution3558_3.cs
+  Test3558.cs
+ Question3559/
+  Interface3559.cs
+  Solution3559.cs
+  Solution3559_2.cs
+  Test3559.cs
  Question3561/
   Interface3561.cs
   Solution3561.cs
@@ -8531,10 +9926,16 @@ QuestionBank/
   Solution3567_2.cs
   Solution3567_3.cs
   Test3567.cs
+ Question3568/
+  Interface3568.cs
+  Solution3568.cs
  Question3573/
   Interface3573.cs
   Solution3573_err.cs
   Test3573.cs
+ Question3576/
+  Interface3576.cs
+  Solution3576.cs
  Question3577/
   Interface3577.cs
   Solution3577.cs
@@ -8550,11 +9951,19 @@ QuestionBank/
  Question3584/
   Interface3584.cs
   Solution3584.cs
+ Question3591/
+  Interface3591.cs
+  Solution3591.cs
  Question3597/
   Interface3597.cs
   Solution3597.cs
   Solution3597_2.cs
   Test3597.cs
+ Question3599/
+  Interface3599.cs
+  Solution3599.cs
+  Solution3599_err.cs
+  Test3599.cs
  Question3600/
   Interface3600.cs
   Solution3600.cs
@@ -8576,6 +9985,20 @@ QuestionBank/
   Solution3607.cs
   Solution3607_2.cs
   Test3607.cs
+ Question3612/
+  Interface3612.cs
+  Solution3612.cs
+ Question3614/
+  Interface3614.cs
+  Solution3614.cs
+ Question3619/
+  Interface3619.cs
+  Solution3619.cs
+  Solution3619_2.cs
+ Question3620/
+  Interface3620.cs
+  Solution3620.cs
+  Test3620.cs
  Question3623/
   Interface3623.cs
   Solution3623.cs
@@ -8584,19 +10007,32 @@ QuestionBank/
   Interface3625.cs
   Solution3625_err.cs
   Test3625.cs
+ Question3627/
+  Interface3627.cs
+  Solution3627.cs
  Question3629/
   Interface3629.cs
   Solution3629.cs
   Solution3629_err.cs
   Test3629.cs
+ Question3633/
+  Interface3633.cs
+  Solution3633.cs
+  Solution3633_2.cs
  Question3634/
   Interface3634.cs
   Solution3634.cs
   Solution3634_err.cs
   Test3634.cs
+ Question3635/
+  Interface3635.cs
+  Solution3635.cs
  Question3637/
   Interface3637.cs
   Solution3637.cs
+ Question3638/
+  Interface3638.cs
+  Solution3638.cs
  Question3640/
   Interface3640.cs
   Solution3640.cs
@@ -8605,6 +10041,16 @@ QuestionBank/
   Interface3643.cs
   Solution3643.cs
   Solution3643_2.cs
+ Question3644/
+  Interface3644.cs
+  Solution3644.cs
+ Question3645/
+  Interface3645.cs
+  Solution3645.cs
+  Test3645.cs
+ Question3648/
+  Interface3648.cs
+  Solution3648.cs
  Question3649/Interface3649.cs
  Question3650/
   Interface3650.cs
@@ -8633,15 +10079,24 @@ QuestionBank/
   Interface3663.cs
   Solution3663.cs
   Solution3663_api.cs
+ Question3665/Interface3665.cs
  Question3666/Interface3666.cs
  Question3668/
   Interface3668.cs
   Solution3668.cs
   Solution3668_2.cs
+ Question3669/
+  Interface3669.cs
+  Solution3669.cs
+  Solution3669_err.cs
  Question3674/
   Interface3674.cs
   Solution3674.cs
   Solution3674_api.cs
+ Question3675/
+  Interface3675.cs
+  Solution3675.cs
+  Solution3675_api.cs
  Question3683/
   Interface3683.cs
   Solution3683.cs
@@ -8654,30 +10109,51 @@ QuestionBank/
   Interface3688.cs
   Solution3688.cs
   Solution3688_api.cs
+ Question3689/
+  Interface3689.cs
+  Solution3689.cs
+ Question3691/
+  Interface3691.cs
+  Solution3691_err.cs
+  Test3691.cs
  Question3692/
   Interface3692.cs
   Solution3692.cs
   Solution3692_api.cs
   Test3692.cs
+ Question3693/
+  Interface3693.cs
+  Solution3693.cs
  Question3694/
   Interface3694.cs
   Solution3694.cs
  Question3697/
   Interface3697.cs
   Solution3697.cs
+ Question3699/
+  Interface3699.cs
+  Solution3699.cs
+  Test3699.cs
  Question3700/
   Interface3700.cs
   Solution3700.cs
+  Test3700.cs
  Question3701/
   Interface3701.cs
   Solution3701.cs
   Solution3701_api.cs
+ Question3702/
+  Interface3702.cs
+  Solution3702.cs
  Question3707/
   Interface3707.cs
   Solution3707.cs
  Question3708/
   Interface3708.cs
   Solution3708.cs
+ Question3709/
+  Interface3709.cs
+  Solution3709.cs
  Question3712/
   Interface3712.cs
   Solution3712.cs
@@ -8695,7 +10171,18 @@ QuestionBank/
  Question3719/
   Interface3719.cs
   Solution3719.cs
+ Question3720/
+  Interface3720.cs
+  Solution3720.cs
+  Solution3720_2.cs
  Question3721/Interface3721.cs
+ Question3723/
+  Interface3723.cs
+  Solution3723.cs
+ Question3724/
+  Interface3724.cs
+  Solution3724.cs
+  Test3724.cs
  Question3725/
   Interface3725.cs
   Solution3725.cs
@@ -8710,9 +10197,23 @@ QuestionBank/
  Question3731/
   Interface3731.cs
   Solution3731.cs
+ Question3732/
+  Interface3732.cs
+  Solution3732.cs
+ Question3734/
+  Interface3734.cs
+  Solution3734.cs
  Question3736/
   Interface3736.cs
   Solution3736.cs
+ Question3737/
+  Interface3737.cs
+  Solution3737.cs
+ Question3738/
+  Interface3738.cs
+  Solution3738.cs
+  Test3738.cs
+ Question3739/Interface3739.cs
  Question3740/
   Interface3740.cs
   Solution3740.cs
@@ -8737,6 +10238,23 @@ QuestionBank/
  Question3751/
   Interface3751.cs
   Solution3751.cs
+ Question3753/
+  Interface3753.cs
+  Solution3753_tle.cs
+  Test3753.cs
+ Question3754/
+  Interface3754.cs
+  Solution3754.cs
+ Question3755/
+  Interface3755.cs
+  Solution3755.cs
+ Question3756/
+  Interface3756.cs
+  Solution3756.cs
+  Solution3756_mle.cs
+  Solution3756_tle.cs
+  Solution3756_tle2.cs
+  Test3756.cs
  Question3757/
   Interface3757.cs
   Solution3757.cs
@@ -8747,6 +10265,7 @@ QuestionBank/
  Question3761/
   Interface3761.cs
   Solution3761.cs
+ Question3762/Interface3762.cs
  Question3766/
   Interface3766.cs
   Solution3766.cs
@@ -8757,32 +10276,62 @@ QuestionBank/
  Question3774/
   Interface3774.cs
   Solution3774.cs
+ Question3779/
+  Interface3779.cs
+  Solution3779.cs
+ Question3780/
+  Interface3780.cs
+  Solution3780.cs
+ Question3781/
+  Interface3781.cs
+  Solution3781.cs
+  Solution3781_err.cs
  Question3783/
   Interface3783.cs
   Solution3783.cs
+ Question3786/Interface3786.cs
  Question3788/
   Interface3788.cs
   Solution3788.cs
+ Question3789/
+  Interface3789.cs
+  Solution3789.cs
+ Question3790/
+  Interface3790.cs
+  Solution3790.cs
  Question3794/
   Interface3794.cs
   Solution3794.cs
  Question3798/
   Interface3798.cs
   Solution3798.cs
+ Question3799/
+  Interface3799.cs
+  Solution3799.cs
+  Solution3799_2.cs
  Question3803/
   Interface3803.cs
   Solution3803.cs
+ Question3804/
+  Interface3804.cs
+  Solution3804.cs
  Question3805/
   Interface3805.cs
   Solution3805.cs
   Solution3805_2.cs
   Test3805.cs
+ Question3809/
+  Interface3809.cs
+  Solution3809.cs
  Question3810/
   Interface3810.cs
   Solution3810.cs
  Question3813/
   Interface3813.cs
   Solution3813.cs
+ Question3815/
+  Interface3815.cs
+  Solution3815.cs
  Question3818/
   Interface3818.cs
   Solution3818.cs
@@ -8793,12 +10342,26 @@ QuestionBank/
  Question3823/
   Interface3823.cs
   Solution3823.cs
+ Question3825/Interface3825.cs
+ Question3827/
+  Interface3827.cs
+  Solution3827.cs
+ Question3829/
+  Interface3829.cs
+  Solution3829.cs
  Question3833/
   Interface3833.cs
   Solution3833.cs
+ Question3834/
+  Interface3834.cs
+  Solution3834.cs
+  Test3834.cs
  Question3838/
   Interface3838.cs
   Solution3838.cs
+ Question3841/
+  Interface3841.cs
+  Solution3841.cs
  Question3842/
   Interface3842.cs
   Solution3842.cs
@@ -8814,6 +10377,9 @@ QuestionBank/
  Question3852/
   Interface3852.cs
   Solution3852.cs
+ Question3855/
+  Interface3855.cs
+  Solution3855.cs
  Question3856/
   Interface3856.cs
   Solution3856.cs
@@ -8825,6 +10391,19 @@ QuestionBank/
   Interface3861.cs
   Solution3861.cs
   Solution3861_api.cs
+ Question3863/
+  Interface3863.cs
+  Solution3863.cs
+  Test3863.cs
+ Question3866/
+  Interface3866.cs
+  Solution3866.cs
+ Question3867/
+  Interface3867.cs
+  Solution3867.cs
+ Question3868/
+  Interface3868.cs
+  Solution3868.cs
  Question3870/
   Interface3870.cs
   Solution3870.cs
@@ -8832,20 +10411,234 @@ QuestionBank/
   Interface3871.cs
   Solution3871.cs
   Test3871.cs
+ Question3872/
+  Interface3872.cs
+  Solution3872.cs
  Question3875/
   Interface3875.cs
   Solution3875.cs
- Question3876/Interface3876.cs
+ Question3876/
+  Interface3876.cs
+  Solution3876.cs
+ Question3878/Interface3878.cs
+ Question3880/
+  Interface3880.cs
+  Solution3880.cs
+ Question3882/
+  Interface3882.cs
+  Solution3882.cs
  Question3884/
   Interface3884.cs
   Solution3884.cs
+ Question3885/
+  Interface3885.cs
+  Solution3885.cs
+ Question3886/
+  Interface3886.cs
+  Solution3886.cs
+ Question3894/
+  Interface3894.cs
+  Solution3894.cs
+ Question3896/
+  Interface3896.cs
+  Solution3896.cs
+ Question3898/
+  Interface3898.cs
+  Solution3898.cs
+  Solution3898_api.cs
+ Question3903/
+  Interface3903.cs
+  Solution3903.cs
+  Solution3903_2.cs
+ Question3904/
+  Interface3904.cs
+  Solution3904.cs
+ Question3905/
+  Interface3905.cs
+  Solution3905.cs
+  Test3905.cs
+ Question3908/
+  Interface3908.cs
+  Solution3908.cs
+ Question3909/
+  Interface3909.cs
+  Solution3909.cs
  Question3912/
   Interface3912.cs
   Solution3912.cs
   Solution3912_2.cs
+ Question3913/
+  Interface3913.cs
+  Solution3913.cs
  Question3914/
   Interface3914.cs
   Solution3914.cs
+ Question3917/
+  Interface3917.cs
+  Solution3917.cs
+  Solution3917_2.cs
+ Question3918/
+  Interface3918.cs
+  Solution3918.cs
+ Question3921/
+  Interface3921.cs
+  Solution3921.cs
+ Question3925/
+  Interface3925.cs
+  Solution3925.cs
+ Question3931/
+  Interface3931.cs
+  Solution3931.cs
+ Question3934/Interface3934.cs
+ Question3942/
+  Interface3942.cs
+  Solution3942.cs
+ Question3945/
+  Interface3945.cs
+  Solution3945.cs
+ Question3946/
+  Interface3946.cs
+  Solution3946_err.cs
+  Test3946.cs
+ Question3947/Interface3947.cs
+ Question3950/
+  Interface3950.cs
+  Solution3950.cs
+ Question3951/
+  Interface3951.cs
+  Solution3951.cs
+ Question3952/Interface3952.cs
+ Question3955/
+  Interface3955.cs
+  Solution3955.cs
+  Solution3955_2.cs
+ Question3959/
+  Interface3959.cs
+  Solution3959.cs
+ Question3960/Interface3960.cs
+ Question3963/
+  Interface3963.cs
+  Solution3963.cs
+ Question3968/
+  Interface3968.cs
+  Solution3968.cs
+ Question3970/
+  Interface3970.cs
+  Solution3970.cs
+  Solution3970_err.cs
+  Solution3970_tle.cs
+  Test3970.cs
+ Question3976/
+  Interface3976.cs
+  Solution3976_err.cs
+  Test3976.cs
+ Question3978/
+  Interface3978.cs
+  Solution3978.cs
+ Question3979/
+  Interface3979.cs
+  Solution3979.cs
+ Question3982/
+  Interface3982.cs
+  Solution3982.cs
+ Question3983/Interface3983.cs
+ Question3986/
+  Interface3986.cs
+  Solution3986.cs
+  Solution3986_api.cs
+ Question3992/
+  Interface3992.cs
+  Solution3992.cs
+  Solution3992_err.cs
+  Solution3992_err2.cs
+  Test3992.cs
+ Question3996/
+  Interface3996.cs
+  Solution3996.cs
+ Question4000/
+  Interface4000.cs
+  Solution4000.cs
+ Question4006/
+  Interface4006.cs
+  Solution4006.cs
+ Question4008/
+  Interface4008.cs
+  Solution4008.cs
+ Question4010/
+  Interface4010.cs
+  Solution4010.cs
+ Question4020/
+  Interface4020.cs
+  Solution4020.cs
+ Question4023/Interface4023.cs
+ Question4024/
+  Interface4024.cs
+  Solution4024.cs
+ Question4027/Interface4027.cs
+ Question4030/
+  Interface4030.cs
+  Solution4030.cs
+ Question4038/
+  Interface4038.cs
+  Solution4038.cs
+ Question4052/
+  Interface4052.cs
+  Solution4052.cs
+ Question4056/
+  Interface4056.cs
+  Solution4056.cs
+ Question4057/
+  Interface4057.cs
+  Solution4057.cs
+  Test4057.cs
+ Question4070/
+  Interface4070.cs
+  Solution4070.cs
+ Question4071/
+  Interface4071.cs
+  Solution4071.cs
+ Question4073/
+  Interface4073.cs
+  Solution4073.cs
+ Question4074/
+  Interface4074.cs
+  Solution4074.cs
+ Question4078/
+  Interface4078.cs
+  Solution4078.cs
+ Question4080/
+  Interface4080.cs
+  Solution4080.cs
+  Solution4080_2.cs
+ Question4088/
+  Interface4088.cs
+  Solution4088.cs
+ Question4090/Interface4090.cs
+ Question4091/Interface4091.cs
+ Question4094/Interface4094.cs
+ Question4095/Interface4095.cs
+ Question4097/
+  Interface4097.cs
+  Solution4097.cs
+ Question4102/
+  Interface4102.cs
+  Solution4102.cs
+ Question4104/Interface4104.cs
+ Question4111/
+  Interface4111.cs
+  Solution4111.cs
+  Solution4111_2.cs
+ Question4114/
+  Interface4114.cs
+  Solution4114.cs
+  Test4114.cs
+ Question4134/
+  Interface4134.cs
+  Solution4134.cs
+ Question4139/
+  Interface4139.cs
+  Solution4139.cs
+  Solution4139_err.cs
 Utilses/
  ListNode.cs
  ObjectDumper.cs
@@ -8858,256 +10651,110 @@ Utilses/
  UtilsDial.cs
  UtilsExtensions.cs
  UtilsMath.cs
-剑指 Offer/剑指 Offer 0006/
- Interface0006.cs
- ListNode.cs
-剑指 Offer/剑指 Offer 0017/
- Interface0017.cs
- Solution0017.cs
- Solution0017_api.cs
-剑指 Offer/剑指 Offer 0021/
- Interface0021.cs
- Solution0021.cs
-剑指 Offer/剑指 Offer 0027/
- Interface0027.cs
- TreeNode.cs
-剑指 Offer/剑指 Offer 0039/
- Interface0039.cs
- Solution0039.cs
- Solution0039_2.cs
- Solution0039_api.cs
-剑指 Offer/剑指 Offer 0047/
- Interface0047.cs
- Solution0047.cs
- Solution0047_2.cs
- Solution0047_3.cs
- Solution0047_4.cs
- Test0047.cs
-剑指 Offer/剑指 Offer 0052/
- Interface0052.cs
- ListNode.cs
- Solution0052.cs
- Solution0052_2.cs
- Solution0052_off_2.cs
-剑指 Offer/剑指 Offer 0053-1/
- Interface0053.cs
- Solution0053.cs
- Solution0053_2.cs
-剑指 Offer/剑指 Offer 0053-2/
- Interface0053.cs
- Solution0053.cs
-剑指 Offer/剑指 Offer 0055-1/
- Interface0055.cs
- TreeNode.cs
-剑指 Offer/剑指 Offer 0055-2/
- Interface0055.cs
- TreeNode.cs
-剑指 Offer/剑指 Offer 0057-1/
- Interface0057.cs
- Solution0057.cs
- Solution0057_2.cs
- Solution0057_3.cs
-剑指 Offer/剑指 Offer 0057-2/
- Interface0057.cs
- Solution0057.cs
- Solution0057_2.cs
- Solution0057_3.cs
-剑指 Offer/剑指 Offer 0058-1/
- Interface0058.cs
- Solution0058.cs
- Solution0058_2.cs
- Test0058.cs
-剑指 Offer/剑指 Offer 0058-2/
- Interface0058.cs
- Solution0058.cs
- Solution0058_2.cs
-剑指 Offer/剑指 Offer 0062/
- Interface0062.cs
- Solution0062.cs
- Solution0062_2.cs
- Test0062.cs
+剑指 Offer/
+ 剑指 Offer 0006/
+  Interface0006.cs
+  ListNode.cs
+ 剑指 Offer 0017/
+  Interface0017.cs
+  Solution0017.cs
+  Solution0017_api.cs
+ 剑指 Offer 0021/
+  Interface0021.cs
+  Solution0021.cs
+ 剑指 Offer 0027/
+  Interface0027.cs
+  TreeNode.cs
+ 剑指 Offer 0039/
+  Interface0039.cs
+  Solution0039.cs
+  Solution0039_2.cs
+  Solution0039_api.cs
+ 剑指 Offer 0047/
+  Interface0047.cs
+  Solution0047.cs
+  Solution0047_2.cs
+  Solution0047_3.cs
+  Solution0047_4.cs
+  Test0047.cs
+ 剑指 Offer 0052/
+  Interface0052.cs
+  ListNode.cs
+  Solution0052.cs
+  Solution0052_2.cs
+  Solution0052_off_2.cs
+ 剑指 Offer 0053-1/
+  Interface0053.cs
+  Solution0053.cs
+  Solution0053_2.cs
+ 剑指 Offer 0053-2/
+  Interface0053.cs
+  Solution0053.cs
+ 剑指 Offer 0055-1/
+  Interface0055.cs
+  TreeNode.cs
+ 剑指 Offer 0055-2/
+  Interface0055.cs
+  TreeNode.cs
+ 剑指 Offer 0057-1/
+  Interface0057.cs
+  Solution0057.cs
+  Solution0057_2.cs
+  Solution0057_3.cs
+ 剑指 Offer 0057-2/
+  Interface0057.cs
+  Solution0057.cs
+  Solution0057_2.cs
+  Solution0057_3.cs
+ 剑指 Offer 0058-1/
+  Interface0058.cs
+  Solution0058.cs
+  Solution0058_2.cs
+  Test0058.cs
+ 剑指 Offer 0058-2/
+  Interface0058.cs
+  Solution0058.cs
+  Solution0058_2.cs
+ 剑指 Offer 0062/
+  Interface0062.cs
+  Solution0062.cs
+  Solution0062_2.cs
+  Test0062.cs
+Program.cs
+
+[frameworkPacks]
+Microsoft.NETCore.App.Ref
+
+[frameworkAnalyzerReferences]
+interceptorsNamespaces=
+frameworkPacks=Microsoft.NETCore.App.Ref
+Microsoft.NETCore.App.Ref/Microsoft.Interop.ComInterfaceGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.JavaScript.JSImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.LibraryImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/System.Text.Json.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
 
 [metadataReferences]
-<DOTNET>/packs/Microsoft.NETCore.App.Ref/8.0.27/ref/net8.0/
- Microsoft.CSharp.dll
- Microsoft.VisualBasic.Core.dll
- Microsoft.VisualBasic.dll
- Microsoft.Win32.Primitives.dll
- Microsoft.Win32.Registry.dll
- mscorlib.dll
- netstandard.dll
- System.AppContext.dll
- System.Buffers.dll
- System.Collections.Concurrent.dll
- System.Collections.dll
- System.Collections.Immutable.dll
- System.Collections.NonGeneric.dll
- System.Collections.Specialized.dll
- System.ComponentModel.Annotations.dll
- System.ComponentModel.DataAnnotations.dll
- System.ComponentModel.dll
- System.ComponentModel.EventBasedAsync.dll
- System.ComponentModel.Primitives.dll
- System.ComponentModel.TypeConverter.dll
- System.Configuration.dll
- System.Console.dll
- System.Core.dll
- System.Data.Common.dll
- System.Data.DataSetExtensions.dll
- System.Data.dll
- System.Diagnostics.Contracts.dll
- System.Diagnostics.Debug.dll
- System.Diagnostics.DiagnosticSource.dll
- System.Diagnostics.FileVersionInfo.dll
- System.Diagnostics.Process.dll
- System.Diagnostics.StackTrace.dll
- System.Diagnostics.TextWriterTraceListener.dll
- System.Diagnostics.Tools.dll
- System.Diagnostics.TraceSource.dll
- System.Diagnostics.Tracing.dll
- System.dll
- System.Drawing.dll
- System.Drawing.Primitives.dll
- System.Dynamic.Runtime.dll
- System.Formats.Asn1.dll
- System.Formats.Tar.dll
- System.Globalization.Calendars.dll
- System.Globalization.dll
- System.Globalization.Extensions.dll
- System.IO.Compression.Brotli.dll
- System.IO.Compression.dll
- System.IO.Compression.FileSystem.dll
- System.IO.Compression.ZipFile.dll
- System.IO.dll
- System.IO.FileSystem.AccessControl.dll
- System.IO.FileSystem.dll
- System.IO.FileSystem.DriveInfo.dll
- System.IO.FileSystem.Primitives.dll
- System.IO.FileSystem.Watcher.dll
- System.IO.IsolatedStorage.dll
- System.IO.MemoryMappedFiles.dll
- System.IO.Pipes.AccessControl.dll
- System.IO.Pipes.dll
- System.IO.UnmanagedMemoryStream.dll
- System.Linq.dll
- System.Linq.Expressions.dll
- System.Linq.Parallel.dll
- System.Linq.Queryable.dll
- System.Memory.dll
- System.Net.dll
- System.Net.Http.dll
- System.Net.Http.Json.dll
- System.Net.HttpListener.dll
- System.Net.Mail.dll
- System.Net.NameResolution.dll
- System.Net.NetworkInformation.dll
- System.Net.Ping.dll
- System.Net.Primitives.dll
- System.Net.Quic.dll
- System.Net.Requests.dll
- System.Net.Security.dll
- System.Net.ServicePoint.dll
- System.Net.Sockets.dll
- System.Net.WebClient.dll
- System.Net.WebHeaderCollection.dll
- System.Net.WebProxy.dll
- System.Net.WebSockets.Client.dll
- System.Net.WebSockets.dll
- System.Numerics.dll
- System.Numerics.Vectors.dll
- System.ObjectModel.dll
- System.Reflection.DispatchProxy.dll
- System.Reflection.dll
- System.Reflection.Emit.dll
- System.Reflection.Emit.ILGeneration.dll
- System.Reflection.Emit.Lightweight.dll
- System.Reflection.Extensions.dll
- System.Reflection.Metadata.dll
- System.Reflection.Primitives.dll
- System.Reflection.TypeExtensions.dll
- System.Resources.Reader.dll
- System.Resources.ResourceManager.dll
- System.Resources.Writer.dll
- System.Runtime.CompilerServices.Unsafe.dll
- System.Runtime.CompilerServices.VisualC.dll
- System.Runtime.dll
- System.Runtime.Extensions.dll
- System.Runtime.Handles.dll
- System.Runtime.InteropServices.dll
- System.Runtime.InteropServices.JavaScript.dll
- System.Runtime.InteropServices.RuntimeInformation.dll
- System.Runtime.Intrinsics.dll
- System.Runtime.Loader.dll
- System.Runtime.Numerics.dll
- System.Runtime.Serialization.dll
- System.Runtime.Serialization.Formatters.dll
- System.Runtime.Serialization.Json.dll
- System.Runtime.Serialization.Primitives.dll
- System.Runtime.Serialization.Xml.dll
- System.Security.AccessControl.dll
- System.Security.Claims.dll
- System.Security.Cryptography.Algorithms.dll
- System.Security.Cryptography.Cng.dll
- System.Security.Cryptography.Csp.dll
- System.Security.Cryptography.dll
- System.Security.Cryptography.Encoding.dll
- System.Security.Cryptography.OpenSsl.dll
- System.Security.Cryptography.Primitives.dll
- System.Security.Cryptography.X509Certificates.dll
- System.Security.dll
- System.Security.Principal.dll
- System.Security.Principal.Windows.dll
- System.Security.SecureString.dll
- System.ServiceModel.Web.dll
- System.ServiceProcess.dll
- System.Text.Encoding.CodePages.dll
- System.Text.Encoding.dll
- System.Text.Encoding.Extensions.dll
- System.Text.Encodings.Web.dll
- System.Text.Json.dll
- System.Text.RegularExpressions.dll
- System.Threading.Channels.dll
- System.Threading.dll
- System.Threading.Overlapped.dll
- System.Threading.Tasks.Dataflow.dll
- System.Threading.Tasks.dll
- System.Threading.Tasks.Extensions.dll
- System.Threading.Tasks.Parallel.dll
- System.Threading.Thread.dll
- System.Threading.ThreadPool.dll
- System.Threading.Timer.dll
- System.Transactions.dll
- System.Transactions.Local.dll
- System.ValueTuple.dll
- System.Web.dll
- System.Web.HttpUtility.dll
- System.Windows.dll
- System.Xml.dll
- System.Xml.Linq.dll
- System.Xml.ReaderWriter.dll
- System.Xml.Serialization.dll
- System.Xml.XDocument.dll
- System.Xml.XmlDocument.dll
- System.Xml.XmlSerializer.dll
- System.Xml.XPath.dll
- System.Xml.XPath.XDocument.dll
- WindowsBase.dll
 
 [analyzerReferences]
-<DOTNET>/packs/Microsoft.NETCore.App.Ref/8.0.27/analyzers/dotnet/cs/
- Microsoft.Interop.ComInterfaceGenerator.dll
- Microsoft.Interop.JavaScript.JSImportGenerator.dll
- Microsoft.Interop.LibraryImportGenerator.dll
- Microsoft.Interop.SourceGeneration.dll
- System.Text.Json.SourceGeneration.dll
- System.Text.RegularExpressions.Generator.dll
-<DOTNET>/sdk/10.0.204/Sdks/Microsoft.NET.Sdk/analyzers/
+<NETSDK>/Sdks/Microsoft.NET.Sdk/analyzers/
  Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll
  Microsoft.CodeAnalysis.NetAnalyzers.dll
 
+[sdkAnalyzerConfigPolicy]
+Microsoft.NET.Sdk/analyzers
+
 [analyzerConfigFiles]
-<DOTNET>/sdk/10.0.204/Sdks/Microsoft.NET.Sdk/analyzers/build/config/analysislevel_8_default.globalconfig
 obj/Debug/net8.0/LeetCode.GeneratedMSBuildEditorConfig.editorconfig
 QuestionBank/
  Question1617/.editorconfig
  Question3254/.editorconfig
+
+[projectReferences]
+
+[capabilities]
+CrossPlatformExecutable
+NativeAOT
+Pack
+SupportsHotReload

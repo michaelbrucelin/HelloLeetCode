@@ -11,32 +11,37 @@ namespace LeetCode.QuestionBank.Question0981
     }
 
     /// <summary>
-    /// Hash列表
+    /// Hash + 二分
     /// </summary>
     public class TimeMap : Interface0981
     {
         public TimeMap()
         {
-            map = new Dictionary<int, Dictionary<string, string>>();
+            map = new Dictionary<string, List<(int, string)>>();
         }
 
-        private Dictionary<int, Dictionary<string, string>> map;
+        private Dictionary<string, List<(int, string)>> map;
 
         public void Set(string key, string value, int timestamp)
         {
-            if (map.TryGetValue(timestamp, out var _map))
-            {
-                if (_map.ContainsKey(key)) _map[key] = value; else _map.Add(key, value);
-            }
-            else
-            {
-                map.Add(timestamp, new Dictionary<string, string>() { { key, value } });
-            }
+            if (map.TryGetValue(key, out var _map)) _map.Add((timestamp, value)); else map.Add(key, [(timestamp, value)]);
         }
 
         public string Get(string key, int timestamp)
         {
-            throw new NotImplementedException();
+            if (map.TryGetValue(key, out var list))
+            {
+                string result = "";
+                int lo = 0, hi = list.Count - 1, mid;
+                while (lo <= hi)
+                {
+                    mid = lo + ((hi - lo) >> 1);
+                    if (list[mid].Item1 <= timestamp) { result = list[mid].Item2; lo = mid + 1; } else hi = mid - 1;
+                }
+                return result;
+            }
+
+            return "";
         }
     }
 }
