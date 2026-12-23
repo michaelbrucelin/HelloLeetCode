@@ -1,6 +1,6 @@
 ### [LCR 160. 数据流中的中位数（堆、优先队列，清晰图解）](https://leetcode.cn/problems/shu-ju-liu-zhong-de-zhong-wei-shu-lcof/solutions/227309/mian-shi-ti-41-shu-ju-liu-zhong-de-zhong-wei-shu-y/?envType=problem-list-v2&envId=ySsxoJfz)
 
-#### 解题思路：
+#### 解题思路
 
 > 给定一长度为 $N$ 的无序数组，其中位数的计算方法：首先对数组执行排序（使用 $O(N\log N)$ 时间），然后返回中间元素即可（使用 $O(1)$ 时间）。
 
@@ -10,14 +10,14 @@
 
 建立一个 **小顶堆** $A$ 和 **大顶堆** $B$，各保存列表的一半元素，且规定：
 
-- $A$ 保存 **较大** 的一半，长度为 $\dfrac{N}{2}$（ $N$ 为偶数）或 $\dfrac{N+1}{2}$（ $N$ 为奇数）；
-- $B$ 保存 **较小** 的一半，长度为 $\dfrac{N}{2}$（ $N$ 为偶数）或 $\dfrac{N-1}{2}$（ $N$ 为奇数）；
+- $A$ 保存 **较大** 的一半，长度为 $\frac{N}{2}$（ $N$ 为偶数）或 $\frac{N+1}{2}$（ $N$ 为奇数）；
+- $B$ 保存 **较小** 的一半，长度为 $\frac{N}{2}$（ $N$ 为偶数）或 $\frac{N-1}{2}$（ $N$ 为奇数）；
 
 随后，中位数可仅根据 $A,B$ 的堆顶元素计算得到。
 
 ![](./assets/img/Solution0160_oth_01.png)
 
-#### 算法流程：
+#### 算法流程
 
 > 设元素总数为 $N=m+n$，其中 $m$ 和 $n$ 分别为 $A$ 和 $B$ 中的元素个数。
 
@@ -47,7 +47,7 @@
 ![](./assets/img/Solution0160_oth_13.png)
 ![](./assets/img/Solution0160_oth_14.png)
 
-#### 代码：
+#### 代码
 
 Python 中 $heapq$ 模块是小顶堆。实现 **大顶堆** 方法：小顶堆的插入和弹出操作均将元素 **取反** 即可。
 Java 使用 `PriorityQueue<>((x, y) -> (y - x))` 可方便实现大顶堆。
@@ -118,7 +118,7 @@ public:
 };
 ```
 
-> $Push item on the heap, then pop and return the smallest item from the heap. The combined action runs more efficiently than heappush() followed by a separate call to heappop().$
+> Push item on the heap, then pop and return the smallest item from the heap. The combined action runs more efficiently than heappush() followed by a separate call to heappop().
 
 根据以上文档说明，可将 $Python$ 代码优化为：
 
@@ -140,7 +140,7 @@ class MedianFinder:
         return self.A[0] if len(self.A) != len(self.B) else (self.A[0] - self.B[0]) / 2.0
 ```
 
-### 复杂度分析：
+### 复杂度分析
 
 - **时间复杂度：**
   - **查找中位数 $O(1)$：** 获取堆顶元素使用 $O(1)$ 时间；
