@@ -1,23 +1,25 @@
-#### [](https://leetcode.cn/problems/bulb-switcher-ii/solution/deng-pao-kai-guan-ii-by-leetcode-solutio-he7o//#·½·¨Ò»£º½µµÍËÑË÷¿Õ¼ä)·½·¨Ò»£º½µµÍËÑË÷¿Õ¼ä
+### [ç¯æ³¡å¼€å…³ â…¡](https://leetcode.cn/problems/bulb-switcher-ii/solutions/1823710/deng-pao-kai-guan-ii-by-leetcode-solutio-he7o/)
 
-**Ë¼Â·**
+#### æ–¹æ³•ä¸€ï¼šé™ä½Žæœç´¢ç©ºé—´
 
-Èç¹û²»½øÐÐÈÎºÎÓÅ»¯½øÐÐËÑË÷£¬ÐèÒª°´ presses ´Î£¬Ã¿´ÎÓÐ 4 ÖÖÑ¡Ôñ£¬ÄÇÃ´Ò»¹²ÓÐ 4^presses^ ÖÖ°´¶¯Ñ¡Ôñ£¬Ã¿ÖÖÑ¡ÔñÏûºÄ O(n) Ê±¼ä¼ÆËã×´Ì¬£¬Ôò×îÖÕµÄÊ±¼ä¸´ÔÓ¶ÈÎª O(n¡Á4^presses^)¡£¾­¹ýË¼¿¼£¬¿ÉÒÔ´ÓÒÔÏÂ½Ç¶È½µµÍËÑË÷¿Õ¼ä¡£
+**æ€è·¯**
 
-Ê×ÏÈ£¬²»ÐèÒª¿¼ÂÇ°´Å¥°´¶¯µÄË³Ðò£¬¶øÖ»ÐèÒª¿¼ÂÇÃ¿¸ö°´Å¥±»°´ÁË¼¸´Î£¬ÔÚ°´Å¥°´¶¯´ÎÊýÒ»ÑùµÄÇé¿öÏÂ£¬Ë³Ðò²»Ó°ÏìµÆÅÝ×îºóµÄ×´Ì¬¡£¸ü½øÒ»²½µØ£¬²»ÐèÒª¿¼ÂÇÃ¿¸ö°´Å¥¾ßÌå±»°´ÁË¼¸´Î£¬¶øÖ»ÐèÒª¿¼ÂÇ±»°´ÁËÆæÊý´Î»¹ÊÇÅ¼Êý´Î¼´¿É£¬Ä³¸ö¼üÃ¿¶à°´»òÉÙ°´ 2 ´Î¼°Æä±¶Êý´Î£¬Ò²²»Ó°Ïì×îºóµÄ×´Ì¬¡£
+å¦‚æžœä¸è¿›è¡Œä»»ä½•ä¼˜åŒ–è¿›è¡Œæœç´¢ï¼Œéœ€è¦æŒ‰ $presses$ æ¬¡ï¼Œæ¯æ¬¡æœ‰ $4$ ç§é€‰æ‹©ï¼Œé‚£ä¹ˆä¸€å…±æœ‰ $4^{presses}$ ç§æŒ‰åŠ¨é€‰æ‹©ï¼Œæ¯ç§é€‰æ‹©æ¶ˆè€— $O(n)$ æ—¶é—´è®¡ç®—çŠ¶æ€ï¼Œåˆ™æœ€ç»ˆçš„æ—¶é—´å¤æ‚åº¦ä¸º $O(n\times 4^{presses})$ã€‚ç»è¿‡æ€è€ƒï¼Œå¯ä»¥ä»Žä»¥ä¸‹è§’åº¦é™ä½Žæœç´¢ç©ºé—´ã€‚
 
-Æä´Î£¬¹Û²ìÃ¿¸ö°´Å¥µÄÐ§¹û£¬¿ÉÒÔ·¢ÏÖËùÓÐ°´Å¥¿ÉÒÔ¸ù¾Ý±àºÅ»®·ÖÎªÒÔÏÂ 4 ×é£¬ÖÜÆÚÎª 6£¬ÏÂÁÐ±àºÅÖÐ k¡Ý0£º
+é¦–å…ˆï¼Œä¸éœ€è¦è€ƒè™‘æŒ‰é’®æŒ‰åŠ¨çš„é¡ºåºï¼Œè€Œåªéœ€è¦è€ƒè™‘æ¯ä¸ªæŒ‰é’®è¢«æŒ‰äº†å‡ æ¬¡ï¼Œåœ¨æŒ‰é’®æŒ‰åŠ¨æ¬¡æ•°ä¸€æ ·çš„æƒ…å†µä¸‹ï¼Œé¡ºåºä¸å½±å“ç¯æ³¡æœ€åŽçš„çŠ¶æ€ã€‚æ›´è¿›ä¸€æ­¥åœ°ï¼Œä¸éœ€è¦è€ƒè™‘æ¯ä¸ªæŒ‰é’®å…·ä½“è¢«æŒ‰äº†å‡ æ¬¡ï¼Œè€Œåªéœ€è¦è€ƒè™‘è¢«æŒ‰äº†å¥‡æ•°æ¬¡è¿˜æ˜¯å¶æ•°æ¬¡å³å¯ï¼ŒæŸä¸ªé”®æ¯å¤šæŒ‰æˆ–å°‘æŒ‰ $2$ æ¬¡åŠå…¶å€æ•°æ¬¡ï¼Œä¹Ÿä¸å½±å“æœ€åŽçš„çŠ¶æ€ã€‚
 
--   ±àºÅÎª 6k+1£¬ÊÜ°´Å¥ 1,3,4 Ó°Ïì£»
--   ±àºÅÎª 6k+2,6k+6£¬ÊÜ°´Å¥ 1,2 Ó°Ïì£»
--   ±àºÅÎª 6k+3,6k+5£¬ÊÜ°´Å¥ 1,3 Ó°Ïì£»
--   ±àºÅÎª 6k+4£¬ÊÜ°´Å¥ 1,2,4 Ó°Ïì¡£
+å…¶æ¬¡ï¼Œè§‚å¯Ÿæ¯ä¸ªæŒ‰é’®çš„æ•ˆæžœï¼Œå¯ä»¥å‘çŽ°æ‰€æœ‰æŒ‰é’®å¯ä»¥æ ¹æ®ç¼–å·åˆ’åˆ†ä¸ºä»¥ä¸‹ $4$ ç»„ï¼Œå‘¨æœŸä¸º $6$ï¼Œä¸‹åˆ—ç¼–å·ä¸­ $k\ge 0$ï¼š
 
-Òò´Ë£¬Ö»ÐèÒª¿¼ÂÇËÄ¸öµÆÅÝ£¬¼´¿ÉÖªµÀËùÓÐµÆÅÝ×îºóµÄ×´Ì¬ÁË¡£
+- ç¼–å·ä¸º $6k+1$ï¼Œå—æŒ‰é’® $1,3,4$ å½±å“ï¼›
+- ç¼–å·ä¸º $6k+2,6k+6$ï¼Œå—æŒ‰é’® $1,2$ å½±å“ï¼›
+- ç¼–å·ä¸º $6k+3,6k+5$ï¼Œå—æŒ‰é’® $1,3$ å½±å“ï¼›
+- ç¼–å·ä¸º $6k+4$ï¼Œå—æŒ‰é’® $1,2,4$ å½±å“ã€‚
 
-±àÐ´´úÂëÊ±£¬¿ÉÒÔÓÃÒ»¸ö³¤¶ÈÎª 4 Êý×é pressArr ±íÊ¾ 4 ¸ö°´Å¥µÄ°´¶¯Çé¿ö¡£Ò»¸öÕûÊý status ±íÊ¾ËÄ×éµÆÅÝÁÁÃðµÄ×´Ì¬¡£×îºó¼ÆËãÓöµ½¹ý¼¸ÖÖ²»Í¬µÄ×´Ì¬¼´¿É¡£
+å› æ­¤ï¼Œåªéœ€è¦è€ƒè™‘å››ä¸ªç¯æ³¡ï¼Œå³å¯çŸ¥é“æ‰€æœ‰ç¯æ³¡æœ€åŽçš„çŠ¶æ€äº†ã€‚
 
-**´úÂë**
+ç¼–å†™ä»£ç æ—¶ï¼Œå¯ä»¥ç”¨ä¸€ä¸ªé•¿åº¦ä¸º $4$ æ•°ç»„ $pressArr$ è¡¨ç¤º $4$ ä¸ªæŒ‰é’®çš„æŒ‰åŠ¨æƒ…å†µã€‚ä¸€ä¸ªæ•´æ•° $status$ è¡¨ç¤ºå››ç»„ç¯æ³¡äº®ç­çš„çŠ¶æ€ã€‚æœ€åŽè®¡ç®—é‡åˆ°è¿‡å‡ ç§ä¸åŒçš„çŠ¶æ€å³å¯ã€‚
+
+**ä»£ç **
 
 ```Python
 class Solution:
@@ -26,7 +28,7 @@ class Solution:
         for i in range(2**4):
             pressArr = [(i >> j) & 1 for j in range(4)]
             if sum(pressArr) % 2 == presses % 2 and sum(pressArr) <= presses:
-                status = pressArr[0] ^ pressArr[1] ^ pressArr[3]
+                status = pressArr[0] ^ pressArr[2] ^ pressArr[3]
                 if n >= 2:
                     status |= (pressArr[0] ^ pressArr[1]) << 1
                 if n >= 3:
@@ -35,7 +37,6 @@ class Solution:
                     status |= (pressArr[0] ^ pressArr[1] ^ pressArr[3]) << 3
                 seen.add(status)
         return len(seen)
-
 ```
 
 ```Java
@@ -49,7 +50,7 @@ class Solution {
             }
             int sum = Arrays.stream(pressArr).sum();
             if (sum % 2 == presses % 2 && sum <= presses) {
-                int status = pressArr[0] ^ pressArr[1] ^ pressArr[3];
+                int status = pressArr[0] ^ pressArr[2] ^ pressArr[3];
                 if (n >= 2) {
                     status |= (pressArr[0] ^ pressArr[1]) << 1;
                 }
@@ -67,7 +68,7 @@ class Solution {
 }
 ```
 
-```C#
+```CSharp
 public class Solution {
     public int FlipLights(int n, int presses) {
         ISet<int> seen = new HashSet<int>();
@@ -78,7 +79,7 @@ public class Solution {
             }
             int sum = pressArr.Sum();
             if (sum % 2 == presses % 2 && sum <= presses) {
-                int status = pressArr[0] ^ pressArr[1] ^ pressArr[3];
+                int status = pressArr[0] ^ pressArr[2] ^ pressArr[3];
                 if (n >= 2) {
                     status |= (pressArr[0] ^ pressArr[1]) << 1;
                 }
@@ -108,7 +109,7 @@ public:
             }
             int sum = accumulate(pressArr.begin(), pressArr.end(), 0);
             if (sum % 2 == presses % 2 && sum <= presses) {
-                int status = pressArr[0] ^ pressArr[1] ^ pressArr[3];
+                int status = pressArr[0] ^ pressArr[2] ^ pressArr[3];
                 if (n >= 2) {
                     status |= (pressArr[0] ^ pressArr[1]) << 1;
                 }
@@ -130,7 +131,7 @@ public:
 typedef struct {
     int key;
     UT_hash_handle hh;
-} HashItem; 
+} HashItem;
 
 HashItem *hashFindItem(HashItem **obj, int key) {
     HashItem *pEntry = NULL;
@@ -151,8 +152,8 @@ bool hashAddItem(HashItem **obj, int key) {
 void hashFree(HashItem **obj) {
     HashItem *curr = NULL, *tmp = NULL;
     HASH_ITER(hh, *obj, curr, tmp) {
-        HASH_DEL(*obj, curr);  
-        free(curr);             
+        HASH_DEL(*obj, curr);
+        free(curr);
     }
 }
 
@@ -165,7 +166,7 @@ int flipLights(int n, int presses){
             sum += pressArr[j];
         }
         if (sum % 2 == presses % 2 && sum <= presses) {
-            int status = pressArr[0] ^ pressArr[1] ^ pressArr[3];
+            int status = pressArr[0] ^ pressArr[2] ^ pressArr[3];
             if (n >= 2) {
                 status |= (pressArr[0] ^ pressArr[1]) << 1;
             }
@@ -194,7 +195,7 @@ var flipLights = function(n, presses) {
         }
         const sum = _.sum(pressArr);
         if (sum % 2 === presses % 2 && sum <= presses) {
-            let status = pressArr[0] ^ pressArr[1] ^ pressArr[3];
+            let status = pressArr[0] ^ pressArr[2] ^ pressArr[3];
             if (n >= 2) {
                 status |= (pressArr[0] ^ pressArr[1]) << 1;
             }
@@ -222,7 +223,7 @@ func flipLights(n, presses int) int {
             sum += pressArr[j]
         }
         if sum%2 == presses%2 && sum <= presses {
-            status := pressArr[0] ^ pressArr[1] ^ pressArr[3]
+            status := pressArr[0] ^ pressArr[2] ^ pressArr[3]
             if n >= 2 {
                 status |= (pressArr[0] ^ pressArr[1]) << 1
             }
@@ -239,7 +240,7 @@ func flipLights(n, presses int) int {
 }
 ```
 
-**¸´ÔÓ¶È·ÖÎö**
+**å¤æ‚åº¦åˆ†æž**
 
--   Ê±¼ä¸´ÔÓ¶È£ºO(1)¡£Ö»ÐèÒªÊ¹ÓÃ³£ÊýÊ±¼ä¼´¿ÉÍê³É¼ÆËã¡£
--   ¿Õ¼ä¸´ÔÓ¶È£ºO(1)¡£Ö»ÐèÒªÊ¹ÓÃ³£Êý¿Õ¼ä¼´¿ÉÍê³É¼ÆËã¡£
+- æ—¶é—´å¤æ‚åº¦ï¼š$O(1)$ã€‚åªéœ€è¦ä½¿ç”¨å¸¸æ•°æ—¶é—´å³å¯å®Œæˆè®¡ç®—ã€‚
+- ç©ºé—´å¤æ‚åº¦ï¼š$O(1)$ã€‚åªéœ€è¦ä½¿ç”¨å¸¸æ•°ç©ºé—´å³å¯å®Œæˆè®¡ç®—ã€‚

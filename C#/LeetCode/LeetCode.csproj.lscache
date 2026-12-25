@@ -3180,6 +3180,7 @@ QuestionBank/
   Interface0672.cs
   Solution0672.cs
   Solution0672_2.cs
+  Solution0672_3.cs
   Test0672.cs
  Question0673/
   Interface0673.cs
@@ -5671,6 +5672,9 @@ QuestionBank/
   Solution1582_3.cs
   Solution1582_off.cs
   Test1582.cs
+ Question1583/
+  Interface1583.cs
+  Solution1583.cs
  Question1584/
   Interface1584.cs
   Solution1584.cs
@@ -9945,6 +9949,9 @@ QuestionBank/
  Question3568/
   Interface3568.cs
   Solution3568.cs
+ Question3572/
+  Interface3572.cs
+  Solution3572.cs
  Question3573/
   Interface3573.cs
   Solution3573_err.cs
@@ -10535,6 +10542,10 @@ QuestionBank/
  Question3963/
   Interface3963.cs
   Solution3963.cs
+ Question3964/
+  Interface3964.cs
+  Solution3964.cs
+  Solution3964_2.cs
  Question3968/
   Interface3968.cs
   Solution3968.cs
