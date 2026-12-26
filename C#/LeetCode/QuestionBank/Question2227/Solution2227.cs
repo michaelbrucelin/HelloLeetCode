@@ -19,20 +19,20 @@ namespace LeetCode.QuestionBank.Question2227
     {
         public Encrypter(char[] keys, string[] values, string[] dictionary)
         {
-            this.keys = new Dictionary<char, int>();
+            this.keys = new int[26]; Array.Fill(this.keys, -1);
             this.values = values;
             this.map = new Dictionary<string, List<char>>();
             this.set = new HashSet<string>();
             this.builder = new StringBuilder();
             for (int i = 0, len = keys.Length; i < len; i++)
             {
-                this.keys.Add(keys[i], i);
+                this.keys[keys[i] - 'a'] = i;
                 if (map.TryGetValue(values[i], out var list)) list.Add(keys[i]); else map.Add(values[i], [keys[i]]);
             }
             foreach (string s in dictionary) set.Add(s);
         }
 
-        private Dictionary<char, int> keys;
+        private int[] keys;
         private string[] values;
         private Dictionary<string, List<char>> map;
         private HashSet<string> set;
@@ -41,7 +41,7 @@ namespace LeetCode.QuestionBank.Question2227
         public string Encrypt(string word1)
         {
             builder.Clear();
-            foreach (char c in word1) if (keys.TryGetValue(c, out int id)) builder.Append(values[id]); else return "";
+            foreach (char c in word1) if (keys[c - 'a'] != -1) builder.Append(values[keys[c - 'a']]); else return "";
 
             return builder.ToString();
         }
@@ -50,18 +50,17 @@ namespace LeetCode.QuestionBank.Question2227
         {
             int result = 0, len = word2.Length;
             Queue<string> queue = new Queue<string>(); queue.Enqueue("");
-            List<string> list = new List<string>();
             string s, _s;
             for (int i = 1, cnt; i < len; i += 2)
             {
                 s = word2[(i - 1)..(i + 1)];
-                if (map.TryGetValue(s, out var _list))
+                if (map.TryGetValue(s, out var list))
                 {
                     cnt = queue.Count;
                     for (int j = 0; j < cnt; j++)
                     {
                         _s = queue.Dequeue();
-                        foreach (char _c in _list) queue.Enqueue($"{_s}{_c}");
+                        foreach (char _c in list) queue.Enqueue($"{_s}{_c}");
                     }
                 }
                 else return 0;
