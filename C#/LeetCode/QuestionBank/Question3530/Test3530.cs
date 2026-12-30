@@ -10,7 +10,7 @@ namespace LeetCode.QuestionBank.Question3530
     {
         public void Test()
         {
-            Interface3530 solurion = new Solution3530();
+            Interface3530 solurion = new Solution3530_2();
             int n; int[][] edges; int[] score;
             int result, answer;
             int id = 0;

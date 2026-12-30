@@ -27,17 +27,5 @@ namespace LeetCode.QuestionBank.Question2053
 
             return string.Empty;
         }
-
-        public string KthDistinct2(string[] arr, int k)
-        {
-            return arr.Select((str, id) => (str, id))
-                      .GroupBy(item => item.str)
-                      .Select(g => new { Str = g.Key, Cnt = g.Count(), Id = g.Min(gg => gg.id) })
-                      .Where(item => item.Cnt == 1)
-                      .OrderBy(item => item.Id)
-                      .Skip(k - 1)
-                      .DefaultIfEmpty(new { Str = "", Cnt = -1, Id = -1 })
-                      .First().Str;
-        }
     }
 }

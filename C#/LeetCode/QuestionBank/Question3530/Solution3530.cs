@@ -10,7 +10,7 @@ namespace LeetCode.QuestionBank.Question3530
     {
         /// <summary>
         /// DFS + 记忆化搜索
-        /// 在Solution3530基础上进行优化
+        /// 在Solution3530_tle基础上进行优化
         /// 
         /// 逻辑没问题，依然TLE，仍可优化，这里就先不做了，参考测试用例06
         /// </summary>
@@ -31,7 +31,7 @@ namespace LeetCode.QuestionBank.Question3530
             static int dfs(int n, int[] incnt, List<int>[] nexts, int[] score, int idx, int mask, Dictionary<int, int> memory)
             {
                 if (idx > n) return 0;
-                if (memory.ContainsKey(mask)) return memory[mask];
+                if (memory.TryGetValue(mask, out int val)) return val;
 
                 int scorest = 0;
                 List<int> in0 = [];

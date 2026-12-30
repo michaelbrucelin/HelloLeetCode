@@ -6819,6 +6819,7 @@ QuestionBank/
  Question2053/
   Interface2053.cs
   Solution2053.cs
+  Solution2053_api.cs
   Test2053.cs
  Question2054/
   Interface2054.cs
@@ -8665,6 +8666,10 @@ QuestionBank/
   Interface2874.cs
   Solution2874.cs
   Solution2874_2.cs
+ Question2876/
+  Interface2876.cs
+  Solution2876.cs
+  Test2876.cs
  Question2894/
   Interface2894.cs
   Solution2894.cs
@@ -9902,6 +9907,7 @@ QuestionBank/
  Question3530/
   Interface3530.cs
   Solution3530.cs
+  Solution3530_2.cs
   Solution3530_err.cs
   Solution3530_tle.cs
   Test3530.cs
@@ -10630,6 +10636,12 @@ QuestionBank/
  Question4010/
   Interface4010.cs
   Solution4010.cs
+ Question4011/
+  Interface4011.cs
+  Solution4011.cs
+ Question4013/
+  Interface4013.cs
+  Solution4013.cs
  Question4020/
   Interface4020.cs
   Solution4020.cs
