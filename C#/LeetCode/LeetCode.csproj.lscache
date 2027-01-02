@@ -671,6 +671,10 @@ LCR/
   Node.cs
   Solution0028.cs
   Solution0028_2.cs
+ LCR0029/
+  Interface0029.cs
+  Node.cs
+  Solution0029.cs
  LCR0030/
   Interface0030.cs
   Solution0030.cs
@@ -701,7 +705,11 @@ LCR/
   Interface0038.cs
   Solution0038.cs
  LCR0039/Interface0039.cs
- LCR0040/Interface0040.cs
+ LCR0040/
+  Interface0040.cs
+  Solution0040.cs
+  Solution0040_2.cs
+  Test0040.cs
  LCR0041/
   Interface0041.cs
   Solution0041.cs
@@ -5142,6 +5150,9 @@ QuestionBank/
   Solution1360_2.cs
   Solution1360_api.cs
   Test1360.cs
+ Question1361/
+  Interface1361.cs
+  Solution1361.cs
  Question1362/
   Interface1362.cs
   Solution1362.cs
